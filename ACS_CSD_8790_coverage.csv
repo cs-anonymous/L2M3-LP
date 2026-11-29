@@ -1,0 +1,7 @@
+﻿category,original_occurrences,explicit_context_codes_removed,unexpanded_abbreviations_removed,eligible_occurrences,retained_occurrences,other_unresolved_removed,coverage_after_abbreviation_filter,retained_share_of_original_occurrences
+solution,7561,12,0,7549,7307,242,96.7943%,96.6407%
+solvent,4684,3,0,4681,4635,46,99.0173%,98.9539%
+metal_precursors,8831,20,0,8811,8714,97,98.8991%,98.6751%
+organic_ligands,6972,905,2171,3896,3741,155,96.0216%,53.6575%
+other_precursors,1913,0,0,1913,1913,0,100.0000%,100.0000%
+unclassified_precursors,5305,2228,2336,741,0,741,0.0000%,0.0000%

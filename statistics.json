@@ -1,0 +1,162 @@
+{
+  "source": {
+    "figshare_doi": "10.6084/m9.figshare.27187917.v3",
+    "files": {
+      "ACS_synthesis.csv": {
+        "file_id": 51368567,
+        "md5": "ea557d8cd92ae84cd79b9af4372c53ce"
+      },
+      "ACS_synthesis_cleanup.json": {
+        "file_id": 51368558,
+        "md5": "c1d58fd099581ffcdfd8a53aa8fd3ea8"
+      },
+      "density_structures.tar": {
+        "file_id": 51368585,
+        "md5": "f3756c7f88ad91273dfe56fe3af98376"
+      }
+    },
+    "acs_rows": 17786,
+    "acs_unique_refcodes": 11054,
+    "archive_unique_cifs": 31232
+  },
+  "selection": {
+    "rows": 8790,
+    "unique_refcodes": 8790,
+    "unique_dois": 2976,
+    "rows_without_doi": 0,
+    "space_group_it_numbers": {
+      "1": 8790
+    },
+    "formula_sources": {
+      "csd": 8790
+    },
+    "rows_with_material_synonyms": 286,
+    "rows_with_processes": 8710
+  },
+  "field_coverage": {
+    "chemical_formula": 8755,
+    "precursors": 8651,
+    "solvent": 8259,
+    "synthesis_method": 8551,
+    "temperature": 6791,
+    "time": 7844,
+    "pressure": 1151,
+    "density": 8790,
+    "surface_area": 3,
+    "pore_volume": 1
+  },
+  "ph_adjustment_flag": {
+    "False": 8790
+  },
+  "synthesis_methods": {
+    "chemical synthesis": 4907,
+    "solvothermal synthesis": 3426,
+    "(missing)": 239,
+    "hydrothermal synthesis": 157,
+    "sonochemical synthesis": 32,
+    "microwave-assisted synthesis": 8,
+    "solvothermal_synthesis": 7,
+    "general synthesis": 6,
+    "MW-assisted hydrothermal synthesis": 2,
+    "hydro(solvo)thermal synthesis": 2,
+    "layered solution synthesis": 1,
+    "electrochemical synthesis": 1,
+    "hydrothermal solution synthesis": 1,
+    "diffusion synthesis": 1
+  },
+  "ingredient_names": {
+    "precursors": {
+      "total_name_mentions": 23021,
+      "unique_strings": 5542,
+      "top_20": {
+        "NaOH": 501,
+        "Zn(NO3)2⋅6H2O": 427,
+        "Cd(NO3)2⋅4H2O": 340,
+        "L": 328,
+        "Co(NO3)2⋅6H2O": 279,
+        "AgNO3": 240,
+        "L1": 198,
+        "Cu(NO3)2⋅3H2O": 189,
+        "CoCl2⋅6H2O": 183,
+        "NaN3": 180,
+        "CuCl2⋅2H2O": 171,
+        "UO2(NO3)2⋅6H2O": 164,
+        "L2": 162,
+        "1": 155,
+        "H2L": 136,
+        "MnCl2⋅4H2O": 134,
+        "CuI": 129,
+        "Ni(NO3)2⋅6H2O": 125,
+        "KOH": 113,
+        "ZnCl2": 111
+      }
+    },
+    "solvent": {
+      "total_name_mentions": 12220,
+      "unique_strings": 919,
+      "top_20": {
+        "H2O": 1708,
+        "water": 1620,
+        "methanol": 1054,
+        "DMF": 746,
+        "distilled water": 545,
+        "ethanol": 438,
+        "acetonitrile": 380,
+        "MeOH": 339,
+        "THF": 270,
+        "deionized water": 248,
+        "CH3CN": 212,
+        "CH2Cl2": 180,
+        "CH3OH": 173,
+        "aqueous solution": 172,
+        "acetone": 153,
+        "EtOH": 150,
+        "MeCN": 147,
+        "dichloromethane": 114,
+        "toluene": 110,
+        "DMF/H2O": 95
+      }
+    }
+  },
+  "alias_counts": {
+    "solvent_water": {
+      "H2O": 1708,
+      "water": 1620,
+      "distilled H2O": 72,
+      "distilled water": 545,
+      "deionized water": 248
+    },
+    "solvent_methanol": {
+      "MeOH": 339,
+      "methanol": 1054,
+      "Methanol": 0
+    },
+    "metal_precursor_zinc_nitrate_hexahydrate": {
+      "Zn(NO3)2⋅6H2O": 427,
+      "zinc nitrate hexahydrate": 8,
+      "Zinc nitrate hexahydrate": 9,
+      "zinc(II) nitrate hexahydrate": 3,
+      "Zn(NO3)2·6H2O": 1
+    },
+    "ligand_terephthalic_acid": {
+      "H2BDC": 24,
+      "H2bdc": 35,
+      "terephthalic acid": 22,
+      "Terephthalic acid": 1,
+      "benzene-1,4-dicarboxylic acid": 0
+    }
+  },
+  "published_json_ingredient_keys": [
+    "amount",
+    "concentration",
+    "name",
+    "pH",
+    "ratio",
+    "unit"
+  ],
+  "published_json_identifier_like_keys": [],
+  "recommender_solvent_exact_lookup": {
+    "distinct_subset_strings_in_recommender_lookup": 205,
+    "subset_name_mentions_in_recommender_lookup": 10446
+  }
+}
