@@ -5,18 +5,19 @@ import json
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from train_compgcn_pytorch import ROOT, TARGET_RELATIONS, read_csv, read_triples
+from project_paths import DOI_GROUPED_SPLIT, GRAPH, RUNS
+from train_compgcn_pytorch import TARGET_RELATIONS, read_csv, read_triples
 
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--size',choices=('3000','6000'),required=True)
     args=parser.parse_args()
-    split=read_csv(ROOT/'ablation_splits.csv')
+    split=read_csv(DOI_GROUPED_SPLIT)
     train_col='train_3000' if args.size=='3000' else 'train_6000'
     train={r['mof_id'] for r in split if r[train_col]}
     test={r['mof_id'] for r in split if r['test_1160']}
-    triples=read_triples(ROOT/'graph_7160'/'triples.tsv')
+    triples=read_triples(GRAPH/'triples.tsv')
     frequencies=defaultdict(Counter)
     test_edges=defaultdict(lambda:defaultdict(set))
     for head,relation,tail in triples:
@@ -48,7 +49,7 @@ def main():
                 'hits10':sum(r<=10 for r in ranks)/len(ranks),
             })
     output={'size':int(args.size),'macro_mrr':sum(r['mrr'] for r in results)/len(results),'relations':results}
-    path=ROOT/'training_runs'/f'frequency_baseline_{args.size}.json'
+    path=RUNS/f'frequency_baseline_{args.size}.json'
     path.write_text(json.dumps(output,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(output,indent=2))
 

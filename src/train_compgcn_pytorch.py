@@ -1,4 +1,4 @@
-"""Train one DOI-grouped MOFKG-LP CompGCN–ComplEx run."""
+"""Train CompGCN–ComplEx to fill the withheld synthesis zone of each query MOF."""
 
 import argparse
 import csv
@@ -14,8 +14,7 @@ from torch import nn
 from torch.nn import functional as F
 
 
-ROOT = Path(__file__).resolve().parent
-GRAPH = ROOT / "graph_7160"
+from project_paths import GRAPH, PAPER_OVERLAP_SPLIT, RUNS
 MODES = {"S": {"hasBond", "hasKernel", "subKernel"},
          "P": {"hasPaper", "hasAuthor", "hasJournal", "hasColor", "hasHabit"},
          "SP": {"hasBond", "hasKernel", "subKernel",
@@ -24,7 +23,7 @@ TARGET_RELATIONS = (
     "hasMetal", "hasLinker", "hasSolvent", "hasMethod",
     "hasOperation", "hasOtherPrecursor", "hasTemperatureRange", "hasTimeRange",
 )
-SPLIT_FILE = ROOT / "ablation_splits.csv"
+SPLIT_FILE = PAPER_OVERLAP_SPLIT
 
 
 def read_csv(path):
@@ -153,7 +152,7 @@ class CompGCNLayer(nn.Module):
 
 class CompGCN(nn.Module):
     def __init__(self, node_count, type_count, relation_count, forward_count,
-                 identity_mask, width=128, bases=16, dropout=0.2):
+                 identity_mask, width=128, bases=16, dropout=0.2, layer_count=2):
         super().__init__()
         self.node_type = nn.Embedding(type_count, width)
         self.node_identity = nn.Embedding(node_count, width)
@@ -166,8 +165,7 @@ class CompGCN(nn.Module):
         nn.init.xavier_uniform_(self.relation_base)
         nn.init.xavier_uniform_(self.relation_coeff)
         self.layers = nn.ModuleList([
-            CompGCNLayer(width, dropout),
-            CompGCNLayer(width, dropout),
+            CompGCNLayer(width, dropout) for _ in range(layer_count)
         ])
         self.head_projection = nn.Linear(width, 128)
         self.tail_embedding = nn.Parameter(torch.empty(node_count, 128))
@@ -203,8 +201,11 @@ class CompGCN(nn.Module):
 
 
 def build_graph(mode, split_rows, input_mofs, publication_edges, structure_edges,
-                node_properties):
-    selected_edges = select_input_edges(mode, input_mofs, publication_edges, structure_edges)
+                node_properties, synthesis_edges=()):
+    context_edges = select_input_edges(mode, input_mofs, publication_edges, structure_edges)
+    synthesis_edges = set(synthesis_edges)
+    selected_edges = context_edges | synthesis_edges
+    synthesis_tails = {tail for _, _, tail in synthesis_edges}
     node_ids = set(input_mofs)
     for head, _, tail in selected_edges:
         node_ids.add(head)
@@ -226,12 +227,14 @@ def build_graph(mode, split_rows, input_mofs, publication_edges, structure_edges
     node_map = {node: index for index, node in enumerate(sorted(node_ids))}
     all_relations = sorted({relation for _, relation, _ in selected_edges})
     relation_map = {name: index for index, name in enumerate(all_relations)}
-    edge_src, edge_dst, edge_type = [], [], []
+    edge_src, edge_dst, edge_type, synthesis_owner = [], [], [], []
     for head, relation, tail in sorted(selected_edges):
         h, t, r = node_map[head], node_map[tail], relation_map[relation]
         edge_src.extend((h, t))
         edge_dst.extend((t, h))
         edge_type.extend((r, r + len(all_relations)))
+        owner = h if (head, relation, tail) in synthesis_edges else -1
+        synthesis_owner.extend((owner, owner))
     forward_count = len(all_relations)
     relation_count = forward_count * 2
 
@@ -241,7 +244,7 @@ def build_graph(mode, split_rows, input_mofs, publication_edges, structure_edges
     ], dtype=torch.long)
     identity_types = {"Bond", "Kernel", "Journal", "Color", "Habit"}
     identity_mask = torch.tensor([
-        node_types_by_id[node] in identity_types
+        node in synthesis_tails or node_types_by_id[node] in identity_types
         or (
             node_types_by_id[node] == "Author"
             and "orcid" in json.loads(node_rows[index].get("properties", "{}"))
@@ -254,7 +257,7 @@ def build_graph(mode, split_rows, input_mofs, publication_edges, structure_edges
     relation = torch.tensor(edge_type, dtype=torch.long)
     out_degree = torch.bincount(src, minlength=len(node_map)).clamp_min(1)
     in_degree = torch.bincount(dst, minlength=len(node_map)).clamp_min(1)
-    norm = (out_degree[src].float().rsqrt() * in_degree[dst].float().rsqrt())
+    norm = out_degree[src].float().rsqrt() * in_degree[dst].float().rsqrt()
     split_data = {row["mof_id"]: row for row in split_rows}
     return {
         "node_map": node_map,
@@ -264,6 +267,9 @@ def build_graph(mode, split_rows, input_mofs, publication_edges, structure_edges
         "dst": dst,
         "edge_relation": relation,
         "edge_norm": norm,
+        "synthesis_owner": torch.tensor(synthesis_owner, dtype=torch.long),
+        "input_counts": dict(Counter(relation for _, relation, _ in selected_edges)),
+        "synthesis_mof_count": len({head for head, _, _ in synthesis_edges}),
         "type_count": len(type_names),
         "relation_count": relation_count,
         "forward_count": forward_count,
@@ -271,6 +277,49 @@ def build_graph(mode, split_rows, input_mofs, publication_edges, structure_edges
         "mofs": input_mofs,
         "split_data": split_data,
     }
+
+
+def mask_query_synthesis(graph, query_heads):
+    """Remove both directions of all synthesis relations owned by query MOFs."""
+    owners = graph["synthesis_owner"]
+    private = torch.zeros(len(graph["node_map"]) + 1, dtype=torch.bool, device=owners.device)
+    query_ids = [graph["node_map"][head] for head in query_heads]
+    private[query_ids] = True
+    # The last entry stays false and is indexed by the -1 owner of context edges.
+    keep = ~private[owners]
+    src, dst = graph["src"][keep], graph["dst"][keep]
+    node_count = len(graph["node_map"])
+    out_degree = torch.bincount(src, minlength=node_count).clamp_min(1)
+    in_degree = torch.bincount(dst, minlength=node_count).clamp_min(1)
+    return {
+        **graph,
+        "src": src,
+        "dst": dst,
+        "edge_relation": graph["edge_relation"][keep],
+        "edge_norm": out_degree[src].float().rsqrt() * in_degree[dst].float().rsqrt(),
+        "synthesis_owner": owners[keep],
+    }
+
+
+def select_synthesis_context(triples, known_mofs):
+    return {
+        (head, relation, tail) for head, relation, tail in triples
+        if head in known_mofs and relation in TARGET_RELATIONS
+    }
+
+
+def training_queries(train_heads, train_edges, seed):
+    """Divide the training MOFs into rotating query groups."""
+    heads = sorted(train_heads)
+    random.Random(seed).shuffle(heads)
+    groups = []
+    for offset in range(min(5, len(heads))):
+        query_heads = set(heads[offset::5])
+        groups.append((query_heads, {
+            relation: [(head, tail) for head, tail in pairs if head in query_heads]
+            for relation, pairs in train_edges.items()
+        }))
+    return groups
 
 
 def select_target_edges(triples, train_heads, validation_heads, test_heads):
@@ -451,6 +500,10 @@ def main():
     parser.add_argument("--patience", type=int, default=8)
     parser.add_argument("--negatives", type=int, default=16)
     parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--split-file", type=Path, default=SPLIT_FILE)
+    parser.add_argument("--run-tag", default="")
+    parser.add_argument("--synthesis-context", action=argparse.BooleanOptionalAction,
+                        default=True, help="Include the known training synthesis zone in the message graph.")
     args = parser.parse_args()
 
     random.seed(args.seed)
@@ -460,7 +513,7 @@ def main():
     torch.set_num_threads(4)
     device = torch.device(args.device)
 
-    split_rows = read_csv(SPLIT_FILE)
+    split_rows = read_csv(args.split_file)
     if args.phase == "select":
         train_column = "train_3000" if args.size == 3000 else "train_6000_fit"
         validation_column = "validation_600"
@@ -476,6 +529,8 @@ def main():
         selected_mofs(split_rows, validation_column) if validation_column else set()
     )
     test_heads = selected_mofs(split_rows, test_column)
+    if train_heads & (validation_heads | test_heads) or validation_heads & test_heads:
+        raise ValueError("Train, validation, and test MOFs must be disjoint")
     input_mofs = train_heads | validation_heads | test_heads
     if args.phase == "select" and args.size == 6000:
         assert len(train_heads) == 5400 and len(validation_heads) == 600
@@ -511,8 +566,12 @@ def main():
         if edge[1] in MODES["P"]
     ]
     structure_edges = read_triples(GRAPH / "structure_input_edges.tsv")
+    synthesis_context = (
+        select_synthesis_context(target_edges, train_heads) if args.synthesis_context else set()
+    )
     graph = build_graph(
-        args.mode, split_rows, input_mofs, publication_edges, structure_edges, node_properties
+        args.mode, split_rows, input_mofs, publication_edges, structure_edges, node_properties,
+        synthesis_context,
     )
     candidate_tails, all_tails = configure_targets(train_edges, split_targets, graph)
     graph["candidate_tail_ids"] = {
@@ -522,19 +581,36 @@ def main():
     if any(not candidate_tails[relation] and train_edges[relation] for relation in TARGET_RELATIONS):
         raise ValueError("A target relation has positives but no train candidates")
 
+    graph_summary = {
+        "mofs": len(input_mofs),
+        "train_mofs": len(train_heads),
+        "validation_mofs": len(validation_heads),
+        "test_mofs": len(test_heads),
+        "mofs_with_synthesis_context": graph["synthesis_mof_count"],
+        "edges_by_relation": graph["input_counts"],
+    }
+    for key in ("node_type_ids", "src", "dst", "edge_relation", "edge_norm", "synthesis_owner"):
+        graph[key] = graph[key].to(device)
+    query_groups = (
+        training_queries(train_heads, train_edges, args.seed) if args.synthesis_context
+        else [(set(), train_edges)]
+    )
+    layer_count = 3 if args.synthesis_context else 2
     model = CompGCN(
         node_count=len(graph["node_map"]),
         type_count=graph["type_count"],
         relation_count=graph["relation_count"],
         forward_count=graph["forward_count"],
         identity_mask=graph["identity_mask"],
+        layer_count=layer_count,
     ).to(device)
     optimizer = torch.optim.AdamW(model.parameters(), lr=1e-3, weight_decay=1e-5)
 
     train_known = None
-    output = ROOT / "training_runs"
-    output.mkdir(exist_ok=True)
-    run_name = f"{args.mode}_{args.size}_{args.phase}_seed{args.seed}"
+    output = RUNS
+    output.mkdir(parents=True, exist_ok=True)
+    tag = f"_{args.run_tag}" if args.run_tag else ""
+    run_name = f"{args.mode}_{args.size}{tag}_{args.phase}_seed{args.seed}"
     log_path = output / f"{run_name}.jsonl"
     log_file = log_path.open("w", encoding="utf-8")
     best_mrr, best_epoch, stale = -1.0, 0, 0
@@ -546,12 +622,16 @@ def main():
         "target_train_edges": sum(len(v) for v in train_edges.values()),
         "nodes": len(graph["node_map"]), "relations": graph["relations"],
         "target_tails": {r: len(candidate_tails[r]) for r in TARGET_RELATIONS},
+        "input_graph": graph_summary,
+        "layers": layer_count, "training_query_groups": len(query_groups),
     }), flush=True)
 
     best_path = output / f"{run_name}.best.pt"
     for epoch in range(1, max_epochs + 1):
+        query_heads, query_edges = query_groups[(epoch - 1) % len(query_groups)]
+        training_graph = mask_query_synthesis(graph, query_heads) if query_heads else graph
         loss = train_epoch(
-            model, graph, train_edges, candidate_tails, train_known, optimizer,
+            model, training_graph, query_edges, candidate_tails, train_known, optimizer,
             device, args.negatives, args.seed + epoch,
         )
         if args.phase == "select":
@@ -602,11 +682,15 @@ def main():
             "epochs": max_epochs,
             "mode": args.mode,
             "size": args.size,
+            "input_graph": graph_summary,
+            "layers": layer_count,
         }, indent=2) + "\n", encoding="utf-8")
         torch.save({
             "state_dict": model.state_dict(),
             "config": vars(args),
             "input_relations": graph["relations"],
+            "input_graph": graph_summary,
+            "layers": layer_count,
             "target_relations": TARGET_RELATIONS,
             "mof_ids": sorted(input_mofs),
             "tail_entities": all_tails,

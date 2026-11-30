@@ -9,9 +9,10 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 
-OUTPUT = Path(__file__).resolve().parent
-L2M3 = OUTPUT.parent
-LEGACY = L2M3.parent / "mofkg-lp"
+from project_paths import GRAPH_DATA as OUTPUT, L2M3_DATA as L2M3, PROJECT_ROOT
+
+
+LEGACY = PROJECT_ROOT.parent / "mofkg-lp"
 MOF_GRAPH = LEGACY / "data" / "MOF-full"
 INPUT_FIELDS = ("solution", "solvent", "metal_precursors", "organic_ligands", "other_precursors")
 SCALAR_FIELDS = ("synthesis_method", "temperature", "time", "pressure")
@@ -98,7 +99,7 @@ def original_cif_details(refcodes):
                 "doi": doi_key(fields["_journal_paper_doi"]),
                 "ccdc_number": deposit[1] if deposit else "",
                 "habit": habit if habit not in {"?", "."} else None,
-                "path": str(path.relative_to(L2M3.parent)),
+                "path": str(path.relative_to(PROJECT_ROOT.parent)),
             }
     return by_refcode, habit_labels
 
@@ -270,8 +271,8 @@ def build_graph(rows, original, papers, old_edges, original_cifs, habit_labels):
 
         records.append({
             "refcode": refcode, "doi": doi, "ccdc_number": deposit, "mof_id": mof_id,
-            "paper_id": paper_id, "cleaned_cif_file": "../" + row["cif_file"],
-            "original_csd_cif_in_legacy_repo": "../../" + original_cif["path"] if original_cif else "",
+            "paper_id": paper_id, "cleaned_cif_file": "../l2m3/" + row["cif_file"],
+            "original_csd_cif_in_legacy_repo": "../../../" + original_cif["path"] if original_cif else "",
             "matches_legacy_hasPaper": bool(old_papers),
             "colors_from_l2m3": json_text(colors),
             "material_shape_from_l2m3": json_text(shapes),
@@ -291,7 +292,7 @@ def main():
         raise ValueError("Raw and standardized Refcode sets differ")
     if {doi_key(row["doi"]) for row in rows} != papers.keys():
         raise ValueError("Crossref DOI coverage mismatch")
-    assets = L2M3.parent / "L2M3-master" / "assets" / "doi_refcode_list.json"
+    assets = PROJECT_ROOT.parent / "L2M3-master" / "assets" / "doi_refcode_list.json"
     with assets.open(encoding="utf-8") as file:
         pairs = {(item["refcode"].upper(), doi_key(item.get("doi") or "")) for item in json.load(file)}
     if any((row["refcode"], doi_key(row["doi"])) not in pairs for row in rows):

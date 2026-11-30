@@ -1,4 +1,5 @@
 source
 cif
-mofkg-lp/training_runs/
-mofkg-lp/__pycache__/
+__pycache__
+runs
+/output/result/benchmark/*/predictions.csv.gz

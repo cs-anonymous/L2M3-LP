@@ -1,2 +1,4 @@
 # PyTorch with CUDA is supplied by the host environment.
 ase==3.26.0
+scipy>=1.11
+scikit-learn==1.7.2

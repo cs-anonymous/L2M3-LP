@@ -5,7 +5,7 @@ import random
 from collections import Counter, defaultdict
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+from project_paths import DOI_GROUPED_SPLIT, GRAPH, GRAPH_DATA, SPLITS
 TARGET_RELATIONS = (
     "hasMetal", "hasLinker", "hasSolvent", "hasMethod",
     "hasOperation", "hasOtherPrecursor", "hasTemperatureRange", "hasTimeRange",
@@ -33,9 +33,9 @@ def choose_doi_groups(order, groups, target):
 
 
 def main():
-    graph_rows = read_csv(ROOT / "graph_7160" / "nodes.csv")
+    graph_rows = read_csv(GRAPH / "nodes.csv")
     mof_ids = {row["id"] for row in graph_rows if row["type"] == "MOF"}
-    records = [row for row in read_csv(ROOT / "csd_records.csv") if row["mof_id"] in mof_ids]
+    records = [row for row in read_csv(GRAPH_DATA / "csd_records.csv") if row["mof_id"] in mof_ids]
     if len(records) != 7160 or len({row["mof_id"] for row in records}) != 7160:
         raise ValueError("The 7,160-MOF graph and CSD record table do not match")
 
@@ -83,13 +83,13 @@ def main():
             "test_doi_group": "test" if row["doi"] in test_dois else "",
             "train_3000_doi_group": "train" if row["doi"] in train3000_dois else "",
         })
-    with (ROOT / "ablation_splits.csv").open("w", encoding="utf-8-sig", newline="") as file:
+    with (DOI_GROUPED_SPLIT).open("w", encoding="utf-8-sig", newline="") as file:
         writer = csv.DictWriter(file, fieldnames=list(split_rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(split_rows)
 
     triples = []
-    with (ROOT / "graph_7160" / "triples.tsv").open(encoding="utf-8") as file:
+    with (GRAPH / "triples.tsv").open(encoding="utf-8") as file:
         triples = [tuple(row) for row in csv.reader(file, delimiter="\t")]
     by_head_relation = defaultdict(list)
     for head, relation, tail in triples:
@@ -133,7 +133,7 @@ def main():
         row["unseen_tail_count_vs_train3000"] = sum(
             tail not in train_tails["train_3000"][relation] for _, tail in test_edges
         )
-    with (ROOT / "ablation_relation_stats.csv").open("w", encoding="utf-8-sig", newline="") as file:
+    with (SPLITS / "ablation_relation_stats.csv").open("w", encoding="utf-8-sig", newline="") as file:
         writer = csv.DictWriter(file, fieldnames=list(stats[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(stats)

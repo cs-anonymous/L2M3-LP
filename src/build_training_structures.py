@@ -7,7 +7,8 @@ from collections import Counter
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
-from build_publication import L2M3, OUTPUT, csv_rows
+from build_publication import OUTPUT, csv_rows
+from project_paths import DOI_GROUPED_SPLIT
 from cif_structure import SOURCE, derive_structure
 
 
@@ -17,7 +18,7 @@ def main():
     args = parser.parse_args()
     records = csv_rows(OUTPUT / "csd_records.csv")
     tasks = [
-        ("M0" + row["refcode"], L2M3 / row["cleaned_cif_file"].removeprefix("../"))
+        ("M0" + row["refcode"], (OUTPUT / row["cleaned_cif_file"]).resolve())
         for row in records
     ]
     if len(tasks) != 8790 or len({mof for mof, _ in tasks}) != len(tasks):
@@ -25,7 +26,7 @@ def main():
 
     mofs = {
         row["mof_id"]
-        for row in csv_rows(OUTPUT / "ablation_splits.csv")
+        for row in csv_rows(DOI_GROUPED_SPLIT)
     }
     targets = {
         mof for mof in mofs

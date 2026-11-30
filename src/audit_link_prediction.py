@@ -1,27 +1,38 @@
 """Compare saved models, frequency ranking, and random ranking on fixed candidates."""
 
 import json
+import argparse
 from collections import Counter, defaultdict
 from statistics import mean
 
 import numpy as np
 import torch
 
+from project_paths import GRAPH, RUNS, SPLITS
 from train_compgcn_pytorch import (
-    GRAPH, ROOT, SPLIT_FILE, MODES, TARGET_RELATIONS, CompGCN, build_graph,
-    read_csv, read_triples, selected_mofs,
+    SPLIT_FILE, MODES, TARGET_RELATIONS, CompGCN, build_graph,
+    read_csv, read_triples, select_synthesis_context, selected_mofs,
 )
 
 
-def score_checkpoint(mode, size, mofs, test, splits, publication, structure, nodes, candidates, device):
+def score_checkpoint(mode, size, tag, mofs, test, splits, publication, structure, nodes,
+                     synthesis_context, candidates, device):
+    run_tag = f"_{tag}" if tag else ""
     checkpoint = torch.load(
-        ROOT / "training_runs" / f"{mode}_{size}_final_seed42.pt", map_location="cpu",
+        RUNS / f"{mode}_{size}{run_tag}_final_seed42.pt",
+        map_location="cpu", weights_only=False,
     )
-    graph = build_graph(mode, splits, mofs.union(test), publication, structure, nodes)
+    saved_context = (
+        synthesis_context if checkpoint.get("config", {}).get("synthesis_context") else ()
+    )
+    graph = build_graph(
+        mode, splits, mofs.union(test), publication, structure, nodes, saved_context,
+    )
     assert list(graph["node_map"]) == checkpoint["node_ids"]
     model = CompGCN(
         len(graph["node_map"]), graph["type_count"], graph["relation_count"],
         graph["forward_count"], graph["identity_mask"],
+        layer_count=checkpoint.get("layers", 2),
     ).to(device)
     model.load_state_dict(checkpoint["state_dict"])
     model.eval()
@@ -81,7 +92,12 @@ def summarize(scores, candidates, test, labels):
 
 
 def main():
-    splits = read_csv(SPLIT_FILE)
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--split-file", type=lambda value: SPLITS / value,
+                        default=SPLIT_FILE)
+    parser.add_argument("--run-tag", default="paper_overlap")
+    args = parser.parse_args()
+    splits = read_csv(args.split_file)
     test = sorted(selected_mofs(splits, "test_1160"))
     train = {size: selected_mofs(splits, f"train_{size}") for size in (3000, 6000)}
     assert train[3000] <= train[6000]
@@ -110,6 +126,7 @@ def main():
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     for size, mofs in train.items():
         native = candidates_for(size)
+        synthesis_context = select_synthesis_context(triples, mofs)
         subsets = {"native": native, "common": common}
         indices = {
             relation: {tail: position for position, tail in enumerate(tails)}
@@ -124,7 +141,8 @@ def main():
         variants = {"frequency": frequency_scores}
         for mode in ("N", "S", "P", "SP"):
             variants[mode] = score_checkpoint(
-                mode, size, mofs, test, splits, publication, structure, nodes, native, device,
+                mode, size, args.run_tag, mofs, test, splits, publication, structure,
+                nodes, synthesis_context, native, device,
             )
         result[size] = {
             pool: {
@@ -136,7 +154,8 @@ def main():
             }
             for pool, candidates in subsets.items()
         }
-    path = ROOT / "training_runs" / "link_prediction_audit_seed42.json"
+    audit_tag = f"_{args.run_tag}" if args.run_tag else ""
+    path = RUNS / f"link_prediction_audit{audit_tag}_seed42.json"
     path.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     for size, pools in result.items():
         for pool, models in pools.items():
