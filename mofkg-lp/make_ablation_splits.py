@@ -49,12 +49,23 @@ def main():
     train3000_dois = choose_doi_groups(
         [doi for doi in order if doi not in test_dois], groups, 3000
     )
+    validation_order = [
+        doi for doi in order
+        if doi not in test_dois and doi not in train3000_dois
+    ]
+    random.Random(SEED + 1).shuffle(validation_order)
+    validation_dois = choose_doi_groups(validation_order, groups, 600)
     test = set().union(*(groups[doi] for doi in test_dois))
     train6000 = set().union(*(groups[doi] for doi in train_dois))
     train3000 = set().union(*(groups[doi] for doi in train3000_dois))
-    if (len(test), len(train6000), len(train3000)) != (1160, 6000, 3000):
+    validation = set().union(*(groups[doi] for doi in validation_dois))
+    train6000_fit = train6000 - validation
+    if (len(test), len(train6000), len(train3000), len(validation)) != (1160, 6000, 3000, 600):
         raise ValueError("Unexpected split sizes")
-    if test & train6000 or test & train3000 or train3000 - train6000:
+    if (
+        test & train6000 or test & train3000 or train3000 - train6000
+        or validation & train3000 or validation & test or train3000 - train6000_fit
+    ):
         raise ValueError("Nested split invariant failed")
 
     split_rows = []
@@ -67,11 +78,13 @@ def main():
             "test_1160": "test" if mof in test else "",
             "train_6000": "train" if mof in train6000 else "",
             "train_3000": "train" if mof in train3000 else "",
+            "validation_600": "validation" if mof in validation else "",
+            "train_6000_fit": "train" if mof in train6000_fit else "",
             "test_doi_group": "test" if row["doi"] in test_dois else "",
             "train_3000_doi_group": "train" if row["doi"] in train3000_dois else "",
         })
     with (ROOT / "ablation_splits.csv").open("w", encoding="utf-8-sig", newline="") as file:
-        writer = csv.DictWriter(file, fieldnames=list(split_rows[0]))
+        writer = csv.DictWriter(file, fieldnames=list(split_rows[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(split_rows)
 
@@ -86,6 +99,8 @@ def main():
         "test_1160": test,
         "train_6000": train6000,
         "train_3000": train3000,
+        "validation_600": validation,
+        "train_6000_fit": train6000_fit,
     }
     stats = []
     train_tails = {
@@ -119,7 +134,7 @@ def main():
             tail not in train_tails["train_3000"][relation] for _, tail in test_edges
         )
     with (ROOT / "ablation_relation_stats.csv").open("w", encoding="utf-8-sig", newline="") as file:
-        writer = csv.DictWriter(file, fieldnames=list(stats[0]))
+        writer = csv.DictWriter(file, fieldnames=list(stats[0]), lineterminator="\n")
         writer.writeheader()
         writer.writerows(stats)
 
@@ -134,6 +149,8 @@ def main():
     print({
         "test_mofs": len(test), "train6000_mofs": len(train6000),
         "train3000_mofs": len(train3000), "test_dois": len(test_dois),
+        "validation_mofs": len(validation), "validation_dois": len(validation_dois),
+        "train6000_fit_mofs": len(train6000_fit),
         "train6000_dois": len(train_dois), "train3000_dois": len(train3000_dois),
         "region_head_edge_counts": dict(region_counts),
     })
