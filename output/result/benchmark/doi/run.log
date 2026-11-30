@@ -1,2 +1,20 @@
 /home/kaititech/anaconda3/lib/python3.13/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
   import pynvml  # type: ignore[import]
+/home/kaititech/anaconda3/lib/python3.13/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/kaititech/anaconda3/lib/python3.13/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/kaititech/anaconda3/lib/python3.13/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+/home/kaititech/anaconda3/lib/python3.13/site-packages/torch/cuda/__init__.py:63: FutureWarning: The pynvml package is deprecated. Please install nvidia-ml-py instead. If you did not install pynvml directly, please report this to the maintainers of the package that installed pynvml for you.
+  import pynvml  # type: ignore[import]
+doi: all three neural checkpoints scored
+doi: hasMethod path scores ready
+doi: hasLinker path scores ready
+doi: hasSolvent path scores ready
+doi: hasMetal path scores ready
+doi: hasOperation path scores ready
+doi: hasOtherPrecursor path scores ready
+doi: hasTemperatureRange path scores ready
+doi: hasTimeRange path scores ready
+{"frequency": 0.5078454771365402, "compgcn": 0.5070355414751582, "conve": 0.5487462867022772, "complex": 0.5176218148798785, "kernel_knn": 0.6368921402804893, "joint_path": 0.6603638303151025, "paper_vote": 0.5078454771365402, "path_exists": 0.5078710088427958, "path_count": 0.5378864166049573}

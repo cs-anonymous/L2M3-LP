@@ -1,0 +1,523 @@
+{
+  "split": "doi",
+  "split_file": "ablation_splits.csv",
+  "training_mofs": 6000,
+  "test_mofs": 1160,
+  "test_mofs_with_train_doi": 0,
+  "methods": {
+    "frequency": "频率",
+    "compgcn": "GNN",
+    "conve": "ConvE",
+    "complex": "ComplEx",
+    "kernel_knn": "加权图核近邻",
+    "joint_path": "联合路径置信度",
+    "paper_vote": "同论文投票"
+  },
+  "macro": {
+    "frequency": {
+      "mrr": 0.5078454771365402,
+      "hits_at_1": 0.3429345391298265,
+      "hits_at_3": 0.6099365375236545,
+      "hits_at_10": 0.8111426077726811
+    },
+    "compgcn": {
+      "mrr": 0.5070355414751582,
+      "hits_at_1": 0.3427855522406728,
+      "hits_at_3": 0.6035456810618802,
+      "hits_at_10": 0.8115245903436916
+    },
+    "conve": {
+      "mrr": 0.5487462867022772,
+      "hits_at_1": 0.3929353421762335,
+      "hits_at_3": 0.6545380921372049,
+      "hits_at_10": 0.8444468142207106
+    },
+    "complex": {
+      "mrr": 0.5176218148798785,
+      "hits_at_1": 0.3562857101549171,
+      "hits_at_3": 0.6243469597960967,
+      "hits_at_10": 0.8162597682217614
+    },
+    "kernel_knn": {
+      "mrr": 0.6368921402804893,
+      "hits_at_1": 0.4874307358772188,
+      "hits_at_3": 0.7491908904758807,
+      "hits_at_10": 0.9008520341553595
+    },
+    "joint_path": {
+      "mrr": 0.6603638303151025,
+      "hits_at_1": 0.5131584525590976,
+      "hits_at_3": 0.7735518458777302,
+      "hits_at_10": 0.9212247894316556
+    },
+    "paper_vote": {
+      "mrr": 0.5078454771365402,
+      "hits_at_1": 0.3429345391298265,
+      "hits_at_3": 0.6099365375236545,
+      "hits_at_10": 0.8111426077726811
+    }
+  },
+  "relations": {
+    "hasMetal": {
+      "candidate_tails": 980,
+      "observed_edges": 1308,
+      "covered_edges": 1143,
+      "candidate_coverage": 0.8738532110091743,
+      "methods": {
+        "frequency": {
+          "mrr": 0.13260292665593545,
+          "covered_edges": 1143,
+          "hits_at_1": 0.047244094488188976,
+          "hits_at_3": 0.1268591426071741,
+          "hits_at_10": 0.32458442694663164
+        },
+        "compgcn": {
+          "mrr": 0.13181554742874715,
+          "covered_edges": 1143,
+          "hits_at_1": 0.047244094488188976,
+          "hits_at_3": 0.1268591426071741,
+          "hits_at_10": 0.321084864391951
+        },
+        "conve": {
+          "mrr": 0.3779539328197932,
+          "covered_edges": 1143,
+          "hits_at_1": 0.25021872265966755,
+          "hits_at_3": 0.44881889763779526,
+          "hits_at_10": 0.6229221347331584
+        },
+        "complex": {
+          "mrr": 0.14541636522508006,
+          "covered_edges": 1143,
+          "hits_at_1": 0.048118985126859144,
+          "hits_at_3": 0.16272965879265092,
+          "hits_at_10": 0.3569553805774278
+        },
+        "kernel_knn": {
+          "mrr": 0.4689452064804207,
+          "covered_edges": 1143,
+          "hits_at_1": 0.3429571303587052,
+          "hits_at_3": 0.537182852143482,
+          "hits_at_10": 0.7121609798775154
+        },
+        "joint_path": {
+          "mrr": 0.5545167295504515,
+          "covered_edges": 1143,
+          "hits_at_1": 0.4111986001749781,
+          "hits_at_3": 0.6509186351706037,
+          "hits_at_10": 0.8276465441819773
+        },
+        "paper_vote": {
+          "mrr": 0.13260292665593545,
+          "covered_edges": 1143,
+          "hits_at_1": 0.047244094488188976,
+          "hits_at_3": 0.1268591426071741,
+          "hits_at_10": 0.32458442694663164
+        }
+      }
+    },
+    "hasLinker": {
+      "candidate_tails": 594,
+      "observed_edges": 477,
+      "covered_edges": 358,
+      "candidate_coverage": 0.750524109014675,
+      "methods": {
+        "frequency": {
+          "mrr": 0.221788904047258,
+          "covered_edges": 358,
+          "hits_at_1": 0.1005586592178771,
+          "hits_at_3": 0.24860335195530725,
+          "hits_at_10": 0.49441340782122906
+        },
+        "compgcn": {
+          "mrr": 0.22224292701242387,
+          "covered_edges": 358,
+          "hits_at_1": 0.1005586592178771,
+          "hits_at_3": 0.24860335195530725,
+          "hits_at_10": 0.49441340782122906
+        },
+        "conve": {
+          "mrr": 0.19343437017930915,
+          "covered_edges": 358,
+          "hits_at_1": 0.09497206703910614,
+          "hits_at_3": 0.19273743016759776,
+          "hits_at_10": 0.43575418994413406
+        },
+        "complex": {
+          "mrr": 0.22124640503188558,
+          "covered_edges": 358,
+          "hits_at_1": 0.09776536312849161,
+          "hits_at_3": 0.2569832402234637,
+          "hits_at_10": 0.5
+        },
+        "kernel_knn": {
+          "mrr": 0.45872058926313647,
+          "covered_edges": 358,
+          "hits_at_1": 0.31843575418994413,
+          "hits_at_3": 0.5754189944134078,
+          "hits_at_10": 0.7150837988826816
+        },
+        "joint_path": {
+          "mrr": 0.49729058194739517,
+          "covered_edges": 358,
+          "hits_at_1": 0.3659217877094972,
+          "hits_at_3": 0.5810055865921788,
+          "hits_at_10": 0.7513966480446927
+        },
+        "paper_vote": {
+          "mrr": 0.221788904047258,
+          "covered_edges": 358,
+          "hits_at_1": 0.1005586592178771,
+          "hits_at_3": 0.24860335195530725,
+          "hits_at_10": 0.49441340782122906
+        }
+      }
+    },
+    "hasSolvent": {
+      "candidate_tails": 88,
+      "observed_edges": 1688,
+      "covered_edges": 1678,
+      "candidate_coverage": 0.9940758293838863,
+      "methods": {
+        "frequency": {
+          "mrr": 0.6619076726578969,
+          "covered_edges": 1678,
+          "hits_at_1": 0.5214541120381406,
+          "hits_at_3": 0.7616209773539928,
+          "hits_at_10": 0.9201430274135876
+        },
+        "compgcn": {
+          "mrr": 0.6592130843402978,
+          "covered_edges": 1678,
+          "hits_at_1": 0.5202622169249106,
+          "hits_at_3": 0.7550655542312277,
+          "hits_at_10": 0.9266984505363528
+        },
+        "conve": {
+          "mrr": 0.6579422569456574,
+          "covered_edges": 1678,
+          "hits_at_1": 0.5226460071513707,
+          "hits_at_3": 0.7467222884386174,
+          "hits_at_10": 0.9106078665077473
+        },
+        "complex": {
+          "mrr": 0.663000925271133,
+          "covered_edges": 1678,
+          "hits_at_1": 0.5220500595947557,
+          "hits_at_3": 0.767580452920143,
+          "hits_at_10": 0.9231227651966627
+        },
+        "kernel_knn": {
+          "mrr": 0.7220783699110289,
+          "covered_edges": 1678,
+          "hits_at_1": 0.5965435041716329,
+          "hits_at_3": 0.8176400476758046,
+          "hits_at_10": 0.9368295589988082
+        },
+        "joint_path": {
+          "mrr": 0.7272258756156195,
+          "covered_edges": 1678,
+          "hits_at_1": 0.6013110846245531,
+          "hits_at_3": 0.8241954707985697,
+          "hits_at_10": 0.9439809296781884
+        },
+        "paper_vote": {
+          "mrr": 0.6619076726578969,
+          "covered_edges": 1678,
+          "hits_at_1": 0.5214541120381406,
+          "hits_at_3": 0.7616209773539928,
+          "hits_at_10": 0.9201430274135876
+        }
+      }
+    },
+    "hasMethod": {
+      "candidate_tails": 10,
+      "observed_edges": 1151,
+      "covered_edges": 1151,
+      "candidate_coverage": 1.0,
+      "methods": {
+        "frequency": {
+          "mrr": 0.7560092673037938,
+          "covered_edges": 1151,
+          "hits_at_1": 0.5169417897480452,
+          "hits_at_3": 1.0,
+          "hits_at_10": 1.0
+        },
+        "compgcn": {
+          "mrr": 0.7560092673037938,
+          "covered_edges": 1151,
+          "hits_at_1": 0.5169417897480452,
+          "hits_at_3": 1.0,
+          "hits_at_10": 1.0
+        },
+        "conve": {
+          "mrr": 0.8229772592500656,
+          "covered_edges": 1151,
+          "hits_at_1": 0.6750651607298002,
+          "hits_at_3": 0.9774109470026064,
+          "hits_at_10": 1.0
+        },
+        "complex": {
+          "mrr": 0.7972777295105705,
+          "covered_edges": 1151,
+          "hits_at_1": 0.5994787141615986,
+          "hits_at_3": 1.0,
+          "hits_at_10": 1.0
+        },
+        "kernel_knn": {
+          "mrr": 0.8599768317405154,
+          "covered_edges": 1151,
+          "hits_at_1": 0.7263249348392702,
+          "hits_at_3": 0.998262380538662,
+          "hits_at_10": 1.0
+        },
+        "joint_path": {
+          "mrr": 0.8697509412105415,
+          "covered_edges": 1151,
+          "hits_at_1": 0.7445699391833188,
+          "hits_at_3": 0.9991311902693311,
+          "hits_at_10": 1.0
+        },
+        "paper_vote": {
+          "mrr": 0.7560092673037938,
+          "covered_edges": 1151,
+          "hits_at_1": 0.5169417897480452,
+          "hits_at_3": 1.0,
+          "hits_at_10": 1.0
+        }
+      }
+    },
+    "hasOperation": {
+      "candidate_tails": 5,
+      "observed_edges": 782,
+      "covered_edges": 782,
+      "candidate_coverage": 1.0,
+      "methods": {
+        "frequency": {
+          "mrr": 0.7792625745950554,
+          "covered_edges": 782,
+          "hits_at_1": 0.6176470588235294,
+          "hits_at_3": 0.9194373401534527,
+          "hits_at_10": 1.0
+        },
+        "compgcn": {
+          "mrr": 0.7792625745950554,
+          "covered_edges": 782,
+          "hits_at_1": 0.6176470588235294,
+          "hits_at_3": 0.9194373401534527,
+          "hits_at_10": 1.0
+        },
+        "conve": {
+          "mrr": 0.7532821824381926,
+          "covered_edges": 782,
+          "hits_at_1": 0.5754475703324808,
+          "hits_at_3": 0.9514066496163683,
+          "hits_at_10": 1.0
+        },
+        "complex": {
+          "mrr": 0.7623188405797101,
+          "covered_edges": 782,
+          "hits_at_1": 0.5869565217391305,
+          "hits_at_3": 0.9565217391304348,
+          "hits_at_10": 1.0
+        },
+        "kernel_knn": {
+          "mrr": 0.8097186700767264,
+          "covered_edges": 782,
+          "hits_at_1": 0.6751918158567775,
+          "hits_at_3": 0.9539641943734015,
+          "hits_at_10": 1.0
+        },
+        "joint_path": {
+          "mrr": 0.8219948849104859,
+          "covered_edges": 782,
+          "hits_at_1": 0.6892583120204604,
+          "hits_at_3": 0.9539641943734015,
+          "hits_at_10": 1.0
+        },
+        "paper_vote": {
+          "mrr": 0.7792625745950554,
+          "covered_edges": 782,
+          "hits_at_1": 0.6176470588235294,
+          "hits_at_3": 0.9194373401534527,
+          "hits_at_10": 1.0
+        }
+      }
+    },
+    "hasOtherPrecursor": {
+      "candidate_tails": 73,
+      "observed_edges": 270,
+      "covered_edges": 248,
+      "candidate_coverage": 0.9185185185185185,
+      "methods": {
+        "frequency": {
+          "mrr": 0.5045914891442245,
+          "covered_edges": 248,
+          "hits_at_1": 0.3629032258064516,
+          "hits_at_3": 0.6008064516129032,
+          "hits_at_10": 0.75
+        },
+        "compgcn": {
+          "mrr": 0.5048542341470752,
+          "covered_edges": 248,
+          "hits_at_1": 0.3629032258064516,
+          "hits_at_3": 0.6008064516129032,
+          "hits_at_10": 0.75
+        },
+        "conve": {
+          "mrr": 0.5298804435212242,
+          "covered_edges": 248,
+          "hits_at_1": 0.39919354838709675,
+          "hits_at_3": 0.6169354838709677,
+          "hits_at_10": 0.7862903225806451
+        },
+        "complex": {
+          "mrr": 0.49982730847873746,
+          "covered_edges": 248,
+          "hits_at_1": 0.3629032258064516,
+          "hits_at_3": 0.5725806451612904,
+          "hits_at_10": 0.75
+        },
+        "kernel_knn": {
+          "mrr": 0.6074968578119916,
+          "covered_edges": 248,
+          "hits_at_1": 0.4838709677419355,
+          "hits_at_3": 0.6693548387096774,
+          "hits_at_10": 0.842741935483871
+        },
+        "joint_path": {
+          "mrr": 0.6279786972938566,
+          "covered_edges": 248,
+          "hits_at_1": 0.5080645161290323,
+          "hits_at_3": 0.7137096774193549,
+          "hits_at_10": 0.8467741935483871
+        },
+        "paper_vote": {
+          "mrr": 0.5045914891442245,
+          "covered_edges": 248,
+          "hits_at_1": 0.3629032258064516,
+          "hits_at_3": 0.6008064516129032,
+          "hits_at_10": 0.75
+        }
+      }
+    },
+    "hasTemperatureRange": {
+      "candidate_tails": 6,
+      "observed_edges": 875,
+      "covered_edges": 875,
+      "candidate_coverage": 1.0,
+      "methods": {
+        "frequency": {
+          "mrr": 0.4576571428571428,
+          "covered_edges": 875,
+          "hits_at_1": 0.2102857142857143,
+          "hits_at_3": 0.6011428571428571,
+          "hits_at_10": 1.0
+        },
+        "compgcn": {
+          "mrr": 0.4539428571428572,
+          "covered_edges": 875,
+          "hits_at_1": 0.2102857142857143,
+          "hits_at_3": 0.5565714285714286,
+          "hits_at_10": 1.0
+        },
+        "conve": {
+          "mrr": 0.5301714285714285,
+          "covered_edges": 875,
+          "hits_at_1": 0.31542857142857145,
+          "hits_at_3": 0.6571428571428571,
+          "hits_at_10": 1.0
+        },
+        "complex": {
+          "mrr": 0.5031428571428571,
+          "covered_edges": 875,
+          "hits_at_1": 0.2742857142857143,
+          "hits_at_3": 0.64,
+          "hits_at_10": 1.0
+        },
+        "kernel_knn": {
+          "mrr": 0.5705333333333333,
+          "covered_edges": 875,
+          "hits_at_1": 0.3462857142857143,
+          "hits_at_3": 0.7348571428571429,
+          "hits_at_10": 1.0
+        },
+        "joint_path": {
+          "mrr": 0.5853904761904762,
+          "covered_edges": 875,
+          "hits_at_1": 0.3702857142857143,
+          "hits_at_3": 0.7451428571428571,
+          "hits_at_10": 1.0
+        },
+        "paper_vote": {
+          "mrr": 0.4576571428571428,
+          "covered_edges": 875,
+          "hits_at_1": 0.2102857142857143,
+          "hits_at_3": 0.6011428571428571,
+          "hits_at_10": 1.0
+        }
+      }
+    },
+    "hasTimeRange": {
+      "candidate_tails": 7,
+      "observed_edges": 1037,
+      "covered_edges": 1037,
+      "candidate_coverage": 1.0,
+      "methods": {
+        "frequency": {
+          "mrr": 0.5489438398310145,
+          "covered_edges": 1037,
+          "hits_at_1": 0.36644165863066536,
+          "hits_at_3": 0.6210221793635486,
+          "hits_at_10": 1.0
+        },
+        "compgcn": {
+          "mrr": 0.5489438398310145,
+          "covered_edges": 1037,
+          "hits_at_1": 0.36644165863066536,
+          "hits_at_3": 0.6210221793635486,
+          "hits_at_10": 1.0
+        },
+        "conve": {
+          "mrr": 0.5243284198925472,
+          "covered_edges": 1037,
+          "hits_at_1": 0.3105110896817743,
+          "hits_at_3": 0.6451301832208293,
+          "hits_at_10": 1.0
+        },
+        "complex": {
+          "mrr": 0.548744087799054,
+          "covered_edges": 1037,
+          "hits_at_1": 0.35872709739633557,
+          "hits_at_3": 0.6383799421407907,
+          "hits_at_10": 1.0
+        },
+        "kernel_knn": {
+          "mrr": 0.5976672636267621,
+          "covered_edges": 1037,
+          "hits_at_1": 0.4098360655737705,
+          "hits_at_3": 0.7068466730954677,
+          "hits_at_10": 1.0
+        },
+        "joint_path": {
+          "mrr": 0.5987624558019929,
+          "covered_edges": 1037,
+          "hits_at_1": 0.4146576663452266,
+          "hits_at_3": 0.7203471552555448,
+          "hits_at_10": 1.0
+        },
+        "paper_vote": {
+          "mrr": 0.5489438398310145,
+          "covered_edges": 1037,
+          "hits_at_1": 0.36644165863066536,
+          "hits_at_3": 0.6210221793635486,
+          "hits_at_10": 1.0
+        }
+      }
+    }
+  },
+  "checkpoints": {
+    "compgcn": "SP_6000_doi_grouped_synthesis_context_final_seed42.pt",
+    "conve": "conve_6000_doi_grouped_seed42.pt",
+    "complex": "complex_6000_doi_grouped_seed42.pt"
+  }
+}

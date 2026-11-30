@@ -15,3 +15,11 @@ OUTPUT = PROJECT_ROOT / "output"
 RESULTS = OUTPUT / "result"
 RUNS = OUTPUT / "runs"
 BENCHMARK = RESULTS / "benchmark"
+
+
+def resolve_split_file(value):
+    """Accept a project path or the basename of a bundled split."""
+    path = Path(value)
+    if path.is_absolute() or path.exists():
+        return path
+    return SPLITS / path

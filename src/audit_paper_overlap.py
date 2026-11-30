@@ -6,7 +6,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from statistics import mean
 
-from project_paths import GRAPH, GRAPH_DATA, PAPER_OVERLAP_SPLIT, RUNS, SPLITS
+from project_paths import GRAPH, GRAPH_DATA, PAPER_OVERLAP_SPLIT, RUNS, resolve_split_file
 from train_compgcn_pytorch import TARGET_RELATIONS, read_csv, read_triples
 
 
@@ -120,7 +120,7 @@ def rank_metrics(train_mofs, test_mofs, doi_by_mof, triples):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--split-file", type=lambda value: SPLITS / value,
+    parser.add_argument("--split-file", type=resolve_split_file,
                         default=PAPER_OVERLAP_SPLIT)
     args = parser.parse_args()
 

@@ -23,7 +23,7 @@ from train_path_ranker import PathFeatures, evaluate, fit_scores, rank_order, sy
 METHODS = (
     ("frequency", "频率"), ("compgcn", "GNN"), ("conve", "ConvE"), ("complex", "ComplEx"),
     ("kernel_knn", "加权图核近邻"), ("joint_path", "联合路径置信度"),
-    ("paper_vote", "同论文投票"), ("path_exists", "三跳存在"), ("path_count", "三跳计数"),
+    ("paper_vote", "同论文投票"),
 )
 RELATIONS = {
     "hasMetal": "金属前驱体", "hasLinker": "有机配体", "hasSolvent": "溶剂",
@@ -47,14 +47,12 @@ def path_predictions(split_file, relation, exclude_own_doi):
         test_data = builder.extract(test, train, exclude_own_doi, relation, all_inventory=False)
         scores, detail = fit_scores(fit_data, validation_data, test_data)
         heads, tails, gold, features, _ = test_data
-        path_count = features["hasKernel.shared_witnesses"]
         return {
             "heads": heads, "tails": tails, "gold": gold, "path_model": detail,
             "scores": {
                 "frequency": features["prior.training_mof_count"],
                 "kernel_knn": features["hasKernel.top50_weighted_votes"],
                 "joint_path": scores, "paper_vote": features["hasPaper.supporting_mofs"],
-                "path_exists": (path_count > 0).astype(np.float32), "path_count": path_count,
             },
         }
 
@@ -80,22 +78,24 @@ def neural_predictions(split_file, tag, triples, train, heads, candidates, devic
 
 
 def write_comparison(path, relations, macro):
+    metrics = (("mrr", "MRR"), ("hits_at_1", "Hits@1"), ("hits_at_3", "Hits@3"),
+               ("hits_at_10", "Hits@10"))
     with path.open("w", encoding="utf-8-sig", newline="") as file:
         writer = csv.writer(file)
-        writer.writerow(("指标", *(label for _, label in METHODS)))
-        labels = (("mrr", "MRR"), ("hits_at_1", "Hits@1"), ("hits_at_3", "Hits@3"),
-                  ("hits_at_10", "Hits@10"))
-        for metric, label in labels:
-            writer.writerow((f"宏平均 {label}", *(macro[method][metric] for method, _ in METHODS)))
-        for metric, label in labels:
-            for relation in TARGET_RELATIONS:
-                writer.writerow((f"{RELATIONS[relation]} {label}", *(
-                    relations[relation]["methods"][method][metric] for method, _ in METHODS
-                )))
-        for relation in TARGET_RELATIONS:
-            writer.writerow((f"{RELATIONS[relation]}候选覆盖率", *(
-                relations[relation]["candidate_coverage"] for _ in METHODS
-            )))
+        writer.writerow((
+            "方法",
+            *(f"宏平均 {label}" for _, label in metrics),
+            *(f"{RELATIONS[relation]} {label}" for _, label in metrics for relation in TARGET_RELATIONS),
+            *(f"{RELATIONS[relation]}候选覆盖率" for relation in TARGET_RELATIONS),
+        ))
+        for method, label in METHODS:
+            writer.writerow((
+                label,
+                *(macro[method][metric] for metric, _ in metrics),
+                *(relations[relation]["methods"][method][metric]
+                  for metric, _ in metrics for relation in TARGET_RELATIONS),
+                *(relations[relation]["candidate_coverage"] for relation in TARGET_RELATIONS),
+            ))
 
 
 def benchmark(split, jobs, device, out, top_k):

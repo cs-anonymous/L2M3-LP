@@ -8,7 +8,7 @@ from statistics import mean
 import numpy as np
 import torch
 
-from project_paths import GRAPH, RUNS, SPLITS
+from project_paths import GRAPH, RUNS, resolve_split_file
 from train_compgcn_pytorch import (
     SPLIT_FILE, MODES, TARGET_RELATIONS, CompGCN, build_graph,
     read_csv, read_triples, select_synthesis_context, selected_mofs,
@@ -93,7 +93,7 @@ def summarize(scores, candidates, test, labels):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--split-file", type=lambda value: SPLITS / value,
+    parser.add_argument("--split-file", type=resolve_split_file,
                         default=SPLIT_FILE)
     parser.add_argument("--run-tag", default="paper_overlap")
     args = parser.parse_args()
