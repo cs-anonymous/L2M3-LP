@@ -21,7 +21,7 @@ MODES = {"S": {"hasBond", "hasKernel", "subKernel"},
                 "hasPaper", "hasAuthor", "hasJournal", "hasColor", "hasHabit"}}
 TARGET_RELATIONS = (
     "hasMetal", "hasLinker", "hasSolvent", "hasMethod",
-    "hasOperation", "hasOtherPrecursor", "hasTemperatureRange", "hasTimeRange",
+    "hasOperation", "hasOtherPrecursor", "hasTemperatureRange", "hasTimeRange", "hasSolution",
 )
 SPLIT_FILE = PAPER_OVERLAP_SPLIT
 
@@ -150,38 +150,24 @@ class CompGCNLayer(nn.Module):
         return output, self.relation_projection(relation_features)
 
 
-class CompGCN(nn.Module):
-    def __init__(self, node_count, type_count, relation_count, forward_count,
-                 identity_mask, width=128, bases=16, dropout=0.2, layer_count=2):
+class GraphComplEx(nn.Module):
+    def __init__(self, node_count, type_count, identity_mask, width):
         super().__init__()
         self.node_type = nn.Embedding(type_count, width)
         self.node_identity = nn.Embedding(node_count, width)
         nn.init.xavier_uniform_(self.node_type.weight)
         nn.init.zeros_(self.node_identity.weight)
         self.register_buffer("identity_mask", identity_mask.float().unsqueeze(-1))
-        self.forward_count = forward_count
-        self.relation_base = nn.Parameter(torch.empty(bases, width))
-        self.relation_coeff = nn.Parameter(torch.empty(relation_count, bases))
-        nn.init.xavier_uniform_(self.relation_base)
-        nn.init.xavier_uniform_(self.relation_coeff)
-        self.layers = nn.ModuleList([
-            CompGCNLayer(width, dropout) for _ in range(layer_count)
-        ])
+
+    def init_decoder(self, node_count, width):
         self.head_projection = nn.Linear(width, 128)
         self.tail_embedding = nn.Parameter(torch.empty(node_count, 128))
         self.target_relation = nn.Parameter(torch.empty(len(TARGET_RELATIONS), 128))
         nn.init.xavier_uniform_(self.tail_embedding)
         nn.init.xavier_uniform_(self.target_relation)
 
-    def encode(self, node_types, src, dst, relation, norm, forward_relation):
-        identity = self.node_identity.weight * self.identity_mask
-        x = self.node_type(node_types) + identity
-        relation_features = self.relation_coeff @ self.relation_base
-        for layer in self.layers:
-            x, relation_features = layer(
-                x, relation_features, src, dst, relation, norm, forward_relation
-            )
-        return self.head_projection(x)
+    def initial_features(self, node_types):
+        return self.node_type(node_types) + self.node_identity.weight * self.identity_mask
 
     def score_pairs(self, heads, relation, tails):
         h = heads.reshape(-1, 2, 64)
@@ -198,6 +184,30 @@ class CompGCN(nn.Module):
         hr_real = h[:, 0] * r[:, 0] - h[:, 1] * r[:, 1]
         hr_imag = h[:, 0] * r[:, 1] + h[:, 1] * r[:, 0]
         return hr_real @ tails[:, 0].T + hr_imag @ tails[:, 1].T
+
+
+class CompGCN(GraphComplEx):
+    def __init__(self, node_count, type_count, relation_count, forward_count,
+                 identity_mask, width=128, bases=16, dropout=0.2, layer_count=2):
+        super().__init__(node_count, type_count, identity_mask, width)
+        self.forward_count = forward_count
+        self.relation_base = nn.Parameter(torch.empty(bases, width))
+        self.relation_coeff = nn.Parameter(torch.empty(relation_count, bases))
+        nn.init.xavier_uniform_(self.relation_base)
+        nn.init.xavier_uniform_(self.relation_coeff)
+        self.layers = nn.ModuleList([
+            CompGCNLayer(width, dropout) for _ in range(layer_count)
+        ])
+        self.init_decoder(node_count, width)
+
+    def encode(self, node_types, src, dst, relation, norm, forward_relation):
+        x = self.initial_features(node_types)
+        relation_features = self.relation_coeff @ self.relation_base
+        for layer in self.layers:
+            x, relation_features = layer(
+                x, relation_features, src, dst, relation, norm, forward_relation
+            )
+        return self.head_projection(x)
 
 
 def build_graph(mode, split_rows, input_mofs, publication_edges, structure_edges,
@@ -432,8 +442,8 @@ def train_epoch(model, graph, train_edges, candidate_tails, train_known, optimiz
         positive_mask = torch.zeros(
             (len(graph["node_map"]), len(candidates)), dtype=torch.bool, device=device
         )
-        for head, tail in positives:
-            positive_mask[graph["node_map"][head], candidate_lookup[tail]] = True
+        positive_columns = torch.tensor([candidate_lookup[tail] for _, tail in positives], device=device)
+        positive_mask[head_ids, positive_columns] = True
         allowed_negatives = len(candidates) - positive_mask.sum(dim=1)
         keep = allowed_negatives[head_ids] > 0
         head_ids, tail_ids = head_ids[keep], tail_ids[keep]

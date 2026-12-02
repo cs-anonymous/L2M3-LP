@@ -64817,6 +64817,7 @@ P21ce601ddd7,Precursor,"3,6-dioxaoctano-1,8-diamine",{},L2M3
 P21d06b16daf,Precursor,Er(NO3)3·nH2O,{},L2M3
 P21d26113b25,Precursor,Co0,{},L2M3
 P21d31c8bd1f,Precursor,triphenylphosphine,"{""chemical_identifier"":""RIOQSEWOXXDEQQ-UHFFFAOYSA-N""}",L2M3
+P21d787f2c8e,Precursor,magnesium sulfate,"{""chemical_identifier"":""CSNNHWWHGAXBCP-UHFFFAOYSA-L""}",L2M3
 P21d79d37e5e,Precursor,Ce(NO3)3·6H2O,{},L2M3
 P21dc275c81a,Precursor,chelidamic acid,{},L2M3
 P21dcfd84608,Precursor,Ni(OH)2,{},L2M3
@@ -64844,6 +64845,7 @@ P2203bce3474,Precursor,maleic acid,"{""chemical_identifier"":""VZCYOOQTPOCHFL-UP
 P2204a12fb83,Precursor,anhydrous copper(ii) chloride,{},L2M3
 P2205b9f0124,Precursor,disodium adipate,"{""chemical_identifier"":""KYKFCSHPTAVNJD-UHFFFAOYSA-L""}",L2M3
 P220707aa99b,Precursor,"2,4'-bipyridine","{""chemical_identifier"":""RMHQDKYZXJVCME-UHFFFAOYSA-N""}",L2M3
+P2207aa6fca9,Precursor,n-heptane,{},L2M3
 P2207d61c358,Precursor,K2[PdCl4],{},L2M3
 P2208838edc2,Precursor,imidazole,"{""chemical_identifier"":""RAXXELZNTBOGNW-UHFFFAOYSA-N""}",L2M3
 P220b8664d62,Precursor,"4,4'-bipyridine","{""chemical_identifier"":""MWVTWFVJZLCBMC-UHFFFAOYSA-N""}",L2M3
@@ -65460,6 +65462,7 @@ P270d3a6122d,Precursor,1-hydroxy-2-naphthoic acid,"{""chemical_identifier"":""SJ
 P270dd302afa,Precursor,WO3,{},L2M3
 P2710b4a573f,Precursor,Cd(CH3COO)2·H2O,{},L2M3
 P27126ad8484,Precursor,h3cta acid,{},L2M3
+P271519b3cc2,Precursor,wet tetrahydrofuran,{},L2M3
 P271d264f638,Precursor,sodium iodide,{},L2M3
 P27204fc58df,Precursor,aqueous ammonia,{},L2M3
 P27232f034d9,Precursor,Gd(CH3COO)3·4H2O,{},L2M3
@@ -65574,6 +65577,7 @@ P27f77653ee9,Precursor,ethylene glycol,"{""chemical_identifier"":""LYCAIKOWRPUZT
 P27fbdafaefa,Precursor,mercury(ii) thiocyanate,{},L2M3
 P27fe2f26819,Precursor,cyclopentylphosphonic acid,"{""chemical_identifier"":""HBYXSLLRTLMMNK-UHFFFAOYSA-N""}",L2M3
 P27ff09159e5,Precursor,n-(2-aminoethyl)piperazine,"{""chemical_identifier"":""IMUDHTPIFIBORV-UHFFFAOYSA-N""}",L2M3
+P280084394f7,Precursor,"1,3-dibromopropane",{},L2M3
 P2807087fb92,Precursor,CuNO3·3H2O,{},L2M3
 P2807a9e77c9,Precursor,K4Sn9,{},L2M3
 P2808b889ddc,Precursor,l-cysteic acid,"{""chemical_identifier"":""XVOYSCVBGLVSOL-REOHCLBHSA-N""}",L2M3
@@ -65697,6 +65701,7 @@ P28e62c83271,Precursor,4-(4-pyridinyl)benzoic acid,"{""chemical_identifier"":""D
 P28e65e1d0bb,Precursor,K4[Zr(C2O4)4]·5H2O,{},L2M3
 P28e9e7e5ca4,Precursor,"2,6-diphenylpyrazine","{""chemical_identifier"":""PHTOUDMCYGFCNT-UHFFFAOYSA-N""}",L2M3
 P28ed6d0852d,Precursor,"4,4'-dipyridyl disulfide","{""chemical_identifier"":""CHEBI:41814""}",L2M3
+P28f1f014897,Precursor,hot toluene,{},L2M3
 P28f2879c102,Precursor,Mn(OAC)2·4H2O,{},L2M3
 P28f40f227b9,Precursor,methyl isonicotinate,"{""chemical_identifier"":""OLXYLDUSSBULGU-UHFFFAOYSA-N""}",L2M3
 P28fbe21e9d9,Precursor,Ni(NO3)2·6H2O,{},L2M3
@@ -65950,6 +65955,7 @@ P2b4cd59f7b9,Precursor,ErCl3·6H2O,{},L2M3
 P2b4ec7e0a6c,Precursor,toluene,"{""chemical_identifier"":""YXFVVABEGXRONW-UHFFFAOYSA-N""}",L2M3
 P2b4f896a385,Precursor,"1,4-cyclohexanedicarboxylic","{""chemical_identifier"":""PXGZQGDTEZPERC-UHFFFAOYSA-N""}",L2M3
 P2b525a21c56,Precursor,dioxane,{},L2M3
+P2b563a5b9dc,Precursor,hexanes,{},L2M3
 P2b5abff0227,Precursor,H4SiW12O40·xH2O,{},L2M3
 P2b5dad95e70,Precursor,Ce(CH3COO)3,{},L2M3
 P2b6128bfa12,Precursor,nickel formate,{},L2M3
@@ -66090,6 +66096,7 @@ P2c58f2328f1,Precursor,Co(ox)·2H2O,{},L2M3
 P2c5b823cd48,Precursor,H4SiW12O40·12H2O,{},L2M3
 P2c5bcda19f3,Precursor,Pb(ClO4)2·3H2O,{},L2M3
 P2c5d445eafc,Precursor,4-nitro-1h-pyrazole,"{""chemical_identifier"":""XORHNJQEWQGXCN-UHFFFAOYSA-N""}",L2M3
+P2c5ddefc23c,Precursor,aqueous solution,{},L2M3
 P2c5f175cd8b,Precursor,sebacic acid,"{""chemical_identifier"":""CXMXRPHRNRROMY-UHFFFAOYSA-N""}",L2M3
 P2c623cddf54,Precursor,(LiPr)2-Li2,{},L2M3
 P2c65cc205aa,Precursor,sodium nitrate,{},L2M3

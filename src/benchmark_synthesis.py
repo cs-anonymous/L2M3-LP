@@ -26,7 +26,7 @@ METHODS = (
     ("paper_vote", "同论文投票"),
 )
 RELATIONS = {
-    "hasMetal": "金属前驱体", "hasLinker": "有机配体", "hasSolvent": "溶剂",
+    "hasMetal": "金属前驱体", "hasLinker": "有机配体", "hasSolvent": "溶剂", "hasSolution": "溶液",
     "hasMethod": "合成方法", "hasOperation": "操作", "hasOtherPrecursor": "其他前驱体",
     "hasTemperatureRange": "温度区间", "hasTimeRange": "时间区间",
 }

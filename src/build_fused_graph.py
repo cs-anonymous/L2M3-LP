@@ -9,10 +9,11 @@ from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from decimal import Decimal
 from build_publication import L2M3, MOF_GRAPH, OUTPUT, csv_rows, hashed, json_lines, json_text
-from cif_structure import SOURCE, derive_structure
 
 
 MATERIAL_RELATIONS = {
+    "solution": "hasSolution",
+    "solvent": "hasSolvent",
     "metal_precursors": "hasMetal",
     "organic_ligands": "hasLinker",
     "other_precursors": "hasOtherPrecursor",
@@ -28,10 +29,6 @@ CONDITION_RANGES = {
     "temperature": ("hasTemperatureRange", "TemperatureRange", "T0", "°C", (40, 100, 130, 160, 180)),
     "time": ("hasTimeRange", "TimeRange", "D0", "day", (0.25, 1, 2, 3, 4, 7)),
 }
-REACTION_STEPS = {
-    "branched tube method", "hydrothermal treatment", "hydro(solvo)thermal reaction",
-    "hydrothermal reaction", "metathetic reaction", "gel preparation", "dissolving",
-}
 WATER_KEY = "XLYOFNOQVPJJNP-UHFFFAOYSA-N"
 NODE_TYPES = {"B": "Bond", "K": "Kernel"}
 
@@ -42,7 +39,7 @@ def normalize(value):
 
 def selected_rows():
     for row in csv_rows(L2M3 / "ACS_CSD_8790_standardized.csv"):
-        lists = {key: json.loads(row[key]) for key in (*MATERIAL_RELATIONS, "solvent", "solution")}
+        lists = {key: json.loads(row[key]) for key in MATERIAL_RELATIONS}
         if lists["metal_precursors"] and (lists["solvent"] or lists["solution"]):
             yield "M0" + row["refcode"], row, lists
 
@@ -77,27 +74,6 @@ def legacy_structure(mofs, precursors):
     return edges
 
 
-def reaction_solvents(row, lists, steps):
-    """Use only the source field and step index from the component audit."""
-    recipe_method = normalize(row["synthesis_method"])
-    names = set()
-    for provenance in json.loads(row["amount"]):
-        if provenance["source_field"] not in {"solvent", "solution"}:
-            continue
-        index = provenance["process"]
-        if not isinstance(index, int) or not 1 <= index <= len(steps):
-            continue
-        method = normalize(steps[index - 1].get("synthesis method"))
-        if method and (method == recipe_method or method.endswith(" synthesis") or method in REACTION_STEPS):
-            for item in provenance["items"]:
-                field = item["field"]
-                if field in {"solvent", "solution"}:
-                    name = lists[field][item["index"] - 1]
-                    if normalize(name) != "aqueous solution":
-                        names.add(name)
-    return names
-
-
 def synthesis_edges(selected, nodes):
     recipes = {
         item["material"]["refcode"]: item["data"]
@@ -121,7 +97,6 @@ def synthesis_edges(selected, nodes):
             properties[field] = lists[field]
         nodes[mof]["properties"] = json_text(properties)
         materials = {relation: set(lists[field]) for field, relation in MATERIAL_RELATIONS.items()}
-        materials["hasSolvent"] = reaction_solvents(row, lists, raw.get("processes", []))
         for relation, names in materials.items():
             for name in sorted(names):
                 keys = sorted(identifiers[name])
@@ -178,6 +153,8 @@ def add_node(nodes, identifier, kind, label, properties, source):
 
 
 def geometry(tasks, jobs):
+    from cif_structure import derive_structure
+
     with ProcessPoolExecutor(max_workers=jobs) as pool:
         for index, result in enumerate(pool.map(derive_structure, tasks), 1):
             if index % 500 == 0:
@@ -185,10 +162,18 @@ def geometry(tasks, jobs):
             yield result
 
 
+def read_edge_sources(path):
+    with path.open(encoding="utf-8", newline="") as stream:
+        return list(csv.DictReader(stream, delimiter="\t"))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--jobs", type=int, default=8)
+    parser.add_argument("--reuse-structure", action="store_true",
+                        help="Reuse the existing fusion graph's structure edges and node definitions.")
     args = parser.parse_args()
+    out = OUTPUT / "graph_7160"
     selected = list(selected_rows())
     mofs = {identifier for identifier, _, _ in selected}
     if len(mofs) != len(selected):
@@ -204,36 +189,49 @@ def main():
     synthesis = synthesis_edges(selected, nodes)
     provenance = dict(published)
     provenance.update(dict.fromkeys(synthesis, "L2M3"))
-    cid_nodes = {identifier for identifier, node in nodes.items() if node["type"] == "Precursor" and identifier.startswith("P1")}
-    legacy = legacy_structure(mofs, cid_nodes)
-    provenance.update(dict.fromkeys(legacy, "MOFKG-LP"))
-    old_mofs = {head for head, _, _ in legacy if head in mofs}
-    tasks = [(mof, L2M3 / row["cif_file"]) for mof, row, _ in selected if mof not in old_mofs]
-    definitions = {}
-    for mof, edges, derived, _, pair_count in geometry(tasks, args.jobs):
-        if not pair_count:
-            raise ValueError(f"No periodic neighbors found for {mof}")
-        provenance.update(dict.fromkeys(edges, SOURCE))
-        for identifier, definition in derived.items():
-            if definitions.setdefault(identifier, definition) != definition:
-                raise ValueError(f"Structure hash collision for {identifier}")
+    if args.reuse_structure:
+        nodes.update({
+            row["id"]: row for row in csv_rows(out / "nodes.csv")
+            if row["type"] in NODE_TYPES.values()
+        })
+        provenance.update({
+            (row["head"], row["relation"], row["tail"]): row["source"]
+            for row in read_edge_sources(out / "edge_sources.tsv")
+            if row["relation"] in {"hasBond", "hasKernel", "subKernel"}
+        })
+    else:
+        from cif_structure import SOURCE
 
-    for edge, source in provenance.items():
-        for identifier in (edge[0], edge[2]):
-            if identifier in nodes:
-                continue
-            kind = NODE_TYPES[identifier[0]]
-            definition = definitions.get(identifier)
-            if definition and kind == "Kernel":
-                properties = {"center": definition[0], "neighbors": definition[1]}
-            elif definition:
-                properties = {"elements_atomic_numbers": definition}
-            elif identifier.startswith("K1"):
-                # Legacy K100 denotes deuterium.
-                properties = {"isotope": "D"} if identifier == "K100" else {"atomic_number": int(identifier[2:])}
-            else:
-                properties = {}
-            add_node(nodes, identifier, kind, identifier, properties, source)
+        cid_nodes = {identifier for identifier, node in nodes.items() if node["type"] == "Precursor" and identifier.startswith("P1")}
+        legacy = legacy_structure(mofs, cid_nodes)
+        provenance.update(dict.fromkeys(legacy, "MOFKG-LP"))
+        old_mofs = {head for head, _, _ in legacy if head in mofs}
+        tasks = [(mof, L2M3 / row["cif_file"]) for mof, row, _ in selected if mof not in old_mofs]
+        definitions = {}
+        for mof, edges, derived, _, pair_count in geometry(tasks, args.jobs):
+            if not pair_count:
+                raise ValueError(f"No periodic neighbors found for {mof}")
+            provenance.update(dict.fromkeys(edges, SOURCE))
+            for identifier, definition in derived.items():
+                if definitions.setdefault(identifier, definition) != definition:
+                    raise ValueError(f"Structure hash collision for {identifier}")
+
+        for edge, source in provenance.items():
+            for identifier in (edge[0], edge[2]):
+                if identifier in nodes:
+                    continue
+                kind = NODE_TYPES[identifier[0]]
+                definition = definitions.get(identifier)
+                if definition and kind == "Kernel":
+                    properties = {"center": definition[0], "neighbors": definition[1]}
+                elif definition:
+                    properties = {"elements_atomic_numbers": definition}
+                elif identifier.startswith("K1"):
+                    # Legacy K100 denotes deuterium.
+                    properties = {"isotope": "D"} if identifier == "K100" else {"atomic_number": int(identifier[2:])}
+                else:
+                    properties = {}
+                add_node(nodes, identifier, kind, identifier, properties, source)
 
     counts = Counter(relation for _, relation, _ in provenance)
     for relation in ("hasMetal", "hasPaper", "hasKernel", "hasBond"):
@@ -243,7 +241,9 @@ def main():
         if len({head for head, rel, _ in provenance if rel == relation}) != counts[relation]:
             raise ValueError(f"Duplicate condition labels for {relation}")
 
-    out = OUTPUT / "graph_7160"
+    missing = {node for head, _, tail in provenance for node in (head, tail)} - nodes.keys()
+    if missing:
+        raise ValueError(f"Edges refer to missing nodes: {sorted(missing)[:10]}")
     out.mkdir(exist_ok=True)
     with (out / "nodes.csv").open("w", newline="", encoding="utf-8-sig") as file:
         writer = csv.DictWriter(file, fieldnames=("id", "type", "label", "properties", "source"))
@@ -260,8 +260,8 @@ def main():
         writer.writerow(("relation", "edges"))
         writer.writerows(sorted(counts.items()))
     print(f"{len(mofs)} MOFs, {len(nodes)} nodes, {len(provenance)} edges, {len(counts)} predicates")
-    print(f"Legacy CIF coverage: {len(old_mofs)} reused, {len(tasks)} regenerated")
-    print(f"Confirmed solvent coverage: {len({head for head, relation, _ in synthesis if relation == 'hasSolvent'})}")
+    if not args.reuse_structure:
+        print(f"Legacy CIF coverage: {len(old_mofs)} reused, {len(tasks)} regenerated")
     for relation, count in sorted(counts.items()):
         print(relation, count)
 

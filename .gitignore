@@ -1,6 +1,4 @@
 source
 cif
 __pycache__
-runs
-/output/result/benchmark/*/predictions.csv.gz
-/output/result/benchmark/*/run.log
+output

@@ -24,10 +24,10 @@ MODELS = ("complex", "conve")
 
 
 class EmbeddingModel(nn.Module):
-    def __init__(self, entity_count, relation_count):
+    def __init__(self, entity_count, relation_count, width=EMBEDDING_DIM):
         super().__init__()
-        self.entities = nn.Embedding(entity_count, EMBEDDING_DIM)
-        self.relations = nn.Embedding(relation_count, EMBEDDING_DIM)
+        self.entities = nn.Embedding(entity_count, width)
+        self.relations = nn.Embedding(relation_count, width)
         nn.init.normal_(self.entities.weight, std=0.1)
         nn.init.normal_(self.relations.weight, std=0.1)
 

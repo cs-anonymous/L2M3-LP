@@ -78,6 +78,7 @@ def summarize(scores, candidates, test, labels):
                 chance.append(expected_random_rr)
         results[relation] = {
             "mrr": mean(1 / rank for rank in ranks),
+            **{f"hits_at_{k}": sum(int(rank <= k) for rank in ranks) / len(ranks) for k in (1, 3, 10)},
             "random_mrr": mean(chance),
             "edges": len(ranks),
             "candidates": len(tails),

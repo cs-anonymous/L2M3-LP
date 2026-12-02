@@ -8,7 +8,7 @@ from pathlib import Path
 from project_paths import DOI_GROUPED_SPLIT, GRAPH, GRAPH_DATA, SPLITS
 TARGET_RELATIONS = (
     "hasMetal", "hasLinker", "hasSolvent", "hasMethod",
-    "hasOperation", "hasOtherPrecursor", "hasTemperatureRange", "hasTimeRange",
+    "hasOperation", "hasOtherPrecursor", "hasTemperatureRange", "hasTimeRange", "hasSolution",
 )
 STRUCTURE_RELATIONS = {"hasBond", "hasKernel", "subKernel"}
 PUBLICATION_RELATIONS = {"hasPaper", "hasAuthor", "hasJournal", "hasColor", "hasHabit"}
