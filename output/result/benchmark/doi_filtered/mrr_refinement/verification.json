@@ -1,0 +1,7 @@
+{
+  "test_dois": 407,
+  "test_mofs": 1160,
+  "synthesis_edges": 7686,
+  "covered_edges": 7361,
+  "reference_mrr": 0.6601085704082494
+}

@@ -1,0 +1,143 @@
+{
+  "config": {
+    "width": 512,
+    "drop": 0.65,
+    "lr": 0.0008,
+    "batch": 96,
+    "power": 1,
+    "white": 0.25,
+    "gain": 1.0,
+    "paper": 0.04,
+    "idf": 0.25,
+    "epochs": 24
+  },
+  "seed": 42,
+  "trace": [
+    {
+      "epoch": 7,
+      "mrr": 0.6124036096339932,
+      "hits1": 0.47503827752799954
+    }
+  ],
+  "relations": {
+    "hasMetal": {
+      "mrr": 0.41598028461249015,
+      "hits_at_1": 0.31345565749235477,
+      "hits_at_3": 0.481651376146789,
+      "hits_at_10": 0.595565749235474,
+      "random_mrr": 0.004264127576973911,
+      "edges": 1308,
+      "candidates": 1907,
+      "distinct_top1": 58,
+      "dominant_top1_share": 0.13448275862068965
+    },
+    "hasLinker": {
+      "mrr": 0.30541908220298747,
+      "hits_at_1": 0.23270440251572327,
+      "hits_at_3": 0.3438155136268344,
+      "hits_at_10": 0.42557651991614254,
+      "random_mrr": 0.004264266743057636,
+      "edges": 477,
+      "candidates": 1907,
+      "distinct_top1": 35,
+      "dominant_top1_share": 0.3482758620689655
+    },
+    "hasSolvent": {
+      "mrr": 0.7790188579599223,
+      "hits_at_1": 0.68375,
+      "hits_at_3": 0.85125,
+      "hits_at_10": 0.93,
+      "random_mrr": 0.004264926769376779,
+      "edges": 800,
+      "candidates": 1907,
+      "distinct_top1": 10,
+      "dominant_top1_share": 0.8224137931034483
+    },
+    "hasMethod": {
+      "mrr": 0.8431798436142485,
+      "hits_at_1": 0.6950477845351868,
+      "hits_at_3": 0.998262380538662,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.2928968253968254,
+      "edges": 1151,
+      "candidates": 10,
+      "distinct_top1": 2,
+      "dominant_top1_share": 0.503448275862069
+    },
+    "hasOperation": {
+      "mrr": 0.7901321398124467,
+      "hits_at_1": 0.639386189258312,
+      "hits_at_3": 0.9475703324808185,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.5272058823529412,
+      "edges": 782,
+      "candidates": 5,
+      "distinct_top1": 4,
+      "dominant_top1_share": 0.7120689655172414
+    },
+    "hasOtherPrecursor": {
+      "mrr": 0.5700838108601028,
+      "hits_at_1": 0.4666666666666667,
+      "hits_at_3": 0.6370370370370371,
+      "hits_at_10": 0.7518518518518519,
+      "random_mrr": 0.004263830490654796,
+      "edges": 270,
+      "candidates": 1907,
+      "distinct_top1": 19,
+      "dominant_top1_share": 0.5681034482758621
+    },
+    "hasTemperatureRange": {
+      "mrr": 0.5667428571428571,
+      "hits_at_1": 0.3462857142857143,
+      "hits_at_3": 0.728,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.4083333333333333,
+      "edges": 875,
+      "candidates": 6,
+      "distinct_top1": 6,
+      "dominant_top1_share": 0.4025862068965517
+    },
+    "hasTimeRange": {
+      "mrr": 0.5818914451026312,
+      "hits_at_1": 0.3828351012536162,
+      "hits_at_3": 0.7097396335583414,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.3704081632653061,
+      "edges": 1037,
+      "candidates": 7,
+      "distinct_top1": 7,
+      "dominant_top1_share": 0.5336206896551724
+    },
+    "hasSolution": {
+      "mrr": 0.6591841653982529,
+      "hits_at_1": 0.5152129817444219,
+      "hits_at_3": 0.77079107505071,
+      "hits_at_10": 0.9148073022312373,
+      "random_mrr": 0.00426540081158122,
+      "edges": 986,
+      "candidates": 1907,
+      "distinct_top1": 9,
+      "dominant_top1_share": 0.6948275862068966
+    }
+  },
+  "covered": 7686,
+  "test_edges": 7686,
+  "train_mofs": 4000,
+  "train_dois": 1423,
+  "train_synthesis_edges": 26364,
+  "train_context_by_relation": {
+    "hasBond": 23789,
+    "hasColor": 3663,
+    "hasHabit": 2484,
+    "hasKernel": 136480,
+    "hasPaper": 3545
+  },
+  "test_context_by_relation": {
+    "hasBond": 6809,
+    "hasColor": 1026,
+    "hasHabit": 751,
+    "hasKernel": 39692,
+    "hasPaper": 1034
+  },
+  "optimizer_steps": 294
+}

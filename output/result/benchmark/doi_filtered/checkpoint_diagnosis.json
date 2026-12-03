@@ -1,0 +1,484 @@
+{
+  "rgcn": {
+    "original": {
+      "mrr": 0.5197986358698913,
+      "shuffled_mrr": 0.5197988177329821,
+      "relations": {
+        "hasMetal": {
+          "mrr": 0.13203742482774536,
+          "covered_edges": 1143,
+          "hits_at_1": 0.047244094488188976,
+          "hits_at_3": 0.1268591426071741,
+          "hits_at_10": 0.321084864391951,
+          "distinct_top1": 1
+        },
+        "hasLinker": {
+          "mrr": 0.21626729260293817,
+          "covered_edges": 358,
+          "hits_at_1": 0.1005586592178771,
+          "hits_at_3": 0.22625698324022347,
+          "hits_at_10": 0.49162011173184356,
+          "distinct_top1": 1
+        },
+        "hasSolvent": {
+          "mrr": 0.7715890421269911,
+          "covered_edges": 791,
+          "hits_at_1": 0.6750948166877371,
+          "hits_at_3": 0.8356510745891277,
+          "hits_at_10": 0.9456384323640961,
+          "distinct_top1": 1
+        },
+        "hasMethod": {
+          "mrr": 0.7560092673037938,
+          "covered_edges": 1151,
+          "hits_at_1": 0.5169417897480452,
+          "hits_at_3": 1.0,
+          "hits_at_10": 1.0,
+          "distinct_top1": 1
+        },
+        "hasOperation": {
+          "mrr": 0.7792625745950554,
+          "covered_edges": 782,
+          "hits_at_1": 0.6176470588235294,
+          "hits_at_3": 0.9194373401534527,
+          "hits_at_10": 1.0,
+          "distinct_top1": 1
+        },
+        "hasOtherPrecursor": {
+          "mrr": 0.5046241590956738,
+          "covered_edges": 248,
+          "hits_at_1": 0.3629032258064516,
+          "hits_at_3": 0.6008064516129032,
+          "hits_at_10": 0.75,
+          "distinct_top1": 1
+        },
+        "hasTemperatureRange": {
+          "mrr": 0.4539428571428572,
+          "covered_edges": 875,
+          "hits_at_1": 0.2102857142857143,
+          "hits_at_3": 0.5565714285714286,
+          "hits_at_10": 1.0,
+          "distinct_top1": 1
+        },
+        "hasTimeRange": {
+          "mrr": 0.5489438398310145,
+          "covered_edges": 1037,
+          "hits_at_1": 0.36644165863066536,
+          "hits_at_3": 0.6210221793635486,
+          "hits_at_10": 1.0,
+          "distinct_top1": 1
+        },
+        "hasSolution": {
+          "mrr": 0.5155112653029524,
+          "covered_edges": 976,
+          "hits_at_1": 0.2930327868852459,
+          "hits_at_3": 0.6741803278688525,
+          "hits_at_10": 0.9262295081967213,
+          "distinct_top1": 1
+        }
+      },
+      "mean_pair_cosine": 0.9999972245251554
+    },
+    "mask_train_synthesis": {
+      "mrr": 0.5197986542111855,
+      "shuffled_mrr": 0.5197986855331327,
+      "relations": {
+        "hasMetal": {
+          "mrr": 0.13203758989939335,
+          "covered_edges": 1143,
+          "hits_at_1": 0.047244094488188976,
+          "hits_at_3": 0.1268591426071741,
+          "hits_at_10": 0.321084864391951,
+          "distinct_top1": 1
+        },
+        "hasLinker": {
+          "mrr": 0.21626729260293817,
+          "covered_edges": 358,
+          "hits_at_1": 0.1005586592178771,
+          "hits_at_3": 0.22625698324022347,
+          "hits_at_10": 0.49162011173184356,
+          "distinct_top1": 1
+        },
+        "hasSolvent": {
+          "mrr": 0.7715890421269911,
+          "covered_edges": 791,
+          "hits_at_1": 0.6750948166877371,
+          "hits_at_3": 0.8356510745891277,
+          "hits_at_10": 0.9456384323640961,
+          "distinct_top1": 1
+        },
+        "hasMethod": {
+          "mrr": 0.7560092673037938,
+          "covered_edges": 1151,
+          "hits_at_1": 0.5169417897480452,
+          "hits_at_3": 1.0,
+          "hits_at_10": 1.0,
+          "distinct_top1": 1
+        },
+        "hasOperation": {
+          "mrr": 0.7792625745950554,
+          "covered_edges": 782,
+          "hits_at_1": 0.6176470588235294,
+          "hits_at_3": 0.9194373401534527,
+          "hits_at_10": 1.0,
+          "distinct_top1": 1
+        },
+        "hasOtherPrecursor": {
+          "mrr": 0.5046241590956738,
+          "covered_edges": 248,
+          "hits_at_1": 0.3629032258064516,
+          "hits_at_3": 0.6008064516129032,
+          "hits_at_10": 0.75,
+          "distinct_top1": 1
+        },
+        "hasTemperatureRange": {
+          "mrr": 0.4539428571428572,
+          "covered_edges": 875,
+          "hits_at_1": 0.2102857142857143,
+          "hits_at_3": 0.5565714285714286,
+          "hits_at_10": 1.0,
+          "distinct_top1": 1
+        },
+        "hasTimeRange": {
+          "mrr": 0.5489438398310145,
+          "covered_edges": 1037,
+          "hits_at_1": 0.36644165863066536,
+          "hits_at_3": 0.6210221793635486,
+          "hits_at_10": 1.0,
+          "distinct_top1": 1
+        },
+        "hasSolution": {
+          "mrr": 0.5155112653029524,
+          "covered_edges": 976,
+          "hits_at_1": 0.2930327868852459,
+          "hits_at_3": 0.6741803278688525,
+          "hits_at_10": 0.9262295081967213,
+          "distinct_top1": 1
+        }
+      },
+      "mean_pair_cosine": 0.9999974075022438,
+      "relative_feature_change": 0.0010888951364904642
+    }
+  },
+  "compgcn": {
+    "original": {
+      "mrr": 0.45072686889745583,
+      "shuffled_mrr": 0.45079251905808365,
+      "relations": {
+        "hasMetal": {
+          "mrr": 0.048367121258208357,
+          "covered_edges": 1143,
+          "hits_at_1": 0.016622922134733157,
+          "hits_at_3": 0.023622047244094488,
+          "hits_at_10": 0.0647419072615923,
+          "distinct_top1": 1
+        },
+        "hasLinker": {
+          "mrr": 0.1556208750917836,
+          "covered_edges": 358,
+          "hits_at_1": 0.1005586592178771,
+          "hits_at_3": 0.13128491620111732,
+          "hits_at_10": 0.22905027932960895,
+          "distinct_top1": 1
+        },
+        "hasSolvent": {
+          "mrr": 0.7607869432915231,
+          "covered_edges": 791,
+          "hits_at_1": 0.6687737041719343,
+          "hits_at_3": 0.8053097345132744,
+          "hits_at_10": 0.9355246523388117,
+          "distinct_top1": 1
+        },
+        "hasMethod": {
+          "mrr": 0.7525629887054736,
+          "covered_edges": 1151,
+          "hits_at_1": 0.5169417897480452,
+          "hits_at_3": 0.9852302345786272,
+          "hits_at_10": 1.0,
+          "distinct_top1": 1
+        },
+        "hasOperation": {
+          "mrr": 0.6960571184995736,
+          "covered_edges": 782,
+          "hits_at_1": 0.4859335038363171,
+          "hits_at_3": 0.8925831202046036,
+          "hits_at_10": 1.0,
+          "distinct_top1": 2
+        },
+        "hasOtherPrecursor": {
+          "mrr": 0.37584806880524224,
+          "covered_edges": 248,
+          "hits_at_1": 0.13306451612903225,
+          "hits_at_3": 0.5120967741935484,
+          "hits_at_10": 0.7620967741935484,
+          "distinct_top1": 1
+        },
+        "hasTemperatureRange": {
+          "mrr": 0.4560571428571429,
+          "covered_edges": 875,
+          "hits_at_1": 0.2102857142857143,
+          "hits_at_3": 0.6011428571428571,
+          "hits_at_10": 1.0,
+          "distinct_top1": 1
+        },
+        "hasTimeRange": {
+          "mrr": 0.5489438398310145,
+          "covered_edges": 1037,
+          "hits_at_1": 0.36644165863066536,
+          "hits_at_3": 0.6210221793635486,
+          "hits_at_10": 1.0,
+          "distinct_top1": 1
+        },
+        "hasSolution": {
+          "mrr": 0.26229772173714055,
+          "covered_edges": 976,
+          "hits_at_1": 0.04918032786885246,
+          "hits_at_3": 0.3155737704918033,
+          "hits_at_10": 0.867827868852459,
+          "distinct_top1": 2
+        }
+      },
+      "mean_pair_cosine": 0.9978956411389418
+    },
+    "mask_train_synthesis": {
+      "mrr": 0.45063606023403896,
+      "shuffled_mrr": 0.4507196435779459,
+      "relations": {
+        "hasMetal": {
+          "mrr": 0.04846860482448891,
+          "covered_edges": 1143,
+          "hits_at_1": 0.016622922134733157,
+          "hits_at_3": 0.023622047244094488,
+          "hits_at_10": 0.0647419072615923,
+          "distinct_top1": 1
+        },
+        "hasLinker": {
+          "mrr": 0.15559190227230504,
+          "covered_edges": 358,
+          "hits_at_1": 0.1005586592178771,
+          "hits_at_3": 0.13128491620111732,
+          "hits_at_10": 0.22905027932960895,
+          "distinct_top1": 1
+        },
+        "hasSolvent": {
+          "mrr": 0.7603655357904696,
+          "covered_edges": 791,
+          "hits_at_1": 0.6687737041719343,
+          "hits_at_3": 0.8053097345132744,
+          "hits_at_10": 0.9355246523388117,
+          "distinct_top1": 1
+        },
+        "hasMethod": {
+          "mrr": 0.7525629887054736,
+          "covered_edges": 1151,
+          "hits_at_1": 0.5169417897480452,
+          "hits_at_3": 0.9852302345786272,
+          "hits_at_10": 1.0,
+          "distinct_top1": 1
+        },
+        "hasOperation": {
+          "mrr": 0.6960571184995736,
+          "covered_edges": 782,
+          "hits_at_1": 0.4859335038363171,
+          "hits_at_3": 0.8925831202046036,
+          "hits_at_10": 1.0,
+          "distinct_top1": 2
+        },
+        "hasOtherPrecursor": {
+          "mrr": 0.3758426095976212,
+          "covered_edges": 248,
+          "hits_at_1": 0.13306451612903225,
+          "hits_at_3": 0.5120967741935484,
+          "hits_at_10": 0.7620967741935484,
+          "distinct_top1": 1
+        },
+        "hasTemperatureRange": {
+          "mrr": 0.4560571428571429,
+          "covered_edges": 875,
+          "hits_at_1": 0.2102857142857143,
+          "hits_at_3": 0.6011428571428571,
+          "hits_at_10": 1.0,
+          "distinct_top1": 1
+        },
+        "hasTimeRange": {
+          "mrr": 0.5489438398310145,
+          "covered_edges": 1037,
+          "hits_at_1": 0.36644165863066536,
+          "hits_at_3": 0.6210221793635486,
+          "hits_at_10": 1.0,
+          "distinct_top1": 1
+        },
+        "hasSolution": {
+          "mrr": 0.26183479972826124,
+          "covered_edges": 976,
+          "hits_at_1": 0.04815573770491803,
+          "hits_at_3": 0.3155737704918033,
+          "hits_at_10": 0.867827868852459,
+          "distinct_top1": 2
+        }
+      },
+      "mean_pair_cosine": 0.9978958979548945,
+      "relative_feature_change": 0.0038703682366758585
+    }
+  },
+  "conve": {
+    "original": {
+      "mrr": 0.5577151918024708,
+      "shuffled_mrr": 0.4213273784656579,
+      "relations": {
+        "hasMetal": {
+          "mrr": 0.3904339791939773,
+          "covered_edges": 1143,
+          "hits_at_1": 0.27034120734908135,
+          "hits_at_3": 0.4531933508311461,
+          "hits_at_10": 0.6360454943132109,
+          "distinct_top1": 181
+        },
+        "hasLinker": {
+          "mrr": 0.21998186453835147,
+          "covered_edges": 358,
+          "hits_at_1": 0.12569832402234637,
+          "hits_at_3": 0.22625698324022347,
+          "hits_at_10": 0.4301675977653631,
+          "distinct_top1": 148
+        },
+        "hasSolvent": {
+          "mrr": 0.724646323813958,
+          "covered_edges": 791,
+          "hits_at_1": 0.6257901390644753,
+          "hits_at_3": 0.7876106194690266,
+          "hits_at_10": 0.9127686472819216,
+          "distinct_top1": 22
+        },
+        "hasMethod": {
+          "mrr": 0.8269813688579979,
+          "covered_edges": 1151,
+          "hits_at_1": 0.68375325803649,
+          "hits_at_3": 0.9774109470026064,
+          "hits_at_10": 1.0,
+          "distinct_top1": 5
+        },
+        "hasOperation": {
+          "mrr": 0.744309462915601,
+          "covered_edges": 782,
+          "hits_at_1": 0.5626598465473146,
+          "hits_at_3": 0.9309462915601023,
+          "hits_at_10": 1.0,
+          "distinct_top1": 5
+        },
+        "hasOtherPrecursor": {
+          "mrr": 0.5170145990365805,
+          "covered_edges": 248,
+          "hits_at_1": 0.375,
+          "hits_at_3": 0.6088709677419355,
+          "hits_at_10": 0.7782258064516129,
+          "distinct_top1": 41
+        },
+        "hasTemperatureRange": {
+          "mrr": 0.5486666666666667,
+          "covered_edges": 875,
+          "hits_at_1": 0.344,
+          "hits_at_3": 0.656,
+          "hits_at_10": 1.0,
+          "distinct_top1": 6
+        },
+        "hasTimeRange": {
+          "mrr": 0.49952931992469124,
+          "covered_edges": 1037,
+          "hits_at_1": 0.2892960462873674,
+          "hits_at_3": 0.6036644165863067,
+          "hits_at_10": 1.0,
+          "distinct_top1": 7
+        },
+        "hasSolution": {
+          "mrr": 0.5478731412744129,
+          "covered_edges": 976,
+          "hits_at_1": 0.3831967213114754,
+          "hits_at_3": 0.6506147540983607,
+          "hits_at_10": 0.8719262295081968,
+          "distinct_top1": 19
+        }
+      }
+    }
+  },
+  "complex": {
+    "original": {
+      "mrr": 0.5422960403988571,
+      "shuffled_mrr": 0.5148897827769117,
+      "relations": {
+        "hasMetal": {
+          "mrr": 0.15756880320616923,
+          "covered_edges": 1143,
+          "hits_at_1": 0.06911636045494313,
+          "hits_at_3": 0.17060367454068243,
+          "hits_at_10": 0.3648293963254593,
+          "distinct_top1": 8
+        },
+        "hasLinker": {
+          "mrr": 0.22111516628369424,
+          "covered_edges": 358,
+          "hits_at_1": 0.11452513966480447,
+          "hits_at_3": 0.24022346368715083,
+          "hits_at_10": 0.49162011173184356,
+          "distinct_top1": 11
+        },
+        "hasSolvent": {
+          "mrr": 0.7701240445227723,
+          "covered_edges": 791,
+          "hits_at_1": 0.6788874841972187,
+          "hits_at_3": 0.8470290771175727,
+          "hits_at_10": 0.943109987357775,
+          "distinct_top1": 3
+        },
+        "hasMethod": {
+          "mrr": 0.8150883289892846,
+          "covered_edges": 1151,
+          "hits_at_1": 0.6350999131190269,
+          "hits_at_3": 1.0,
+          "hits_at_10": 1.0,
+          "distinct_top1": 2
+        },
+        "hasOperation": {
+          "mrr": 0.7776641091219096,
+          "covered_edges": 782,
+          "hits_at_1": 0.6176470588235294,
+          "hits_at_3": 0.9335038363171355,
+          "hits_at_10": 1.0,
+          "distinct_top1": 2
+        },
+        "hasOtherPrecursor": {
+          "mrr": 0.49400155308462823,
+          "covered_edges": 248,
+          "hits_at_1": 0.35080645161290325,
+          "hits_at_3": 0.592741935483871,
+          "hits_at_10": 0.7459677419354839,
+          "distinct_top1": 5
+        },
+        "hasTemperatureRange": {
+          "mrr": 0.4995428571428572,
+          "covered_edges": 875,
+          "hits_at_1": 0.2674285714285714,
+          "hits_at_3": 0.6331428571428571,
+          "hits_at_10": 1.0,
+          "distinct_top1": 4
+        },
+        "hasTimeRange": {
+          "mrr": 0.5609082977453277,
+          "covered_edges": 1037,
+          "hits_at_1": 0.36354869816779173,
+          "hits_at_3": 0.6846673095467696,
+          "hits_at_10": 1.0,
+          "distinct_top1": 4
+        },
+        "hasSolution": {
+          "mrr": 0.5846512034930711,
+          "covered_edges": 976,
+          "hits_at_1": 0.41905737704918034,
+          "hits_at_3": 0.6915983606557377,
+          "hits_at_10": 0.9057377049180327,
+          "distinct_top1": 2
+        }
+      }
+    }
+  }
+}

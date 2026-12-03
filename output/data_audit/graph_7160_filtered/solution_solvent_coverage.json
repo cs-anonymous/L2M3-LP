@@ -1,0 +1,74 @@
+{
+  "hasSolvent": {
+    "eligible_source_occurrences": 4681,
+    "retained_source_occurrences": 4635,
+    "source_retention_rate": "99.0173%",
+    "selected_standardized_occurrences": 4941,
+    "mapped_selected_occurrences": 4941,
+    "mapped_distinct_edges": 4879,
+    "mofs_with_edges": 3418,
+    "unique_graph_tails": 65,
+    "train_edges": 4079,
+    "test_edges": 800,
+    "covered_test_edges": 791,
+    "unique_train_candidates": 56,
+    "followup_edges_full_test": {
+      "NaOH aqueous": [
+        0,
+        0
+      ],
+      "hydrochloric acid": [
+        1,
+        1
+      ],
+      "nitric acid": [
+        19,
+        3
+      ],
+      "potassium hydroxide": [
+        1,
+        1
+      ],
+      "sodium hydroxide": [
+        11,
+        9
+      ]
+    }
+  },
+  "hasSolution": {
+    "eligible_source_occurrences": 7549,
+    "retained_source_occurrences": 7307,
+    "source_retention_rate": "96.7943%",
+    "selected_standardized_occurrences": 6817,
+    "mapped_selected_occurrences": 6817,
+    "mapped_distinct_edges": 6258,
+    "mofs_with_edges": 3859,
+    "unique_graph_tails": 84,
+    "train_edges": 5272,
+    "test_edges": 986,
+    "covered_test_edges": 976,
+    "unique_train_candidates": 76,
+    "followup_edges_full_test": {
+      "NaOH aqueous": [
+        1,
+        0
+      ],
+      "hydrochloric acid": [
+        12,
+        1
+      ],
+      "nitric acid": [
+        16,
+        3
+      ],
+      "potassium hydroxide": [
+        7,
+        0
+      ],
+      "sodium hydroxide": [
+        33,
+        9
+      ]
+    }
+  }
+}
