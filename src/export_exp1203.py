@@ -12,7 +12,7 @@ from threadpoolctl import threadpool_limits
 
 from benchmark_filtered_doi import FILTERED_GRAPH, RESULT_DIR, load_split
 from compare_compgcn_training_sizes import SIZES, graph_candidates
-from compare_refined_mof import MODELS, SEEDS, by_paper, candidates_for, ranks, targets
+from compare_refined_mof import MODELS, SEED, by_paper, candidates_for, ranks, targets
 from train_compgcn_pytorch import TARGET_RELATIONS, read_csv, read_triples
 from train_path_ranker import (
     TOP_K,
@@ -188,7 +188,7 @@ def export_run(
 
 def export_doi(papers, groups, gold, runs):
     counts, baseline_rr, baseline_hits = by_paper(runs["kernel_knn"], gold, groups)
-    draws = np.random.default_rng(42).multinomial(
+    draws = np.random.default_rng(SEED).multinomial(
         len(papers),
         np.full(len(papers), 1 / len(papers)),
         size=2000,
@@ -199,10 +199,6 @@ def export_doi(papers, groups, gold, runs):
     totals = {
         run: by_paper(positions, gold, groups)[1:] for run, positions in runs.items()
     }
-    totals["compgcn_seed_mean"] = np.mean(
-        [totals[f"compgcn_seed{seed}"] for seed in SEEDS],
-        axis=0,
-    )
     with table(
         "paired_doi_scores.csv",
         (
@@ -517,17 +513,15 @@ def main():
                         if model == "kernel_knn":
                             run_positions[model] = positions
                     saved_runs = [
-                        (MAIN, model, model, seed, 6000)
-                        for model in MODELS
-                        for seed in SEEDS
-                    ] + [(ABLATION, "compgcn", "compgcn_k1_k2_k3", 42, 6000)]
+                        (MAIN, model, model, SEED, 6000) for model in MODELS
+                    ] + [(ABLATION, "compgcn", "compgcn_k1_k2_k3", SEED, 6000)]
                 else:
                     saved_runs = [
                         (
                             SCALE / f"train_{size}",
                             "compgcn",
                             "compgcn_k1_k2_k3",
-                            42,
+                            SEED,
                             size,
                         )
                         for size in SIZES

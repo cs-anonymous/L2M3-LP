@@ -15,7 +15,7 @@ from train_compgcn_pytorch import MODES, TARGET_RELATIONS, read_triples
 from train_path_ranker import PathFeatures, model_inputs, rank_order, synthesis_labels
 
 MODELS = ("rgcn", "compgcn", "conve", "complex")
-SEEDS = (42, 43, 44)
+SEED = 42
 
 
 def path_scores(triples, train, test, dois):
@@ -93,7 +93,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--path-reference", action="store_true")
     p.add_argument(
-        "--one-hop", action="store_true", help="Verify the one-layer R-GCN runs."
+        "--one-hop", action="store_true", help="Verify the one-layer R-GCN run."
     )
     args = p.parse_args()
     rows, _, _, train, test = load_split()
@@ -113,7 +113,7 @@ def main():
     gold = targets(labels, query, cands)
     papers, group = np.unique([dois[h] for h in query], return_inverse=True)
     assert len(papers) == 407
-    rng = np.random.default_rng(42)
+    rng = np.random.default_rng(SEED)
     samples = rng.multinomial(
         len(papers), np.ones(len(papers)) / len(papers), size=2000
     )
@@ -133,38 +133,31 @@ def main():
         rtol=0,
     )
     if args.one_hop:
-        verification = {}
-        for seed in SEEDS:
-            data = json.loads((ONE_HOP_OUTPUT / f"rgcn_seed{seed}.json").read_text())
-            checkpoint = torch.load(
-                ONE_HOP_OUTPUT / f"rgcn_seed{seed}.pt",
-                map_location="meta",
-                weights_only=True,
-            )
-            assert checkpoint["candidates"] == cands and checkpoint["seed"] == seed
-            assert (
-                checkpoint["config"] == data["config"]
-                and checkpoint["epoch"] == data["epochs"]
-            )
-            with np.load(ONE_HOP_OUTPUT / f"rgcn_seed{seed}_scores.npz") as raw:
-                _, rr, hits = by_paper(ranks(raw), gold, group)
-            relation_mrr = rr.sum(0) / count.sum(0)
-            np.testing.assert_allclose(
-                relation_mrr,
-                [data["relations"][r]["mrr"] for r in TARGET_RELATIONS],
-                atol=1e-9,
-            )
-            mrr_draws = ((samples @ rr) / (samples @ count)).mean(1)
-            verification[seed] = dict(
-                mrr=relation_mrr.mean(),
-                hits1=(hits.sum(0) / count.sum(0)).mean(),
-                doi_bootstrap_mrr_ci=np.quantile(mrr_draws, [0.025, 0.975]).tolist(),
-            )
-        values = [row["mrr"] for row in verification.values()]
+        data = json.loads((ONE_HOP_OUTPUT / f"rgcn_seed{SEED}.json").read_text())
+        checkpoint = torch.load(
+            ONE_HOP_OUTPUT / f"rgcn_seed{SEED}.pt",
+            map_location="meta",
+            weights_only=True,
+        )
+        assert checkpoint["candidates"] == cands and checkpoint["seed"] == SEED
+        assert (
+            checkpoint["config"] == data["config"]
+            and checkpoint["epoch"] == data["epochs"]
+        )
+        with np.load(ONE_HOP_OUTPUT / f"rgcn_seed{SEED}_scores.npz") as raw:
+            _, rr, hits = by_paper(ranks(raw), gold, group)
+        relation_mrr = rr.sum(0) / count.sum(0)
+        np.testing.assert_allclose(
+            relation_mrr,
+            [data["relations"][r]["mrr"] for r in TARGET_RELATIONS],
+            atol=1e-9,
+        )
+        mrr_draws = ((samples @ rr) / (samples @ count)).mean(1)
         report = dict(
-            seeds=verification,
-            mean_mrr=np.mean(values),
-            sample_sd=np.std(values, ddof=1),
+            seed=SEED,
+            mrr=relation_mrr.mean(),
+            hits1=(hits.sum(0) / count.sum(0)).mean(),
+            doi_bootstrap_mrr_ci=np.quantile(mrr_draws, [0.025, 0.975]).tolist(),
         )
         (ONE_HOP_OUTPUT / "verification.json").write_text(
             json.dumps(report, indent=2) + "\n"
@@ -172,86 +165,62 @@ def main():
         return
     out = []
     relations = []
-    averages = []
     for model in MODELS:
-        seeds_rr, seeds_hits = [], []
-        for seed in SEEDS:
-            data = json.loads((OUTPUT / f"{model}_seed{seed}.json").read_text())
-            checkpoint = torch.load(
-                OUTPUT / f"{model}_seed{seed}.pt",
-                map_location="meta",
-                weights_only=True,
-            )
-            assert checkpoint["candidates"] == cands and checkpoint["seed"] == seed
-            assert checkpoint["config"] == data["config"]
-            assert checkpoint["epochs"] == data["validation"]["epoch"]
-            with np.load(OUTPUT / f"{model}_seed{seed}_scores.npz") as raw:
-                scores = dict(raw)
-            assert all(
-                scores[r].shape == (len(query), len(cands[r])) for r in TARGET_RELATIONS
-            )
-            _, rr, hits = by_paper(ranks(scores), gold, group)
-            seeds_rr.append(rr)
-            seeds_hits.append(hits)
-            rel_mrr = rr.sum(0) / count.sum(0)
-            rel_hits = hits.sum(0) / count.sum(0)
-            np.testing.assert_allclose(
-                rel_mrr,
-                [data["relations"][r]["mrr"] for r in TARGET_RELATIONS],
-                atol=1e-9,
-            )
-            np.testing.assert_allclose(
-                rel_hits,
-                [data["relations"][r]["hits_at_1"] for r in TARGET_RELATIONS],
-                atol=1e-9,
-            )
-            for i, r in enumerate(TARGET_RELATIONS):
-                relations.append(
-                    dict(
-                        model=model,
-                        seed=seed,
-                        relation=r,
-                        covered_edges=int(count[:, i].sum()),
-                        mrr=rel_mrr[i],
-                        hits1=rel_hits[i],
-                    )
-                )
-            delta = ((samples @ (rr - baseline)) / (samples @ count)).mean(1)
-            lo, hi = np.quantile(delta, [0.025, 0.975])
-            out.append(
+        data = json.loads((OUTPUT / f"{model}_seed{SEED}.json").read_text())
+        checkpoint = torch.load(
+            OUTPUT / f"{model}_seed{SEED}.pt",
+            map_location="meta",
+            weights_only=True,
+        )
+        assert checkpoint["candidates"] == cands and checkpoint["seed"] == SEED
+        assert checkpoint["config"] == data["config"]
+        assert checkpoint["epochs"] == data["validation"]["epoch"]
+        with np.load(OUTPUT / f"{model}_seed{SEED}_scores.npz") as raw:
+            scores = dict(raw)
+        assert all(
+            scores[r].shape == (len(query), len(cands[r])) for r in TARGET_RELATIONS
+        )
+        _, rr, hits = by_paper(ranks(scores), gold, group)
+        rel_mrr = rr.sum(0) / count.sum(0)
+        rel_hits = hits.sum(0) / count.sum(0)
+        np.testing.assert_allclose(
+            rel_mrr,
+            [data["relations"][r]["mrr"] for r in TARGET_RELATIONS],
+            atol=1e-9,
+        )
+        np.testing.assert_allclose(
+            rel_hits,
+            [data["relations"][r]["hits_at_1"] for r in TARGET_RELATIONS],
+            atol=1e-9,
+        )
+        for i, r in enumerate(TARGET_RELATIONS):
+            relations.append(
                 dict(
                     model=model,
-                    seed=seed,
-                    mrr=rel_mrr.mean(),
-                    macro_hits1=rel_hits.mean(),
-                    all_edges_micro_hits1=hits.sum() / len(reference_edges),
-                    delta_vs_path=((rr - baseline).sum(0) / count.sum(0)).mean(),
-                    delta_ci_low=lo,
-                    delta_ci_high=hi,
+                    seed=SEED,
+                    relation=r,
+                    covered_edges=int(count[:, i].sum()),
+                    mrr=rel_mrr[i],
+                    hits1=rel_hits[i],
                 )
             )
-        average_rr = np.mean(seeds_rr, axis=0)
-        average_hits = np.mean(seeds_hits, axis=0)
-        draws = ((samples @ (average_rr - baseline)) / (samples @ count)).mean(1)
-        delta_lo, delta_hi = np.quantile(draws, [0.025, 0.975])
-        averages.append(
+        delta = ((samples @ (rr - baseline)) / (samples @ count)).mean(1)
+        lo, hi = np.quantile(delta, [0.025, 0.975])
+        out.append(
             dict(
                 model=model,
-                mean_mrr=(average_rr.sum(0) / count.sum(0)).mean(),
-                seed_sd=np.std(
-                    [(x.sum(0) / count.sum(0)).mean() for x in seeds_rr], ddof=1
-                ),
-                mean_macro_hits1=(average_hits.sum(0) / count.sum(0)).mean(),
-                mean_all_edges_micro_hits1=average_hits.sum() / len(reference_edges),
-                delta_vs_path=((average_rr - baseline).sum(0) / count.sum(0)).mean(),
-                delta_ci_low=delta_lo,
-                delta_ci_high=delta_hi,
+                seed=SEED,
+                mrr=rel_mrr.mean(),
+                macro_hits1=rel_hits.mean(),
+                all_edges_micro_hits1=hits.sum() / len(reference_edges),
+                delta_vs_path=((rr - baseline).sum(0) / count.sum(0)).mean(),
+                delta_ci_low=lo,
+                delta_ci_high=hi,
             )
         )
     for name, values in [
         ("comparison.csv", out),
         ("per_relation.csv", relations),
-        ("mean_by_model.csv", averages),
     ]:
         with (OUTPUT / name).open("w", newline="") as f:
             writer = csv.DictWriter(f, fieldnames=values[0])
@@ -260,6 +229,7 @@ def main():
     (OUTPUT / "verification.json").write_text(
         json.dumps(
             dict(
+                seed=SEED,
                 test_dois=len(papers),
                 test_mofs=len(test),
                 synthesis_edges=len(reference_edges),

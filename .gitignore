@@ -23,9 +23,10 @@ __pycache__
 !/output/result/benchmark/doi_filtered/tuned/comparison.csv
 !/output/result/benchmark/doi_filtered/mrr_search/rgcn_seed42.json
 !/output/result/benchmark/doi_filtered/mrr_search/verification.json
-!/output/result/benchmark/doi_filtered/mrr_refinement/*.csv
-!/output/result/benchmark/doi_filtered/mrr_refinement/*_seed4[234].json
-!/output/result/benchmark/doi_filtered/mrr_refinement/*_seed4[234]_scores.npz
+!/output/result/benchmark/doi_filtered/mrr_refinement/comparison.csv
+!/output/result/benchmark/doi_filtered/mrr_refinement/per_relation.csv
+!/output/result/benchmark/doi_filtered/mrr_refinement/*_seed42.json
+!/output/result/benchmark/doi_filtered/mrr_refinement/*_seed42_scores.npz
 !/output/result/benchmark/doi_filtered/mrr_refinement/path_reference_ranks.npz
 !/output/result/benchmark/doi_filtered/mrr_refinement/verification.json
 !/output/result/benchmark/doi_filtered/compgcn_kernel_ablation/comparison.csv

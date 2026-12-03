@@ -1,4 +1,5 @@
 {
+  "seed": 42,
   "test_dois": 407,
   "test_mofs": 1160,
   "synthesis_edges": 7686,

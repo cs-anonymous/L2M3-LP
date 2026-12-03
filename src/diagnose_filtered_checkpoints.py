@@ -92,9 +92,8 @@ def main():
             ).toarray()
             > 0
         )
-    permutations = [
-        np.random.default_rng(seed).permutation(len(test)) for seed in range(42, 47)
-    ]
+    rng = np.random.default_rng(42)
+    permutations = [rng.permutation(len(test)) for _ in range(5)]
 
     results = {}
     with torch.inference_mode():
