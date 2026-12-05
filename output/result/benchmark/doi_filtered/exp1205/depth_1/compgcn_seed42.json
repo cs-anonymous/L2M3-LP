@@ -1,0 +1,146 @@
+{
+  "config": {
+    "width": 512,
+    "drop": 0.65,
+    "lr": 0.0008,
+    "batch": 96,
+    "power": 1,
+    "white": 0.25,
+    "gain": 1.0,
+    "paper": 0.04,
+    "idf": 0.25,
+    "epochs": 24
+  },
+  "seed": 42,
+  "trace": [
+    {
+      "epoch": 7,
+      "mrr": 0.6314530413835393,
+      "hits1": 0.4764715274700279
+    }
+  ],
+  "relations": {
+    "hasMetal": {
+      "mrr": 0.5633057436362996,
+      "hits_at_1": 0.42694663167104113,
+      "hits_at_3": 0.6570428696412949,
+      "hits_at_10": 0.8381452318460193,
+      "random_mrr": 0.00761891646023964,
+      "edges": 1143,
+      "candidates": 980,
+      "distinct_top1": 101,
+      "dominant_top1_share": 0.11810344827586207
+    },
+    "hasLinker": {
+      "mrr": 0.28441682867014045,
+      "hits_at_1": 0.1564245810055866,
+      "hits_at_3": 0.34916201117318435,
+      "hits_at_10": 0.5195530726256983,
+      "random_mrr": 0.011728793477858806,
+      "edges": 358,
+      "candidates": 594,
+      "distinct_top1": 58,
+      "dominant_top1_share": 0.3
+    },
+    "hasSolvent": {
+      "mrr": 0.8069970204063517,
+      "hits_at_1": 0.7105606258148631,
+      "hits_at_3": 0.8839634941329857,
+      "hits_at_10": 0.970013037809648,
+      "random_mrr": 0.11747567860131494,
+      "edges": 767,
+      "candidates": 36,
+      "distinct_top1": 6,
+      "dominant_top1_share": 0.9224137931034483
+    },
+    "hasMethod": {
+      "mrr": 0.8306545033304373,
+      "hits_at_1": 0.6663770634231103,
+      "hits_at_3": 0.9991311902693311,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.2928968253968254,
+      "edges": 1151,
+      "candidates": 10,
+      "distinct_top1": 2,
+      "dominant_top1_share": 0.5387931034482759
+    },
+    "hasOperation": {
+      "mrr": 0.8149616368286445,
+      "hits_at_1": 0.6751918158567775,
+      "hits_at_3": 0.9565217391304348,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.5272058823529412,
+      "edges": 782,
+      "candidates": 5,
+      "distinct_top1": 4,
+      "dominant_top1_share": 0.7172413793103448
+    },
+    "hasOtherPrecursor": {
+      "mrr": 0.6190553551019239,
+      "hits_at_1": 0.4717741935483871,
+      "hits_at_3": 0.75,
+      "hits_at_10": 0.8548387096774194,
+      "random_mrr": 0.06685159452176824,
+      "edges": 248,
+      "candidates": 73,
+      "distinct_top1": 25,
+      "dominant_top1_share": 0.5655172413793104
+    },
+    "hasTemperatureRange": {
+      "mrr": 0.5437714285714286,
+      "hits_at_1": 0.3177142857142857,
+      "hits_at_3": 0.6777142857142857,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.4083333333333333,
+      "edges": 875,
+      "candidates": 6,
+      "distinct_top1": 6,
+      "dominant_top1_share": 0.36724137931034484
+    },
+    "hasTimeRange": {
+      "mrr": 0.5738255958120954,
+      "hits_at_1": 0.3789778206364513,
+      "hits_at_3": 0.6943105110896818,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.3704081632653061,
+      "edges": 1037,
+      "candidates": 7,
+      "distinct_top1": 7,
+      "dominant_top1_share": 0.65
+    },
+    "hasSolution": {
+      "mrr": 0.646089260094532,
+      "hits_at_1": 0.48427672955974843,
+      "hits_at_3": 0.7651991614255765,
+      "hits_at_10": 0.9538784067085954,
+      "random_mrr": 0.09420161986424194,
+      "edges": 954,
+      "candidates": 48,
+      "distinct_top1": 11,
+      "dominant_top1_share": 0.7896551724137931
+    }
+  },
+  "covered": 7315,
+  "test_edges": 7636,
+  "graph_version": "graph_7160_filtered_1205_v1",
+  "graph_sha256": "4aea16537916e845a919ce0cf6db3a9307449d94fc10a2a9c338454cb4681fc6",
+  "experiment": "depth_1",
+  "scores_sha256": "2399a9173776a1d43b8b07a53fdc31f33e9ddb2ed21defde4ba09eac398006c9",
+  "spectrum": {
+    "graph_sha256": "4aea16537916e845a919ce0cf6db3a9307449d94fc10a2a9c338454cb4681fc6",
+    "experiment": "depth_1",
+    "seed": 42,
+    "sha256": "0fc7b6491f14fe39bc5f65b1ea8a01d4f3580e9edc7d87294015ca3b459ff11c"
+  },
+  "device": "cuda:1",
+  "torch_version": "2.12.0+cu130",
+  "python_version": "3.13.9",
+  "parent_configuration_sha256": "80353345b8cde67dcff41843b539204f8bea053c375bb7f1befa11c165ab398f",
+  "train_mofs": 6000,
+  "test_mofs": 1160,
+  "train_dois": 2128,
+  "test_dois": 407,
+  "train_synthesis_edges": 39279,
+  "optimizer_steps": 441,
+  "candidate_pool": "per_relation_training_tails"
+}

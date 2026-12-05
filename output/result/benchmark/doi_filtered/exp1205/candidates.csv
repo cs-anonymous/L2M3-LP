@@ -1,0 +1,1760 @@
+relation,column_index,tail_id,label,training_mofs
+hasMetal,0,P2001786be6d,Cu(O2CCH3)2,1
+hasMetal,1,P20060a8a6a1,NaClO4·H2O,1
+hasMetal,2,P20091e4c9ca,Mn(C4H4O4)·4H2O,1
+hasMetal,3,P200e84b6253,K2[Cu(ox)2]·2H2O,2
+hasMetal,4,P20160007900,Cd(NO3)2·(H2O)4,1
+hasMetal,5,P201c72dd0aa,Co(BF4)2,1
+hasMetal,6,P202502d9d15,AgAsF6,1
+hasMetal,7,P202e5425a34,Co(ClO4)2·4H2O,1
+hasMetal,8,P2033ca38dc0,Cd(ClO4)2·(H2O)6,1
+hasMetal,9,P20358502a62,Pr(OH)3,1
+hasMetal,10,P20381cd51f3,K4[W(CN)8]·2H2O,3
+hasMetal,11,P203be7b058a,MnCl2·4(H2O),4
+hasMetal,12,P203eeb06378,PrCl3·7H2O,1
+hasMetal,13,P2042fbb3bf8,Co(SO4)2·7H2O,1
+hasMetal,14,P204356dc9ac,Eu(OH)3,3
+hasMetal,15,P2044dcdde38,ZnNO3·6H2O,6
+hasMetal,16,P204a838162b,nPrPH2,1
+hasMetal,17,P204d090d1b9,3CdSO4·8H2O,18
+hasMetal,18,P204dc2f25aa,K12.5Na1.5[NaP5W30O110]·15H2O,4
+hasMetal,19,P205356a508d,Y2O3,2
+hasMetal,20,P2057e843eb9,Ni(NO3)2·3H2O,2
+hasMetal,21,P2057fbddb39,silver(i) tetrafluoroacatate,1
+hasMetal,22,P20587a113c2,Gd2O3,15
+hasMetal,23,P205b1be64bd,ZnSO4·7H2O,59
+hasMetal,24,P2064476624c,Zn(La)(H2O),1
+hasMetal,25,P2064845576a,Fe(NCSe)2,2
+hasMetal,26,P206ac8fd683,thorium nitrate,2
+hasMetal,27,P206b9e1cd86,MnSO4·7H2O,1
+hasMetal,28,P206c23b3012,[CuII(H2O)6][ClO4]2,2
+hasMetal,29,P206e080b292,Sm(ClO4)3·6H2O,1
+hasMetal,30,P2076d588ece,Ho(ClO4)3·6H2O,1
+hasMetal,31,P207e8ecb132,Hg(CH3COO)2·6H2O,1
+hasMetal,32,P2082e8df44d,AgCF3SO3,61
+hasMetal,33,P208998945cd,HPbc,4
+hasMetal,34,P209eb7f4c2e,Mn(H3CCOO)2·4H2O,1
+hasMetal,35,P20a1be473d7,k2ox·h2o,2
+hasMetal,36,P20a210b6a5b,Ni(H2O)6(NO3)2,2
+hasMetal,37,P20a94aaf54b,AgCl,6
+hasMetal,38,P20ab727837b,H3PW12O40·7H2O,4
+hasMetal,39,P20b42fbeb37,LiNO3,15
+hasMetal,40,P20b47c56858,Eu(CH3COO)3·6H2O,1
+hasMetal,41,P20b882d2d74,(LiPr)2-K2,1
+hasMetal,42,P20be021729b,CdCl2·H2O,8
+hasMetal,43,P20cae5e5614,LaBr3·6H2O,3
+hasMetal,44,P20cebdd9fd4,ZnSO4·H2O,2
+hasMetal,45,P20d3c02406c,o-PYNN,1
+hasMetal,46,P20d783c5ec7,CdSO4·8/3H2O,17
+hasMetal,47,P20e5df1b16d,NaNCS,2
+hasMetal,48,P20e8b546cc6,ZnI2,8
+hasMetal,49,P20ebcd96489,na-succinate,4
+hasMetal,50,P20f022f1806,H4SiW12O40·24H2O,1
+hasMetal,51,P20f1b730ad9,BPU,6
+hasMetal,52,P20f42ade3db,Zn(NO3)2·4H2O,13
+hasMetal,53,P20f94101a2a,K3[W(CN)8]·1.5H2O,1
+hasMetal,54,P210116584eb,Zn(OAC)2·2H2O,3
+hasMetal,55,P2103e06f565,LiPr,1
+hasMetal,56,P210737bdec3,Cu(CF3SO3)2,9
+hasMetal,57,P2107e30bae2,Ni(CH3COO)2,3
+hasMetal,58,P21083c59150,U(C2O4)2(H2O)6,1
+hasMetal,59,P210a03a2387,Dy2O3,6
+hasMetal,60,P210c093028f,Mn(Ac)2·6H2O,1
+hasMetal,61,P21115c10e60,Mn(CH3COO)3·2H2O,3
+hasMetal,62,P2111cdcfdb8,H4SiW12O40·26H2O,4
+hasMetal,63,P21140c8b677,[UO2(NO3)2]·6H2O,4
+hasMetal,64,P211a76f1185,Co(NO3)2·6H2O,223
+hasMetal,65,P21205484350,SmCl3,1
+hasMetal,66,P2124c512763,UO2Ac2·2H2O,1
+hasMetal,67,P2126c81d785,Dy(CH3COO)3·4H2O,1
+hasMetal,68,P212787d8ef7,Cu(NO3)2,17
+hasMetal,69,P213058f3f2c,Cr(NO3)3·9H2O,1
+hasMetal,70,P21310a3b0db,Cu1,1
+hasMetal,71,P213647c50ac,calcium acetate hydrate,1
+hasMetal,72,P2136adb59be,Mn(ClO4)26H2O,1
+hasMetal,73,P2139ea4c877,InCl3,8
+hasMetal,74,P213b41a45c5,CoBr2,2
+hasMetal,75,P213f074d8f3,Bi[(N(SiMe3)2)]3,5
+hasMetal,76,P2140f4f3328,Ni(ClO4)2·6H2O,11
+hasMetal,77,P2148b4121c2,Zn(NO3)2·6(H2O),1
+hasMetal,78,P2151556419d,K3[Cr(CN)6],4
+hasMetal,79,P215c139c69d,[AuTl(C6Cl5)2]n,2
+hasMetal,80,P2162d2dbf77,Na2MoO4·2H2O,21
+hasMetal,81,P216e644891c,CoSO4·6H2O,3
+hasMetal,82,P2173e71178f,Zn2+,1
+hasMetal,83,P2174f1dcc1d,Co(CH3COO)2·6H2O,4
+hasMetal,84,P217f60c7315,(CH3COO)2Cu·H2O,1
+hasMetal,85,P218008901f1,Cu(NO3)2·3H2O,162
+hasMetal,86,P218052dcd14,copper(i) thiocyanate,1
+hasMetal,87,P2185877e258,Na2[Pt18(CO)36],1
+hasMetal,88,P218b53c1988,Ho(NO3)3·nH2O,3
+hasMetal,89,P218d8b4f616,[Co(H2O)6](ClO4)2,2
+hasMetal,90,P218dd5c6fe1,Ni(CH2COO)2,4
+hasMetal,91,P219b0b800ed,AgAc,1
+hasMetal,92,P219c37c7809,ErCl3·xH2O,1
+hasMetal,93,P219f87070ee,H3PMo12O40·36H2O,2
+hasMetal,94,P21a7e1f9441,Yb(ClO4)3·6H2O,1
+hasMetal,95,P21ade90d67b,Th(NO3)4·6H2O,2
+hasMetal,96,P21b07fa6cf6,K2[Pt(CN)4]·3H2O,1
+hasMetal,97,P21baafbc2d3,(NH4)3VS4,1
+hasMetal,98,P21c253d9d6e,ClAuP4PAuCl,1
+hasMetal,99,P21c4262b389,Ca(ClO4)2·4H2O,1
+hasMetal,100,P21c4334199a,Ni(CH3COO)2·2H2O,1
+hasMetal,101,P21cd516a1a3,CdBr2·4H2O,12
+hasMetal,102,P21d06b16daf,Er(NO3)3·nH2O,3
+hasMetal,103,P21d26113b25,Co0,2
+hasMetal,104,P21d79d37e5e,Ce(NO3)3·6H2O,24
+hasMetal,105,P21dcfd84608,Ni(OH)2,2
+hasMetal,106,P21de396e585,Dy(ClO4)3,1
+hasMetal,107,P21df809b124,Ho(NO3)3·5H2O,2
+hasMetal,108,P21e37c345a4,Gd(NO)3·5H2O,1
+hasMetal,109,P21e46548160,[Ru2(O2CCF3)2(CO)5]I,1
+hasMetal,110,P21ebd6b6aaf,Mn(p-CH3C6H4SO3)2·6H2O,1
+hasMetal,111,P21ed8674bc7,FeCl2·4H2O,21
+hasMetal,112,P21ed9b422d0,CdI2,10
+hasMetal,113,P21f0e999b88,LiOH,15
+hasMetal,114,P21f623f9bd6,ZnCl2·2H2O,8
+hasMetal,115,P21f6eb0ed51,(NH4)6[Co2Mo10H4O38]·7H2O,1
+hasMetal,116,P21fceb15c93,Zn(ClO4)2,7
+hasMetal,117,P21fecccbf3c,Ni(CH3COO)2·4H2O,26
+hasMetal,118,P220042674c9,Zn(NO3)2·6H20,2
+hasMetal,119,P2204a12fb83,anhydrous copper(ii) chloride,1
+hasMetal,120,P2207d61c358,K2[PdCl4],1
+hasMetal,121,P220df4f93a8,Pb(Ac)23H2O,3
+hasMetal,122,P221b7f5ab10,ZnSO4·6H2O,4
+hasMetal,123,P221d0957961,Pr6O11,5
+hasMetal,124,P221da498dd9,Pb(CF3SO3)2,1
+hasMetal,125,P2227c2886e6,Mg,1
+hasMetal,126,P2227e4f3e4a,H2MoO4,1
+hasMetal,127,P2227e93920f,[Rh2(O2CCH3)4]·2H2O,1
+hasMetal,128,P222c7257b0c,Al(OH)3,1
+hasMetal,129,P22327296862,Hg(SCN)2,2
+hasMetal,130,P22347268c3e,NaVO3·2H2O,3
+hasMetal,131,P22372634fd9,(NH4)2MoS4,1
+hasMetal,132,P22420e1d988,CdSO4·8H2O,1
+hasMetal,133,P22431dd89ed,Co(BF4)2·6H2O,2
+hasMetal,134,P22436c8c24b,NiBr2·6H2O,1
+hasMetal,135,P224fbdc59e6,[Fe2(S2C6H2Cl2)(CO)6],1
+hasMetal,136,P2255e62eb6c,"zinc(ii)-5,15-bis-(4-iodophenyl)-10,20-bis-(2,4,6-trimethylphenyl)porphyrin",1
+hasMetal,137,P22667e4d08a,K2PtCl4,3
+hasMetal,138,P226f49d1943,"1,3-dimethyl-tetrazolylidene-silver-chloride",1
+hasMetal,139,P22717d144ae,Mn(CH3COO)2·4H2O,49
+hasMetal,140,P2280ae9afc4,UPrOH,1
+hasMetal,141,P2287b4a64fc,Co(CH3CO2)2·4H2O,2
+hasMetal,142,P228a6b9468a,SrI2,1
+hasMetal,143,P228cd3ce0ec,cobalt(ii) thiocyanate,1
+hasMetal,144,P228d952dbd4,Ag2CO3,8
+hasMetal,145,P2290fd8433d,uranyl zinc acetate,1
+hasMetal,146,P22919e21a34,Ni(Ac)2·6H2O,1
+hasMetal,147,P2291de188d9,cadmium perchlorate hydrate,1
+hasMetal,148,P22970b50e16,Zn(CH3COO)2·6H2O,7
+hasMetal,149,P229c1b5f12b,AgCH3SO3,2
+hasMetal,150,P22a4dc933da,Cd(CH3COO)2·4H2O,1
+hasMetal,151,P22b22c8d6c0,NiS2O6·6H2O,1
+hasMetal,152,P22b34503dce,Na3SbS3,3
+hasMetal,153,P22b46948e70,[Cu(CH3CN)4]BF4,1
+hasMetal,154,P22b8d522ade,Na2[Ni(CN)4],1
+hasMetal,155,P22bada4ce72,ZnSO4,6
+hasMetal,156,P22bdeb7d91b,FeCl3,16
+hasMetal,157,P22bf16adb43,[PtCo(SAc)4(OH2)],1
+hasMetal,158,P22c58c3559e,Rh2(O2CCF3)4,2
+hasMetal,159,P22ca6499936,barium hydroxide,1
+hasMetal,160,P22cae000b0e,silver tetrafluoroacatate,1
+hasMetal,161,P22d0c6aa805,VOSO4·5H2O,3
+hasMetal,162,P22d2150aedf,Hg[Mn(CO)5]2,2
+hasMetal,163,P22ddd5fa1fd,Zn(OCOCH3)2·2H2O,1
+hasMetal,164,P22de1d8738a,Ca(NO3)2·4H2O,17
+hasMetal,165,P22df54b50e1,Er(ClO4)3·nH2O,1
+hasMetal,166,P22e5c36172a,Co(SCN)2,4
+hasMetal,167,P22e74f3c60d,Tm(NO3)3·5H2O,1
+hasMetal,168,P22f3808c886,PtCl2,1
+hasMetal,169,P23005a88987,Eu(CH3COO)3,1
+hasMetal,170,P23077fdaa82,Y(NO3)3·5H2O,1
+hasMetal,171,P230b42d88bc,AgC2F5CO2,4
+hasMetal,172,P231c1aefa90,Cu(CH3COO)2·2H2O,23
+hasMetal,173,P231c7f2fc32,PbF2,3
+hasMetal,174,P231dc5dd6e0,SmCl3·6H2O,11
+hasMetal,175,P231f38336f7,ErCl3,5
+hasMetal,176,P232111d0c52,K7HNb6O19·13H2O,8
+hasMetal,177,P2321cd043f4,LiOH·H2O,18
+hasMetal,178,P2323384c0d5,InCl3·4H2O,4
+hasMetal,179,P2327ec4a0c3,copper(ii) basic carbonate,3
+hasMetal,180,P23281e2eef6,AgCH3COO,3
+hasMetal,181,P2331c339949,GdCl3,1
+hasMetal,182,P2335c54835b,Yb(NO3)3·8H2O,1
+hasMetal,183,P23362a2f5ae,Zn,1
+hasMetal,184,P233b57fe15a,Nd(NO3)3·(H2O)m,1
+hasMetal,185,P233bd24091e,CB5·12H2O,1
+hasMetal,186,P23432c947a0,PbI2,2
+hasMetal,187,P23453a1f6f6,(NH4)2WO2S2,2
+hasMetal,188,P2347f067ac9,(NH4)2[WS4],2
+hasMetal,189,P234c85449a4,UO2NO3·6H2O,6
+hasMetal,190,P234d15f6480,Zn(O2CCH3)·H2O,1
+hasMetal,191,P2351b5b1335,K4[Mo(CN)8]·2H2O,3
+hasMetal,192,P23524bfab35,H4SiW12O40,6
+hasMetal,193,P2356b920615,PbClO4·3H2O,1
+hasMetal,194,P235a9d6fcd4,CdCl2,24
+hasMetal,195,P235e2753160,Mn(ClO4)2·6H2O,61
+hasMetal,196,P235e5f27ec9,Mn(CH3COO)2·2H2O,2
+hasMetal,197,P2360eb24da7,H4GeW12O40,1
+hasMetal,198,P2365f624629,Mn(CF3SO3)2,6
+hasMetal,199,P2372e3de39b,Cd(ClO4)2·6H2O,34
+hasMetal,200,P2377d18a1e2,n BuLi,7
+hasMetal,201,P2378be771c1,CuCO3Cu(OH)2,1
+hasMetal,202,P237a71df878,ZnCl2·6H2O,1
+hasMetal,203,P237c55acff1,AgNO3,240
+hasMetal,204,P237e97197d2,Pb(Ac)2·3H2O,7
+hasMetal,205,P237f5708b1f,K6P2W18O62·15H2O,1
+hasMetal,206,P2383d2b8f6f,LiCH3COO·2H2O,13
+hasMetal,207,P238ccb45ca4,Bim,6
+hasMetal,208,P238e81be876,Ag2SO4,6
+hasMetal,209,P23951e484aa,LiAlH4,4
+hasMetal,210,P239ac37fc17,PbCH3COO·0.3H2O,1
+hasMetal,211,P239ae620a8b,FeSO4·7H2O,14
+hasMetal,212,P239dd553c87,niobium ethoxide,1
+hasMetal,213,P23a0b702468,Pb(NO3)2·6H2O,6
+hasMetal,214,P23a4a707aca,Nb2O5,2
+hasMetal,215,P23a5cc7d898,Re2O7,3
+hasMetal,216,P23a9efabb50,Mn(o-(NO2)C6H4COO)2·4H2O,1
+hasMetal,217,P23ae0ac660a,K3[Co(CN)6],5
+hasMetal,218,P23b1ae2f204,ZnCl2·H2O,1
+hasMetal,219,P23b76a874de,(NH4)6Mo7O24·6H2O,1
+hasMetal,220,P23b7eb24197,BiCl3,5
+hasMetal,221,P23bb86a1f1c,CuCO3·Cu(OH)2,3
+hasMetal,222,P23bcee8d214,Cd(CH3COO)2,3
+hasMetal,223,P23bd0bf0217,YbCl3·6H2O,2
+hasMetal,224,P23c5a2dab66,AgClO4·6H2O,2
+hasMetal,225,P23c873074aa,Cu2CO3(OH)2·H2O,1
+hasMetal,226,P23c9324f05f,Co(Ac)2·4H2O,8
+hasMetal,227,P23cf4a74668,LiNO3·6H2O,1
+hasMetal,228,P23d05d95e39,Fe(ClO4)2·6H2O,12
+hasMetal,229,P23d08ca67be,CdCl2·4H2O,5
+hasMetal,230,P23d4e14329d,Cu(HCOO)2·H2O,1
+hasMetal,231,P23dca56bfd8,Dy(OH)3,2
+hasMetal,232,P23e18a38e07,CsNO3,4
+hasMetal,233,P23e77aaf2e5,Co(II)Cl2·6H2O,1
+hasMetal,234,P23e7a12bda7,Sm(ClO4)3·nH2O,1
+hasMetal,235,P23e8687135d,Cd(ClO4)2,3
+hasMetal,236,P23eb6f51529,Mn(hfac)2,3
+hasMetal,237,P23ec75806e8,AgO3SCF3(AgCF3SO3),1
+hasMetal,238,P23ed086dd77,Pb(O2CCF3)2,2
+hasMetal,239,P23ee795fd92,K4{Zr(C2O4)4}·5H2O,1
+hasMetal,240,P23f03956f60,Pr(CH3COO)3·6H2O,1
+hasMetal,241,P23f603117c4,PrNH3Cl,1
+hasMetal,242,P23f672580af,Fe(NCS)2,3
+hasMetal,243,P23f93a4f7ab,K3Fe(CN)6·3H2O,1
+hasMetal,244,P2402d057930,CaI2,1
+hasMetal,245,P2408d0756e1,H3PMo12O40,5
+hasMetal,246,P240935aef61,Co(NO3)2·3H2O,6
+hasMetal,247,P240947b6a71,Gd(NO3)3,2
+hasMetal,248,P240a740def2,BaCl2,3
+hasMetal,249,P240d7b05cff,AgSO3CH3,1
+hasMetal,250,P240dde199be,Ag(p-CH3C6H4SO3),1
+hasMetal,251,P240e57f89b6,lithium,1
+hasMetal,252,P2415c529110,Pr(NO3)3·(H2O)m,1
+hasMetal,253,P241bd363af2,K3[Fe(CN)6],25
+hasMetal,254,P241e1409f91,hydrated calcium chloride,1
+hasMetal,255,P2421875083d,Na2[Fe(CN)5NO]·2H2O,1
+hasMetal,256,P2421ffde827,CdCl2·6H2O,9
+hasMetal,257,P2424989a048,Fe(ClO4)2·9H2O,3
+hasMetal,258,P242625c6c3a,IrCl3·H2O,1
+hasMetal,259,P2427d607e8e,EuCl3·nH2O,1
+hasMetal,260,P242a3001ba5,Tb(NO3)3,6
+hasMetal,261,P242b5690ef4,silver triazenide,1
+hasMetal,262,P242da0319a1,DyCl3·6H2O,15
+hasMetal,263,P242f8d2919a,gold(i) bis(hexafluorophosphate) complex,1
+hasMetal,264,P242ff2a34af,La(CH3COO)3·xH2O,1
+hasMetal,265,P24314b678c9,Co(NO3)2,10
+hasMetal,266,P2432a4c60d3,Hg[Re(CO)5]2,1
+hasMetal,267,P24354787057,Mn(p-(NO2)C6H4COO)2·4H2O,1
+hasMetal,268,P243d9063ab2,TbCl3·6H2O,13
+hasMetal,269,P2442123ccab,Cu2(o-pba)2,5
+hasMetal,270,P24452dfd144,H4[SiW12O40]·14H2O,7
+hasMetal,271,P244a91ac274,CuNO3·2.5H2O,2
+hasMetal,272,P244b6d3ea41,metallic copper,1
+hasMetal,273,P244c27b8695,Pb(NO3)2,38
+hasMetal,274,P2451edf976a,(NH4)6Mo7O24·4H2O,23
+hasMetal,275,P245446f7505,Zn(NO3)2·2H2O,2
+hasMetal,276,P2455cccc1c6,Ni(CH3COO)2·6H2O,3
+hasMetal,277,P2455e88014e,[K4Mo(CN)7·2H2O],1
+hasMetal,278,P24567e1b941,Cd(OH)2,1
+hasMetal,279,P245aa737a3f,K6P2W18O62·14H2O,2
+hasMetal,280,P245c6cb134a,NiBr2,1
+hasMetal,281,P245ea80b765,Cu(Ac)2·4H2O,1
+hasMetal,282,P246183f3727,[Zn(CH3COO)2·2H2O],1
+hasMetal,283,P2463ed9d27e,MnCl2·2H2O,2
+hasMetal,284,P246415341d9,Eu(ClO4)3·nH2O,1
+hasMetal,285,P246488f2090,Tb(CH3COO)3·4H2O,1
+hasMetal,286,P2468c29a125,Mn(ClO4)2·xH2O,1
+hasMetal,287,P246ca1122b6,Zn(CH3COO)2·2H2O,112
+hasMetal,288,P246d2a5f217,H3[PW12O40]·12H2O,3
+hasMetal,289,P246e4d2af0d,Cu(MeCN)4BF4,2
+hasMetal,290,P2472d31dcee,Ni(NO3)2·4H2O,1
+hasMetal,291,P247753444c2,Eu(NO3)3·nH2O,1
+hasMetal,292,P2477f8962d5,FeCl3·6H2O,14
+hasMetal,293,P2482059ea07,YCl3·6H2O,2
+hasMetal,294,P2485df5968b,SmCl2·6H2O,1
+hasMetal,295,P248ce7de4fb,[HN(n-C4H9)3]3W(CN)8,3
+hasMetal,296,P2491340af2f,La(NO3)3·6H2O,22
+hasMetal,297,P2495cb83a85,Cu(NO3)2·6H2O,11
+hasMetal,298,P24998c77e0b,K2[Pt(CN)4],7
+hasMetal,299,P249a91c4f13,(NH4)2WS4,1
+hasMetal,300,P249d92c948e,Dy(CF3SO3)3,3
+hasMetal,301,P24a7f57b2c4,[Cu(ClO4)2]·6H2O,1
+hasMetal,302,P24a9879e332,Co(CH3CO2)2·2H2O,3
+hasMetal,303,P24abc8a57fb,Mo(CO)6,3
+hasMetal,304,P24ac5633ab3,Ba(NO3)2,8
+hasMetal,305,P24b530358e9,copper trifluoroacetate,1
+hasMetal,306,P24b961ec58a,Mn(NO3)2·nH2O,1
+hasMetal,307,P24bc1e4c04a,Na3[FeII(CN)5(NH3)],1
+hasMetal,308,P24c2922cb79,Lu(NO3)3·6H2O,6
+hasMetal,309,P24c76862c16,Ag(NH3)2N3,1
+hasMetal,310,P24c94069a76,Zn(BF4)2·6H2O,2
+hasMetal,311,P24cafa098de,zinc metal,1
+hasMetal,312,P24cc2d2806d,Hg(NO3)2·H2O,5
+hasMetal,313,P24cd018814d,Fe2(CO)9,1
+hasMetal,314,P24d386a1a55,UO2(NO3)2·6H2O,141
+hasMetal,315,P24d58effe21,EuCl3·7H2O,1
+hasMetal,316,P24d8f044958,As2O3,5
+hasMetal,317,P24d968e2d9f,KAu(CN)4,5
+hasMetal,318,P24e3108c126,EuCl3·6H2O,15
+hasMetal,319,P24ef8e35ba6,Yb,5
+hasMetal,320,P24f3058d52a,Cu2(O2CCH3)4(H2O)2,4
+hasMetal,321,P24f4ff6db0f,MnSO4·4H2O,2
+hasMetal,322,P24f7d2e100c,ZnBr2,7
+hasMetal,323,P24fa740724f,Hg(CH3CO2)2,1
+hasMetal,324,P25035634b4d,Zn(Ac)2·2H2O,13
+hasMetal,325,P250643deedb,Mn(NO3)2·6H2O,19
+hasMetal,326,P250a98a4b55,CuO,13
+hasMetal,327,P250d50774bf,Mn(NO3)2·4H2O,20
+hasMetal,328,P2511981b261,K[Ag(CN)2],13
+hasMetal,329,P2511ff408e6,[Rh2(O2CCH3)4],5
+hasMetal,330,P2517984ca2f,Th(NO3)4·5H2O,2
+hasMetal,331,P251aa15899b,Na4Zr(C2O4)4·5H2O,3
+hasMetal,332,P251bebf423a,Ce2(CO3)3,1
+hasMetal,333,P251c771c0f8,HReO4,1
+hasMetal,334,P251cc6a2a07,Fe(ClO4)2·xH2O,1
+hasMetal,335,P251ce53c174,Sm(OH)3,1
+hasMetal,336,P252451592dd,"1,5-cyclooctadiene-methoxy-iridium(i) dimer",2
+hasMetal,337,P25344ecee30,(Me4N)4[Nb6Cl12(CN)6]·2MeOH,2
+hasMetal,338,P253bc23fa0f,Lu2O3,1
+hasMetal,339,P2541b0f01aa,Zn(OH)2,3
+hasMetal,340,P25424583f9b,CdCO3,7
+hasMetal,341,P2546330e688,CaCO3,2
+hasMetal,342,P2546f706749,Nd(NO)3·5H2O,1
+hasMetal,343,P254779f19f5,ZrOCl2·8H2O,6
+hasMetal,344,P254a6453ee4,[NiSO4]6H2O,1
+hasMetal,345,P2550f6216e6,Zn(ClO4)2·6H2O,35
+hasMetal,346,P2554ccaaf28,(NH4)2[MoS4],1
+hasMetal,347,P255a3d6db52,V2O4,2
+hasMetal,348,P255da6d547a,lithium powder,1
+hasMetal,349,P2563fb5d912,LaCl3·6H2O,8
+hasMetal,350,P256671f7936,Cd(NO3)2,17
+hasMetal,351,P2567641d34d,BiBr3,1
+hasMetal,352,P2568a74ce47,Sr(OH)2·8H2O,1
+hasMetal,353,P256f552a94d,Tm2O3,1
+hasMetal,354,P25835804203,AgOSO2CF3,2
+hasMetal,355,P2586560f89c,Al(NO3)3·9H2O,4
+hasMetal,356,P258be118b43,[GdCu5(Glyha)5(NO3)2(H2O)6](NO3)·5H2O,2
+hasMetal,357,P258dfe83d68,KMnO4,1
+hasMetal,358,P2593dc61ef3,H3[PMo12O40]·14H2O,1
+hasMetal,359,P259b3b4101f,Europium acetate n-hydrate,1
+hasMetal,360,P259c485153f,CsOH·H2O,4
+hasMetal,361,P259eadcbc1c,Zn(NCS)2,1
+hasMetal,362,P259ebb83847,Eu(NO3)3,5
+hasMetal,363,P25a227a046b,Ni(Ac)2·2H2O,1
+hasMetal,364,P25a8d51ab53,K2[W3S7(C2O4)3]·0.5KBr·5H2O,4
+hasMetal,365,P25b4cdf4a33,MnClO4·6H2O,1
+hasMetal,366,P25b9578288d,Cd(OAC)2·2H2O,3
+hasMetal,367,P25bfa881779,Pd(CH3COO)2,2
+hasMetal,368,P25c0f9fe934,CeO2,2
+hasMetal,369,P25c197eadfa,FeCl2·6H2O,2
+hasMetal,370,P25c2eee814e,Nd(ClO4)3·6H2O,2
+hasMetal,371,P25c3595a4dc,3-bpna,8
+hasMetal,372,P25c749bff34,na metal,3
+hasMetal,373,P25c8b29ac6c,Zn(NO3)3·6H2O,1
+hasMetal,374,P25c9ed9686a,Hg(CH3COO)2,1
+hasMetal,375,P25cf5c9ef3a,CrCl2,1
+hasMetal,376,P25d71254afd,Yb(NO3)3·6H2O,7
+hasMetal,377,P25e4bb2c44f,(NH4)2MoO4,2
+hasMetal,378,P25ed3383ba3,Pr(NO3)3·5H2O,1
+hasMetal,379,P25fa66b0f85,HgI2,19
+hasMetal,380,P25fc6ed645e,Cu(CH3CN)4ClO4,2
+hasMetal,381,P2601e331455,K3Cr(CN)6,2
+hasMetal,382,P2603219e1d1,2NiCO3·3Ni(OH)2·4H2O,1
+hasMetal,383,P260da4f1516,Eu,2
+hasMetal,384,P260ed5715ec,MoO2(acac)2,1
+hasMetal,385,P261394c4d28,LiCl·1.14H2O,1
+hasMetal,386,P261402eaf75,CuBr2,41
+hasMetal,387,P2615e0b8a76,CoSO4·xH2O,1
+hasMetal,388,P26180d6bb47,K2TiF6·2H2O,1
+hasMetal,389,P261a5436fa6,Cd(ClO4)2·H2O,2
+hasMetal,390,P261c6a2372b,Th(NO3)4,1
+hasMetal,391,P261df846864,Mn(ClO4)2,4
+hasMetal,392,P261f939bc19,P2W15,1
+hasMetal,393,P261fc56db68,K3[Cu(CN)4],1
+hasMetal,394,P262369c1ce8,molybdenum trioxide,1
+hasMetal,395,P2623c3f62d4,Cu(Pa)2·H2O,1
+hasMetal,396,P262a0832b14,bismuth nitrate pentahydrate,1
+hasMetal,397,P262a2da0c54,Na2[Pt21(CO)42],1
+hasMetal,398,P262ba6327b1,LaCl3,2
+hasMetal,399,P26323417792,GdCl3·6H2O,14
+hasMetal,400,P2632f12185f,Fe(ClO4)2·4H2O,1
+hasMetal,401,P26350119fd7,Mn(CH3CO2)2·4H2O,1
+hasMetal,402,P263824aa1c2,La(NO3)3·xH2O,1
+hasMetal,403,P263b60baa47,[Ni(cyclam)(NO3)2],3
+hasMetal,404,P2640371d08e,Na2[Pt15(CO)30],1
+hasMetal,405,P26452ad0703,Eu(NO3)3·5H2O,8
+hasMetal,406,P2645e67b64c,Ag(BrC6H4CB11H11),1
+hasMetal,407,P264a3c49038,Na2MoO4,4
+hasMetal,408,P264d9fc6713,HONiPr2,1
+hasMetal,409,P26501e5cd91,AgClO4,69
+hasMetal,410,P265acd2bbeb,LiCH3COO,2
+hasMetal,411,P2664922c43a,Ga(NO3)3,3
+hasMetal,412,P2667b22a0c2,NaAsO2,2
+hasMetal,413,P2669b101c0b,Cd(SCN)2,2
+hasMetal,414,P266b68a7dc5,Pd(CH3CN)2Cl2,1
+hasMetal,415,P266d790367e,europium chloride hexahydrate,1
+hasMetal,416,P26718657aaf,NaH2BTS,4
+hasMetal,417,P267ff24cb6f,(Ph4P)[(Tp)Fe(CN)3]·H2O,4
+hasMetal,418,P2686f31fd52,((n-C6H13)4N)2Mo6O19,1
+hasMetal,419,P26877fa871a,MnCl2·6H2O,6
+hasMetal,420,P268863888ad,CoCO3,8
+hasMetal,421,P268ad09cef2,Al2(SO4)3·18H2O,1
+hasMetal,422,P268b3b08a82,BaCl2·2H2O,3
+hasMetal,423,P26932029f54,europium nitrate hexahydrate,1
+hasMetal,424,P269c9e2a8e3,Mg(ClO4)2·6H2O,1
+hasMetal,425,P26a4d92484e,EuCl3,2
+hasMetal,426,P26a7a89b297,Tm(ClO4)3·6H2O,1
+hasMetal,427,P26a8bfbfde2,Sm(NO3)3·6H2O,21
+hasMetal,428,P26bea569411,Sm(CH3COO)3·6H2O,1
+hasMetal,429,P26c06445c33,K2[PtCl4],1
+hasMetal,430,P26c1750eec9,Gd(NO3)2·6H2O,1
+hasMetal,431,P26cca288c1e,Mg(CH3COO)2·4H2O,1
+hasMetal,432,P26cd707d438,HAuCl4·3H2O,5
+hasMetal,433,P26d17dc6047,Ni(CH3CO2)2·4H2O,1
+hasMetal,434,P26d2dad3f57,TiO2,3
+hasMetal,435,P26d4f59da3a,potassium hydrogen phthalate,1
+hasMetal,436,P26d91704e4c,K[Cu(CN)2],1
+hasMetal,437,P26df4e56814,CdCl2·2H2O,8
+hasMetal,438,P26e5cd53f8a,Eu(CH3COO)3·4H2O,1
+hasMetal,439,P26eb44ce03b,PbO,5
+hasMetal,440,P26f20b14452,CrCl3·6H2O,7
+hasMetal,441,P26f486827f2,ZnCO3,5
+hasMetal,442,P26f60c4d31f,FcCOONa,5
+hasMetal,443,P26f63d68f73,Dy(NO3)3·6H2O,23
+hasMetal,444,P26f934de001,SbCl5,1
+hasMetal,445,P26fe8180244,Cu(ClO4)2·6H2O,111
+hasMetal,446,P2703e1de5ca,H3[PMo12O40]·13H2O,10
+hasMetal,447,P270dd302afa,WO3,2
+hasMetal,448,P2710b4a573f,Cd(CH3COO)2·H2O,1
+hasMetal,449,P27232f034d9,Gd(CH3COO)3·4H2O,1
+hasMetal,450,P27248a8834e,Gd(NO3)3·(H2O)m,1
+hasMetal,451,P27267b087bd,Co(OH)2,3
+hasMetal,452,P272adbb94d5,CeCl3·6H2O,4
+hasMetal,453,P272d142d9bc,metallic europium,1
+hasMetal,454,P2731298edb6,Cu(HCO2)2·2H2O,1
+hasMetal,455,P2732994b083,CuBr,26
+hasMetal,456,P2733dd3b037,Er(CF3SO3)3,3
+hasMetal,457,P27350565551,AgI,7
+hasMetal,458,P273d4582cdd,PrCl3·6H2O,9
+hasMetal,459,P273fe61d190,Ba(OH)2·H2O,13
+hasMetal,460,P2740ced0ebf,CdCl2·2.5H2O,47
+hasMetal,461,P27570861912,K[Au(CN)2],8
+hasMetal,462,P275953d1739,Cu(CF3SO3)2·H2O,1
+hasMetal,463,P275e26959e3,Eu(NO3)3·9H2O,1
+hasMetal,464,P2765720918a,CuCl2·H2O,1
+hasMetal,465,P2769032db93,KAu(CN)2,8
+hasMetal,466,P276ec087e0c,AlCl3·6H2O,2
+hasMetal,467,P27784d7f4bc,basic copper(ii) carbonate,2
+hasMetal,468,P277904b181d,Na2MoO4·H2O,5
+hasMetal,469,P2786d86f36f,Li[S2CNHC5H11],1
+hasMetal,470,P278abbd6815,La(ClO4)3,4
+hasMetal,471,P278dacfd496,Zn(CH3COO)2·4H2O,1
+hasMetal,472,P2790cee5065,[Cu(CH3CN)4]PF6,8
+hasMetal,473,P27974560eff,Ca(NO3)2,2
+hasMetal,474,P279e985094d,LiClO4·3H2O,1
+hasMetal,475,P27a251295c9,(LiPr)-Na,1
+hasMetal,476,P27a5cec15c5,Co(NO3)66H2O,1
+hasMetal,477,P27a6155c37a,Pr(NO3)3·4H2O,1
+hasMetal,478,P27ab69f37e8,Na2[Pt12(CO)24],2
+hasMetal,479,P27ac3b9f623,ZnUO2(CH3COO)4·7H2O,3
+hasMetal,480,P27b11b3fa2d,Cd(OTs)2,5
+hasMetal,481,P27b3f245bf0,Dy(NO3)3,1
+hasMetal,482,P27bbe7e3571,[Cu(NH3)2]OH,1
+hasMetal,483,P27c6c2fbea5,[Cr2(O2CCH3)4]·2H2O,1
+hasMetal,484,P27cd85a2b6b,K2PdCl4,1
+hasMetal,485,P27d08738b55,α-K6P2W18O62·15H2O,6
+hasMetal,486,P27d1e983d0b,[MnCl2·4H2O],1
+hasMetal,487,P27d6394af25,Mg(NO3)2,1
+hasMetal,488,P27da3a0f0a3,Zn(NO3)2·6H2O,388
+hasMetal,489,P27e50e1fa04,Pr2(CO3)3,1
+hasMetal,490,P27e580bf37d,Nd(NO3)3·5H2O,4
+hasMetal,491,P27e5de4ca1c,Cu(N3)2,2
+hasMetal,492,P27e753807b5,Tb3+,1
+hasMetal,493,P27e95148170,(NH4)6Mo7O24,1
+hasMetal,494,P27e9f0f58ab,NH4VO3,29
+hasMetal,495,P27f2ba5e73f,sodium pyrophosphate,1
+hasMetal,496,P27f6c8fdc45,Yb(NO3)3·nH2O,1
+hasMetal,497,P27fbdafaefa,mercury(ii) thiocyanate,1
+hasMetal,498,P2807087fb92,CuNO3·3H2O,3
+hasMetal,499,P2807a9e77c9,K4Sn9,1
+hasMetal,500,P2809876eaa1,Tb(ClO4)3·6H2O,1
+hasMetal,501,P280a33f7937,Ho2O3,3
+hasMetal,502,P280a9736485,Co(Ac)2·6H2O,1
+hasMetal,503,P2814fcebcfe,nickel oxide,1
+hasMetal,504,P2815492d33d,Ag(CH3CO2),5
+hasMetal,505,P2819b0e5609,CuCl2·6H2O,7
+hasMetal,506,P281b78051a5,Pb(NO3)2·3H2O,1
+hasMetal,507,P281c9c2e376,BCPU,2
+hasMetal,508,P282070e72c8,Cu(CH3CO2)2,1
+hasMetal,509,P2825cd872a7,Cs2CO3,8
+hasMetal,510,P2828cdf88b2,Cu(CH3COO)2·6H2O,1
+hasMetal,511,P282a3cc7caf,La(NO3)3·nH2O,3
+hasMetal,512,P282f427a6c3,Tb(CF3SO3)3,1
+hasMetal,513,P282f661368b,Na2WO4,3
+hasMetal,514,P28313599d92,CoCl2,11
+hasMetal,515,P2832a5cfcb6,Na2Fe(CN)5NO·2H2O,3
+hasMetal,516,P28348d98cc0,LiF,4
+hasMetal,517,P283ab691ed5,CdNO3·3H2O,1
+hasMetal,518,P284446f2516,NiAc2·4H2O,2
+hasMetal,519,P2848076cf9a,Ce(NO3)2·3H2O,1
+hasMetal,520,P284b48caa88,Ni(C2O4)·2H2O,1
+hasMetal,521,P2851576abd9,AgH2PO4,1
+hasMetal,522,P28590234c5e,anhydrous strontium nitrate,1
+hasMetal,523,P2859fd37ab1,Zn(Ac)2·6H2O,2
+hasMetal,524,P285b023e60a,UO3·2H2O,3
+hasMetal,525,P285d2ab79e4,MgCl2,2
+hasMetal,526,P285dd398664,Tb(CH3COO)3·6H2O,1
+hasMetal,527,P28678758d95,AgC4F9CO2,1
+hasMetal,528,P286d81f7485,K2Ni(CN)4,2
+hasMetal,529,P286ee0b552e,Mn(C5H6O4)·4H2O,1
+hasMetal,530,P2878fc5adf5,Co(NO3)2·4H2O,5
+hasMetal,531,P287b69dd43d,CdSO4·2.7H2O,2
+hasMetal,532,P2884557e910,Nd(CH3COO)3·6H2O,2
+hasMetal,533,P288492daad0,Fe(BF4)2·6H2O,10
+hasMetal,534,P2885d56cdeb,NiCl2·xH2O,1
+hasMetal,535,P28884525916,iron powder,1
+hasMetal,536,P28884ef7409,Na3[W(CN)8]·4H2O,5
+hasMetal,537,P288ead935fb,lead benzoate hydrate,2
+hasMetal,538,P28972b0b763,MnCl2·4H2O,127
+hasMetal,539,P289821807a3,CoS2O6·6H2O,1
+hasMetal,540,P289b2c6694c,K3[Fe(ox)3]·3H2O,3
+hasMetal,541,P289c653ace2,K4[SiW12O40]·15H2O,1
+hasMetal,542,P28ad942b410,Pr(ClO4)3·nH2O,1
+hasMetal,543,P28ad9b43899,K3Fe(CN)6,3
+hasMetal,544,P28b024e7b42,[PtZn(SAc)4(OH2)],2
+hasMetal,545,P28b03331c1e,K7[MnV13O38]·18H2O,5
+hasMetal,546,P28b7f20c9c0,FeCl2,1
+hasMetal,547,P28bb3ef7981,CoAc2·4H2O,2
+hasMetal,548,P28bffa7e46d,Dy(ClO4)3·nH2O,1
+hasMetal,549,P28c2ada2854,Co(CH3COO)2,1
+hasMetal,550,P28c3a75f636,europium nitrate,1
+hasMetal,551,P28c5dd8c77d,"lithium salt of 2,4,6-tri-tert-butylphenol",1
+hasMetal,552,P28d41a31031,CuClO4·6H2O,1
+hasMetal,553,P28db0e12e60,CoSO4·7H2O,26
+hasMetal,554,P28dc5d37295,[Mo12O46(AsC6H4-4-NH3+)4],2
+hasMetal,555,P28dd9625843,K4Zr(C2O4)4·5H2O,1
+hasMetal,556,P28e461a97d1,In(NO3)3,10
+hasMetal,557,P28e5d44e61e,CdBr24H2O,1
+hasMetal,558,P28e65e1d0bb,K4[Zr(C2O4)4]·5H2O,3
+hasMetal,559,P28f2879c102,Mn(OAC)2·4H2O,2
+hasMetal,560,P28fbe21e9d9,Ni(NO3)2·6H2O,95
+hasMetal,561,P28fc4c808ae,Ga2O3,1
+hasMetal,562,P2900cb9cff1,Fe3,1
+hasMetal,563,P290df6a3360,Eu2O3,16
+hasMetal,564,P290fcf9e73a,UO2(CH3COO)2·2H2O,5
+hasMetal,565,P291406b2c0d,Cr(NO3)3,1
+hasMetal,566,P291910cc327,Nd2(CO3)3,1
+hasMetal,567,P291c81b07bc,GdF3,3
+hasMetal,568,P2920c947547,NaAlH4,2
+hasMetal,569,P2920daf7d54,CH3COONa,2
+hasMetal,570,P292a8ceb2db,SmI2,1
+hasMetal,571,P292fec42d9f,ZnO,13
+hasMetal,572,P293275efcfc,Cu(BF4)2·6H2O,12
+hasMetal,573,P2932e681869,[Co(4-pyrdpm)3],5
+hasMetal,574,P2938afb786b,Na2ZrF6,1
+hasMetal,575,P293bb21d508,Mn(C6H5COO)2·4H2O,1
+hasMetal,576,P29486160174,bis(2-picolinate)copper(ii) dihydrate,1
+hasMetal,577,P294a96ed291,Cd(NO3)2·6H2O,44
+hasMetal,578,P2952ea32947,(NH4)2Fe(SO4)2·6H2O,1
+hasMetal,579,P2953f70a2d8,AgSO3CF3,15
+hasMetal,580,P295852b5ac9,TmCl3·6H2O,1
+hasMetal,581,P295aa36074d,CuSCN,11
+hasMetal,582,P295dd3e586e,H3[PMo12O40],2
+hasMetal,583,P295fe2a9c36,Tb(CH3COO)3,2
+hasMetal,584,P296c9ce9c03,CdBr2,6
+hasMetal,585,P2974e7fd483,Gd(hfac)3·2H2O,3
+hasMetal,586,P297751a69dc,Na2[Cl2C(PO3Pri)2],2
+hasMetal,587,P29787ab0d9a,Co(HCO2)2·4H2O,2
+hasMetal,588,P297aec6c14f,NiCl2,2
+hasMetal,589,P297ea03acdd,Ce(NH4)2(NO3)6,8
+hasMetal,590,P297f9128924,LiNC5H10,2
+hasMetal,591,P2980151ea62,Li(TCNQ),2
+hasMetal,592,P2981c249929,CaNO3·6H2O,1
+hasMetal,593,P2981dae82f7,Cu(NO3)2·2.5H2O,48
+hasMetal,594,P298acb9b821,Mg(OH)2,1
+hasMetal,595,P2990aa24472,Ca(OH)2,6
+hasMetal,596,P299a139cbbd,anhydrous CoCl2,1
+hasMetal,597,P299ebcb676d,Er(CH3COO)3·6H2O,1
+hasMetal,598,P299f5fa0ada,cobalt powder,2
+hasMetal,599,P29b0a7a5efe,CoSO4,1
+hasMetal,600,P29b2ee87431,H3PMo12O40·xH2O,4
+hasMetal,601,P29b4ea0a829,NiCO3,1
+hasMetal,602,P29b995f95ba,FeIICl2·4H2O,1
+hasMetal,603,P29c25f53bc4,lithium p-methoxyanilide,1
+hasMetal,604,P29c2b44f621,Hg(NO3)2,2
+hasMetal,605,P29c3d780880,potassium,1
+hasMetal,606,P29c631b420b,[Fe(4-pyrdpm)3],5
+hasMetal,607,P29c84069de5,k2(ox)·h2o,6
+hasMetal,608,P29d4657a15a,K4[α-SiW12O40]·17H2O,1
+hasMetal,609,P29d4cbf02d4,H2WO4,1
+hasMetal,610,P29e0dcf8bfb,LiBF4,1
+hasMetal,611,P29e79576431,UO3,8
+hasMetal,612,P29e9f8f8516,hydrated copper(ii) formate,1
+hasMetal,613,P29edf8d2704,Cu(BF4)2·xH2O,2
+hasMetal,614,P29f08b64a1a,K2C2O4·H2O,1
+hasMetal,615,P29f2fa2bc86,[Ag(NH3)2]NO3,1
+hasMetal,616,P29f483c8587,Ho(NO3)3,1
+hasMetal,617,P29f69286a32,Cu(CH3CO2)2·H2O,3
+hasMetal,618,P29f9cec45ca,KSbF6,1
+hasMetal,619,P29fc2559069,Cu(Ac)2·2H2O,1
+hasMetal,620,P29fe4bd1da7,LaCl3·7H2O,3
+hasMetal,621,P29ff28ae179,cobalt(iii) acetylacetonate,1
+hasMetal,622,P2a0048e8407,(UO2)(CH3COO)2·2H2O,2
+hasMetal,623,P2a010a089c2,Hg[Co(CO)4]2,2
+hasMetal,624,P2a054c2750c,UCl4,5
+hasMetal,625,P2a0b2f0a2d2,Pb(O2CCH3)2·3H2O,1
+hasMetal,626,P2a12f17e6e5,CdCl2·0.5H2O,4
+hasMetal,627,P2a145e1819a,[Cu(CH3CN)4][BF4],1
+hasMetal,628,P2a1b5162717,copper nitrate,1
+hasMetal,629,P2a2341e5b0a,SnCl2·2H2O,1
+hasMetal,630,P2a24af9c779,Ga2(CO3)3,1
+hasMetal,631,P2a288801104,LiCF3CO2,1
+hasMetal,632,P2a294cd1763,Hg(ClO4)2·3H2O,1
+hasMetal,633,P2a2c2233c93,Dy(NO3)3·5H2O,3
+hasMetal,634,P2a33c2640ab,Cd(OOCCH3)2·2H2O,1
+hasMetal,635,P2a57cf7f758,CuI2,1
+hasMetal,636,P2a611c4579c,LuCl3·6H2O,1
+hasMetal,637,P2a674ba0dfb,[Mn(NO3)2·H2O],1
+hasMetal,638,P2a6bdadea04,Co(NO3)2·xH2O,1
+hasMetal,639,P2a71ee8be5e,Fe(NCBH3)2,2
+hasMetal,640,P2a730cf3b89,K4Ge4.5Sn4.5,1
+hasMetal,641,P2a7989d752f,Cd(CH3CO2)2·2H2O,6
+hasMetal,642,P2a799660f9d,Cu2CO3,1
+hasMetal,643,P2a7d1217fa5,CdO,4
+hasMetal,644,P2a846e9ed9a,HoCl3·6H2O,2
+hasMetal,645,P2a852113725,ZrCl4,2
+hasMetal,646,P2a8ae38110a,MoO3·H2O,1
+hasMetal,647,P2a8ca2c4fa3,Cu2(OH)2CO3,3
+hasMetal,648,P2a8ca82ddb8,Nd2O3,13
+hasMetal,649,P2a8e09c46aa,Co2(CO)8,1
+hasMetal,650,P2a94eb9e43b,Ag(μ 3-hmt)NO3,6
+hasMetal,651,P2a9535c3841,AgClO4·xH2O,2
+hasMetal,652,P2a95a3d2c32,Cd(Br)2·4H2O,1
+hasMetal,653,P2a96303ef8a,Sr(NO3)2,5
+hasMetal,654,P2a99f38d458,Fe2+,1
+hasMetal,655,P2aa5a358acb,VCl3,1
+hasMetal,656,P2aa7f1a4992,CuCl2,35
+hasMetal,657,P2aa91cb3acf,MnAc3·2H2O,2
+hasMetal,658,P2ab411ea13e,NdCl3·3H2O,1
+hasMetal,659,P2ac08921363,CdSO4,6
+hasMetal,660,P2ac29608360,H3PMo12O40·12H2O,1
+hasMetal,661,P2ac7a78df4c,[CoII(H2O)6][ClO4]2,1
+hasMetal,662,P2acb0e1c4a6,CuCl,32
+hasMetal,663,P2ad1cdb1c45,[NH4]2MoS2O2,1
+hasMetal,664,P2ad3b72e9e6,MnBr2·4H2O,1
+hasMetal,665,P2ad3d8821d8,CuCl2·2H2O,145
+hasMetal,666,P2ad4789c9ea,terbium nitrate,1
+hasMetal,667,P2ad80f9ca1f,HgBr2,8
+hasMetal,668,P2adf054e265,activated barium,1
+hasMetal,669,P2ae1988394d,calcium hydroxide,2
+hasMetal,670,P2ae6e8c1eed,ZnSO4·2H2O,1
+hasMetal,671,P2aeb7dd016f,[Cu(MeCN)4]PF6,1
+hasMetal,672,P2aed25c37ea,[Cu(en)2]Cl2,6
+hasMetal,673,P2af50d37c2c,Pr(ClO4)3·6H2O,1
+hasMetal,674,P2af91686226,AgCN,6
+hasMetal,675,P2af950607db,NaVO3·H2O,1
+hasMetal,676,P2af96c8ed84,K2[PdII(SCN)4],2
+hasMetal,677,P2b022d22eb8,Na5[IMo6O24]·3H2O,3
+hasMetal,678,P2b02ee7c1ff,Li2CO3,2
+hasMetal,679,P2b036620bf5,activated strontium,1
+hasMetal,680,P2b055156680,[Ru2(O2CCF3)2(CO)4](VII),1
+hasMetal,681,P2b0910a33d8,Ca,1
+hasMetal,682,P2b0b39f2a95,[Ag(CH3CN)4]ClO4,1
+hasMetal,683,P2b0e995f2cb,UO2(NO3)2,2
+hasMetal,684,P2b0f3fcc370,Tb(NO3)2·6H2O,2
+hasMetal,685,P2b11d1b61c5,(CuCF3SO3)2.C6H6,1
+hasMetal,686,P2b1600058b1,Na2SiO3·9H2O,2
+hasMetal,687,P2b202dc8b48,Dy(NO3)2·6H2O,1
+hasMetal,688,P2b278d60717,Ba(OH)2·8H2O,1
+hasMetal,689,P2b2b76ab238,(CH3COO)2Cu·3H2O,1
+hasMetal,690,P2b2e5d7272e,Ca(NO3)2·3H2O,1
+hasMetal,691,P2b2fde2050e,K4Sn9Ni3,2
+hasMetal,692,P2b390261a14,In(NO3)3·4H2O,1
+hasMetal,693,P2b3d6330f6e,AlCl3,1
+hasMetal,694,P2b3f442911c,Tb2(CO3)3,1
+hasMetal,695,P2b3f6c109e9,Fe(SO4)2·7H2O,1
+hasMetal,696,P2b3feb55ded,K2C2O4,10
+hasMetal,697,P2b41cc781b7,MnSO4·H2O,17
+hasMetal,698,P2b477ca1d4a,CdSO4·H2O,1
+hasMetal,699,P2b485039820,Co(ClO4)2·6H2O,20
+hasMetal,700,P2b4cd59f7b9,ErCl3·6H2O,7
+hasMetal,701,P2b5abff0227,H4SiW12O40·xH2O,1
+hasMetal,702,P2b5dad95e70,Ce(CH3COO)3,1
+hasMetal,703,P2b6128bfa12,nickel formate,1
+hasMetal,704,P2b624cfc73b,Co(NCS)2,10
+hasMetal,705,P2b64c681774,Na2[Cr2(CO)10],2
+hasMetal,706,P2b6799a6eb6,Zn(CH3COO)2,12
+hasMetal,707,P2b6c105f452,K4[MoIV(CN)8],1
+hasMetal,708,P2b6e3a653e4,Tm(OH)3,1
+hasMetal,709,P2b7d9bb3da9,[Ag(NH3)2]ClO4,1
+hasMetal,710,P2b842a8baed,Ni(NO3)2,8
+hasMetal,711,P2b86716b2e6,Cu(OH)2,6
+hasMetal,712,P2b889da9802,Cd(NCS)2,1
+hasMetal,713,P2b9932fbfc0,CdCl2·8H2O,3
+hasMetal,714,P2b9aa3b1774,Yb2O3,1
+hasMetal,715,P2b9b59609a9,Ba(OH)2,1
+hasMetal,716,P2b9b930b193,zinc acetylacetonate,1
+hasMetal,717,P2b9e93b7aad,silver tosylate,1
+hasMetal,718,P2b9f2628d74,CuII(HCOO)2·4H2O,1
+hasMetal,719,P2ba623a563b,[Cu(CH3CN)4]ClO4,4
+hasMetal,720,P2bab53c7689,Pb(ClO4)2·xH2O,1
+hasMetal,721,P2bae7d9ff90,Er2O3,10
+hasMetal,722,P2bb024c6828,CaCl2,13
+hasMetal,723,P2bb8b48aa65,Nd(OH)3,2
+hasMetal,724,P2bbc43f2859,CuSO4·5H2O,51
+hasMetal,725,P2bbc6782725,Y(NO3)3·6H2O,5
+hasMetal,726,P2bbebafd25e,Cu(Ac)2·6H2O,1
+hasMetal,727,P2bc9879f151,IPr,1
+hasMetal,728,P2bd3053f82f,Cu(OOCCH3)2·H2O,1
+hasMetal,729,P2bd3a755d1d,ZnCl2,87
+hasMetal,730,P2bd6cd5d609,SnCl4·5H2O,5
+hasMetal,731,P2bd7f6a322e,manganese(ii) pivalate,1
+hasMetal,732,P2be10e845fb,CdNO3·4H2O,4
+hasMetal,733,P2be194687ad,V2O5,5
+hasMetal,734,P2be625b5d26,Cd(ClO4)2·xH2O,1
+hasMetal,735,P2be71fd61b5,Pb(CH3COO)2·3H2O,20
+hasMetal,736,P2bed0d334a9,d-H2Cam,3
+hasMetal,737,P2bed28ef88e,Zn(p-CH3C6H4SO3)2·6H2O,1
+hasMetal,738,P2bedaab8abe,AgBF4,76
+hasMetal,739,P2bef52e2ddb,Cu(HCO2)2,1
+hasMetal,740,P2bef994c40d,Dy(CH3COO)3·10H2O,1
+hasMetal,741,P2bef9e3cc48,NicH,2
+hasMetal,742,P2bfd547fb01,Tb(NO3)3·5H2O,3
+hasMetal,743,P2c0024e9ea1,Cr(acacCN)3,6
+hasMetal,744,P2c0fc3b452e,UI3,1
+hasMetal,745,P2c18013b750,NaVO3,5
+hasMetal,746,P2c180de4810,Zn(NO3)2·3H2O,1
+hasMetal,747,P2c184515877,Zn(UO2)2(CH3COO)6·7H2O,1
+hasMetal,748,P2c222ecebc8,Ca(CH3COO)2·H2O,1
+hasMetal,749,P2c26245586e,AgClO3,1
+hasMetal,750,P2c26dc2cea9,((n-C7H15)4N)2Mo6O19,1
+hasMetal,751,P2c28b93dde1,Gd(ClO4)3,1
+hasMetal,752,P2c28fd01462,NiSO4·6H2O,8
+hasMetal,753,P2c292894063,Co(NH3)6Cl3,1
+hasMetal,754,P2c2e23420cd,MnO2,1
+hasMetal,755,P2c2e5aab6b9,Zn(NO3)2,16
+hasMetal,756,P2c2f9f8803a,H4SiMo12O40,1
+hasMetal,757,P2c30032aa44,Hg(ClO4)2·xH2O,1
+hasMetal,758,P2c3157814e5,[Cu2(O2CMe)4(H2O)2],1
+hasMetal,759,P2c3dc24c1d3,Mn(CH3COO)2,8
+hasMetal,760,P2c3e0a1d823,DyBr3·6H2O,2
+hasMetal,761,P2c439690d7e,MnCl2,18
+hasMetal,762,P2c4f00d3541,Cd(NO3)2·3H2O,2
+hasMetal,763,P2c509b1ceef,H3[PMo12O40]·xH2O,3
+hasMetal,764,P2c5217dee41,Zn(CF3COO)2·3H2O,1
+hasMetal,765,P2c562964d35,K4[Ru(CN)6],2
+hasMetal,766,P2c58f2328f1,Co(ox)·2H2O,2
+hasMetal,767,P2c5b823cd48,H4SiW12O40·12H2O,1
+hasMetal,768,P2c5bcda19f3,Pb(ClO4)2·3H2O,3
+hasMetal,769,P2c623cddf54,(LiPr)2-Li2,1
+hasMetal,770,P2c6657b1706,AgSCN,2
+hasMetal,771,P2c668565135,Na2Cr2O7,1
+hasMetal,772,P2c6e122f621,Sb(CH3COO)3,1
+hasMetal,773,P2c8f12091fe,Cu(BF4)2·H2O,2
+hasMetal,774,P2c92d23e8b3,Zn(UO2)(CH3COO)4·7H2O,8
+hasMetal,775,P2c9c44ca47b,Lithium o-methoxyanilide,1
+hasMetal,776,P2c9d8097df9,TbCl3,1
+hasMetal,777,P2c9e291b689,cobalt(ii)-malonate,1
+hasMetal,778,P2ca3ad80417,Cu(C2O2)2·0.5H2O,1
+hasMetal,779,P2ca3add4fe1,cobalt(ii) fluoride,3
+hasMetal,780,P2ca3c8be593,mercury(ii) trifluoroacetic acid,1
+hasMetal,781,P2ca534edf86,Gd(ClO4)3·6H2O,5
+hasMetal,782,P2cb73a15e76,PrCl3,2
+hasMetal,783,P2cb797071cf,Tb(OH)3,3
+hasMetal,784,P2cb8cf1cd6c,[NH4]2MoOS3,3
+hasMetal,785,P2cc2ed78f54,Molybdic acid,6
+hasMetal,786,P2cc5ef867fd,Er(NO3)3·5H2O,2
+hasMetal,787,P2cc666d449e,CuSO4,2
+hasMetal,788,P2ccb4c21627,Ho(NO3)3·8H2O,1
+hasMetal,789,P2ccc53d16a4,SrCl2,1
+hasMetal,790,P2ccde877b05,Cu(ClO4)2,4
+hasMetal,791,P2ccf9b55444,MoO3,17
+hasMetal,792,P2cd3979e7fa,CdAc2,4
+hasMetal,793,P2cd85ae2494,La(ClO4)3·6H2O,2
+hasMetal,794,P2cd9fdf46d7,Yb(OH)3,1
+hasMetal,795,P2cdec566040,AgC3F7CO2,2
+hasMetal,796,P2ce2d8e9122,Mn(HCO2)2·4H2O,1
+hasMetal,797,P2cf05f50473,K5[BW12O40]·15H2O,1
+hasMetal,798,P2d0627a36cb,[UVIO2(NO3)2(H2O)2]·4H2O,2
+hasMetal,799,P2d07d89e4da,Gd(OH)3,1
+hasMetal,800,P2d10a14f854,Fe(NO3)3·9H2O,3
+hasMetal,801,P2d1316ec84b,Zn(SCN)2,1
+hasMetal,802,P2d13d57984d,BaCl2·6H2O,1
+hasMetal,803,P2d16f156648,Cd(NO3)2·4H2O,297
+hasMetal,804,P2d1ded10a74,[Cu(O2CCH3)2]·H2O,1
+hasMetal,805,P2d1e8c2bf0f,AgIClO4,1
+hasMetal,806,P2d1eb8f99c9,cobalt perchlorate,2
+hasMetal,807,P2d205b0451a,Zn(SO3CF3)2,1
+hasMetal,808,P2d256b634a0,Co(ClO4)2,2
+hasMetal,809,P2d27035bb86,Ni(NCS)2,1
+hasMetal,810,P2d28d93cef3,Mn(C6H5CH2COO)2·H2O,1
+hasMetal,811,P2d2c837817d,K4[Nb(CN)8]·2H2O,6
+hasMetal,812,P2d2ed90b847,TlNO3,1
+hasMetal,813,P2d2f458901d,KAg(CN)2,2
+hasMetal,814,P2d36a1d2101,(Bu4N)[(Tp)Fe(CN)3],4
+hasMetal,815,P2d38d19a191,TlPF6,4
+hasMetal,816,P2d41d2fbb23,H4GeMo12O40,1
+hasMetal,817,P2d4284b716c,Er(NO3)3·6H2O,11
+hasMetal,818,P2d487b62d19,[Mo2(O2CCH3)4],1
+hasMetal,819,P2d51cfe3a79,AgNO3·6H2O,3
+hasMetal,820,P2d531cf4bc8,Na3[WV(CN)8]·4H2O,1
+hasMetal,821,P2d53caf1c67,Na-Cr4,3
+hasMetal,822,P2d55c8b5bd1,Zn(CF3SO3)2,1
+hasMetal,823,P2d604892a65,Tb(NO)3·6H2O,1
+hasMetal,824,P2d68e5f3895,CeCl3·7H2O,4
+hasMetal,825,P2d70d238176,Gd(NO3)3·5H2O,3
+hasMetal,826,P2d755f9bc49,Zn(OOCCH3)2H2O,2
+hasMetal,827,P2d77f5ac9ae,AgClO4·H2O,10
+hasMetal,828,P2d780ce774c,Ho(ClO4)3·nH2O,3
+hasMetal,829,P2d79bac78da,La(ClO4)3·nH2O,1
+hasMetal,830,P2d7baf00543,CdSO4·6H2O,1
+hasMetal,831,P2d7cae6111e,[VO(acac)2],6
+hasMetal,832,P2d7d2ff8df1,H3[P(Mo3O10)4]·xH2O,2
+hasMetal,833,P2d7f6d39ec9,NdCl3·6H2O,17
+hasMetal,834,P2d818f85d36,Cu(SO3CF3)2,1
+hasMetal,835,P2d82c50b358,Ca2CO3,1
+hasMetal,836,P2d85cfcab5e,CaCl2·2H2O,2
+hasMetal,837,P2d89c0b964e,CuI,104
+hasMetal,838,P2d993611708,VOSO4,2
+hasMetal,839,P2da29179a79,Zn(CH3CO2)2·2H2O,2
+hasMetal,840,P2da91017365,C6H5CO2Ag,1
+hasMetal,841,P2daf224b35e,Cd(BF4)2·6H2O,3
+hasMetal,842,P2daff8200d8,LiCl·H2O,2
+hasMetal,843,P2db2b0cfc8a,Cu(Cl3CCOO)2,1
+hasMetal,844,P2db3dc5f8c9,PdCl2,1
+hasMetal,845,P2dbc4940aa9,La(NO3)3,1
+hasMetal,846,P2dbea0ef00f,Pr(NO3)3·6H2O,22
+hasMetal,847,P2dbf33d8246,cupric acetate,5
+hasMetal,848,P2dc20c8885b,H3PW12O40,8
+hasMetal,849,P2dc71e6eb4e,Sm2O3,9
+hasMetal,850,P2dcaf8e429a,MnSO4·2H2O,1
+hasMetal,851,P2dcc3473ade,copper(i) cyanide,1
+hasMetal,852,P2dcd186b103,K6CoW12O40,1
+hasMetal,853,P2dd8210d68c,(NH4)3PMo12O40·xH2O,1
+hasMetal,854,P2dd821f172f,SmAc3,1
+hasMetal,855,P2dd9266151b,[Cu(CH3CN)4[PF6],1
+hasMetal,856,P2ddc99f0da9,[Cu(MeCN)4]BF4,1
+hasMetal,857,P2de23299476,Eu(NO3)3·6H2O,37
+hasMetal,858,P2de698fc38b,Na2[Pt9(CO)18],1
+hasMetal,859,P2df1d10f1f9,Mn(NO3)2·xH2O,2
+hasMetal,860,P2df87f15fe1,Ho(NO3)3·6H2O,5
+hasMetal,861,P2df8bab6e99,Cu(CH3COO)2·H2O,75
+hasMetal,862,P2df8c490468,Ag2O,53
+hasMetal,863,P2e04bf34de0,CV,1
+hasMetal,864,P2e05cfa6c0a,K[Fe(bpb)(CN)2],1
+hasMetal,865,P2e0a22773fe,Cu(O2CCF3)2·nH2O,1
+hasMetal,866,P2e0ca0a09a9,Cu(BF4)2,3
+hasMetal,867,P2e0d964e225,NiCl2·6H2O,58
+hasMetal,868,P2e1512627ed,Bismuth subcarbonate,1
+hasMetal,869,P2e1542c6121,CoCl2·6H2O,140
+hasMetal,870,P2e1a7389c1c,(NH4)3[NbO(C2O4)3]·H2O,1
+hasMetal,871,P2e1c5fe333c,Eu(ClO4)3·6H2O,1
+hasMetal,872,P2e1e3a937cc,silver fluoride,2
+hasMetal,873,P2e1f7411481,Cd(OOCC6H5)2·2H2O,1
+hasMetal,874,P2e22512d425,Co(CH3COO)2·4H2O,67
+hasMetal,875,P2e29b6648e2,Li metal,3
+hasMetal,876,P2e3768b2e28,Dy(ClO4)3·6H2O,1
+hasMetal,877,P2e384a09c70,AgBr,6
+hasMetal,878,P2e39123f6a8,Cu(BF4)2·nH2O,3
+hasMetal,879,P2e41af8e20d,AgF,1
+hasMetal,880,P2e4a630e581,AgNO2,10
+hasMetal,881,P2e4b062f78a,Dy(NO3)3·nH2O,1
+hasMetal,882,P2e582fb23b7,Gd2(CO3)3,1
+hasMetal,883,P2e5830a5914,Cd(Ac)2·2H2O,7
+hasMetal,884,P2e5cbb4cd81,Cu(hfac)2,10
+hasMetal,885,P2e64e0458cf,Cd(BF4)2,5
+hasMetal,886,P2e6b8de0bb1,indium metal,1
+hasMetal,887,P2e6eeb03bbc,cobalt acetate,1
+hasMetal,888,P2e72501cc1e,InCl2·3H2O,1
+hasMetal,889,P2e757b4e364,Pd(NO3)2,1
+hasMetal,890,P2e7b27725e4,MnSO4,5
+hasMetal,891,P2e7fea20c6d,Zn(Ac)2,1
+hasMetal,892,P2e8543e4254,CoCl2·2H2O,2
+hasMetal,893,P2e885613c80,LiAsF6,1
+hasMetal,894,P2e90adf13e0,uranyl nitrate,1
+hasMetal,895,P2e90afafc1a,cobalt(ii) dichloride hexahydrate,1
+hasMetal,896,P2e935f603b9,RbNO3,2
+hasMetal,897,P2e96c20ce78,Tb(NO3)3·6H2O,31
+hasMetal,898,P2e97751fd1c,Ag2C2,6
+hasMetal,899,P2e99fdf32b0,Cu(Ac)2·H2O,6
+hasMetal,900,P2e9a053d4de,[(C7H8)Mo(CO)3],2
+hasMetal,901,P2ea3dc1d439,Me3SnCl,4
+hasMetal,902,P2ea6a98df08,H4SiMo12O40·26H2O,3
+hasMetal,903,P2eac4c9ed63,Hg(O2CCF3)2,1
+hasMetal,904,P2eacc709182,Tb4O7,10
+hasMetal,905,P2eb0d6c3708,Er(ClO4)3·6H2O,2
+hasMetal,906,P2eb164b88e4,yttrium amide,1
+hasMetal,907,P2eb7c33af11,La2O3,5
+hasMetal,908,P2eb93cbc253,Co2+,1
+hasMetal,909,P2ebfa27df4b,Sm(NO3)3·(H2O)m,1
+hasMetal,910,P2ec19f0c677,Cd(CH3COO)2·2H2O,72
+hasMetal,911,P2ec1fc22ab2,Mn(hfac)2·2H2O,1
+hasMetal,912,P2ec2d5e1b23,AgPF2O2,1
+hasMetal,913,P2ec4577df3d,TiCl4,2
+hasMetal,914,P2ec5a1ae5dd,Lithium powder,1
+hasMetal,915,P2ecdb0782de,Fe(ClO4)2,1
+hasMetal,916,P2ece087053d,Eu(CF3SO3)3,1
+hasMetal,917,P2ecffe32e34,NiCO3·2Ni(OH)2·4H2O,1
+hasMetal,918,P2edb4eb5cb4,Pd(C6H5CN)2Cl2,1
+hasMetal,919,P2edc348206c,Cu2O,11
+hasMetal,920,P2edde4c5230,Mn(Ac)2·4H2O,5
+hasMetal,921,P2ede75a869c,Cd(CF3SO3)2·6H2O,3
+hasMetal,922,P2ee7891e005,AgCF3CF2CO2,3
+hasMetal,923,P2ef07a2ddec,Sn,3
+hasMetal,924,P2ef1b8c3554,Rb2CO3,2
+hasMetal,925,P2ef87c0f5b3,cuprous perchlorate,4
+hasMetal,926,P2efaa89337e,Cu(NO3)2·2H2O,4
+hasMetal,927,P2eff47ce9d8,Tb(hfac)3·2H2O,3
+hasMetal,928,P2f003cd3ab6,(CH3COO)2Co·4H2O,1
+hasMetal,929,P2f018dc7a9b,Na3[Cr(OH)6Mo6O18]·8H2O,1
+hasMetal,930,P2f126680356,PbCl2,1
+hasMetal,931,P2f1282a5abe,PbSO4,1
+hasMetal,932,P2f1ff0625ac,magnesium,1
+hasMetal,933,P2f286f8c6ff,[Et4N]2[Mo2O2S2edt2],6
+hasMetal,934,P2f2a35ab0b8,lead(ii) oxide,1
+hasMetal,935,P2f2b16f2437,Me2SnCl2,1
+hasMetal,936,P2f2fd57d5fc,Co(CH3COO)2·2H2O,5
+hasMetal,937,P2f33d06f5e9,BPVIC,1
+hasMetal,938,P2f382a69326,Nd(NO3)3·6H2O,27
+hasMetal,939,P2f3f38ee7d1,Mn(Ac)2·2H2O,1
+hasMetal,940,P2f42f34614f,[NH4]2WS2O2,2
+hasMetal,941,P2f44f3206e0,Yb(NO3)3·5H2O,1
+hasMetal,942,P2f47e617341,Y(NO3)3·nH2O,2
+hasMetal,943,P2f4a75317d3,AgCF3CF2CF2CO2,2
+hasMetal,944,P2f4b2b0ab46,CdSO4·10H2O,2
+hasMetal,945,P2f520e99eb4,Gd(NO3)3·6H2O,32
+hasMetal,946,P2f55751c76a,K6P2W18O62,1
+hasMetal,947,P2f56eed9102,Cu(II) tetrafluoroborate hydrate,5
+hasMetal,948,P2f59fc251c6,CoNO3·6H2O,3
+hasMetal,949,P2f69ede9a96,ruthenium chloride,1
+hasMetal,950,P2f6e1662178,Mg(NO3)2·6H2O,14
+hasMetal,951,P2f788c1f2d8,AgPF6,44
+hasMetal,952,P2f79d654b8a,Eu(CH3COO)3·H2O,2
+hasMetal,953,P2f808fc72a5,Mn(m-(NO2)C6H4COO)2·4H2O,1
+hasMetal,954,P2f8241a116e,Hg,2
+hasMetal,955,P2f89f7b91ab,Co(OOCCF3)2(H2O)4,1
+hasMetal,956,P2f8c3dcf0de,Cu(CH3COO)2,16
+hasMetal,957,P2f8f337fa03,LiCl,2
+hasMetal,958,P2f90de410af,MnSO4·5H2O,1
+hasMetal,959,P2f926b48f4e,AgSbF6,18
+hasMetal,960,P2f99b82316e,Co(NO3)26H2O,1
+hasMetal,961,P2f9cedbdcf7,cerium nitrate hexahydrate,1
+hasMetal,962,P2fa04999b79,MnCO3,5
+hasMetal,963,P2fa4c56b85f,Tb(NO3)3·nH2O,4
+hasMetal,964,P2fb05a1071e,Na2WO4·2H2O,10
+hasMetal,965,P2fb06cfb38e,Tb2O3,2
+hasMetal,966,P2fc20beaca0,H3PMo12·xH2O,2
+hasMetal,967,P2fc443538c0,HgCl2,12
+hasMetal,968,P2fce0d9545e,FeClO4·xH2O,2
+hasMetal,969,P2fd2377e759,La(OH)3,1
+hasMetal,970,P2fd32bc11a5,Zn(CH3CO2)2·(H2O)2,1
+hasMetal,971,P2fd44b516b9,Y(ClO4)3·nH2O,1
+hasMetal,972,P2fe1d5ba5b0,BiI3,1
+hasMetal,973,P2fe3908e116,CuCN,22
+hasMetal,974,P2fed7590b22,Bi(NO3)3·5H2O,4
+hasMetal,975,P2ff1a2e714e,Cu(NO3)2·4H2O,4
+hasMetal,976,P2ff9ea9fe2f,Cu(SO4)2·5H2O,1
+hasMetal,977,P2ffcf9e7df2,AgBF4·H2O,1
+hasMetal,978,P2ffdd742b62,4-VPY,1
+hasMetal,979,P2fff142db34,AgCF3COO,39
+hasLinker,0,P200d0ef3455,"1,4-bis(1h-imidazol-4-yl)benzene",1
+hasLinker,1,P200e6c961f6,"2,6-bis(imidazol-1-yl)pyridine",1
+hasLinker,2,P2016b830b0e,5-(3-pyridyl)tetrazole,2
+hasLinker,3,P201a7cb3966,"2,5-bis(4-pyridyl)-1,3,4-oxadiazole",3
+hasLinker,4,P202193ab540,"3,5-bis-oxyacetate-benzoic acid",4
+hasLinker,5,P2027db15d9b,disodium phthalate,1
+hasLinker,6,P202cd5dd52b,pimelic acid,9
+hasLinker,7,P202d5b6d49f,9-(imidazol-1-ylmethyl)anthracene,1
+hasLinker,8,P203037f9dd6,pyridine,35
+hasLinker,9,P203507ed5ea,nicotinic acid,11
+hasLinker,10,P203ac8a00a6,pyrazine,26
+hasLinker,11,P20656371284,pyrene,7
+hasLinker,12,P2066e701d86,phenazine,2
+hasLinker,13,P2067e7039f7,benzaldehyde,2
+hasLinker,14,P20699084d30,l-histidine,1
+hasLinker,15,P206edbfae6e,"4,4',4'-tricarboxytriphenylamine (h3tca)",1
+hasLinker,16,P207414162c7,"cis,cis-1,3,5-triaminocyclohexane",3
+hasLinker,17,P2074b34245d,"1,4-bis(1-imidazolyl)benzene",2
+hasLinker,18,P20767d7e2d0,5-aminoisophthalic acid,5
+hasLinker,19,P2080f1b30f7,"4,4'-bipyridine·2h2o",1
+hasLinker,20,P2086ad94b6d,2-pyrazinecarboxylic acid,2
+hasLinker,21,P208c25882d1,"4'-(4-(3,5-dicarboxylphenoxy) phenyl)-4,2':6',4""-terpyridine",1
+hasLinker,22,P20912014ef6,"4,4'-oxy(bisbenzoic acid)",3
+hasLinker,23,P20972dec750,chlorobenzene,1
+hasLinker,24,P209988df133,tetramethoxysilane,1
+hasLinker,25,P20a3a68a9ef,hexamethylenetetramine,11
+hasLinker,26,P20a3c7f6bdd,p-toluenesulfonic acid,1
+hasLinker,27,P20a922fa272,disodium fumarate,4
+hasLinker,28,P20aa2c55d99,phthalic acid,20
+hasLinker,29,P20bb699e9c0,"n-methyl-1,3-diamino-2-propanol",1
+hasLinker,30,P20bd759a0b3,melamine,2
+hasLinker,31,P20be9164ef8,na2 maleate,1
+hasLinker,32,P20c3b3ae572,"hcl salt of n,n'-bis(2-pyridylmethyl)-1,6-hexanediamine",1
+hasLinker,33,P20c63cd4519,"2,5-dimethylpyrazine-1,4-dioxide",1
+hasLinker,34,P20c6a7e12d5,oba acid,6
+hasLinker,35,P20cd89e28c9,l-tartaric acid,3
+hasLinker,36,P20d574e83bd,sodium tetrakis(imidazolyl)borate,1
+hasLinker,37,P20e8cb751a6,3-methyl pyridine,2
+hasLinker,38,P20ee04260df,guanidinium nitrate,4
+hasLinker,39,P20efbd4d8b9,trimesic acid,95
+hasLinker,40,P20f9fb28b0c,"1,3-bi(4-pyridyl)propane (bpp)",1
+hasLinker,41,P20fcfa333a6,o-vanillin,1
+hasLinker,42,P21001cb7c1d,sulfamethazine,2
+hasLinker,43,P21022e58e37,potassium octacyanoniobate(iv),2
+hasLinker,44,P210b99531d8,"d,l-mandelic acid",1
+hasLinker,45,P2112bded945,isoquinoline-5-sulfonic acid,2
+hasLinker,46,P2113cf8e248,"6,6-dimethyl-3-oxabicyclo[3.1.0]hexane-2,4-dione",5
+hasLinker,47,P213f97669eb,na-glutarate,1
+hasLinker,48,P2147f342ca6,glutarate (glu2-) salt,1
+hasLinker,49,P216cd83f55c,pyrimidine,3
+hasLinker,50,P216e29a4753,picolinic acid,1
+hasLinker,51,P216e3a97a9c,p-aminobenzenesulfonic acid,1
+hasLinker,52,P216fb7a1214,"n,n-dimethylbenzenamine",1
+hasLinker,53,P2176b440a2d,tetrakis(4-cyanophenyl)silane,1
+hasLinker,54,P219746b16f8,"cyclobutane-1,1'-dicarboxylic acid",1
+hasLinker,55,P219b4c6b638,4-fluorobenzene,1
+hasLinker,56,P21a072a4f38,3-aminopyridine,1
+hasLinker,57,P21a7e32385e,phenylacetic acid,1
+hasLinker,58,P21af805fff8,n-ethylpiperazine,1
+hasLinker,59,P21b870c6ee4,"1,2,4,5-cyclohexanetetracarboxylic",1
+hasLinker,60,P21c424e9126,bis(4-pyridylthio)methane,1
+hasLinker,61,P21ca3e1c596,dipyrazinyl sulfoxide,4
+hasLinker,62,P21d31c8bd1f,triphenylphosphine,11
+hasLinker,63,P21dc275c81a,chelidamic acid,7
+hasLinker,64,P21eaedb5ff1,N-(3-pyridyl)methyl-di(pyridylmethyl)amine,1
+hasLinker,65,P21eb2c903fe,"2,6-diisopropyl-4-chlorophenol",1
+hasLinker,66,P21f726b772a,"2-(pyridin-4-yl)-1h-imidazole-4,5-dicarboxylic acid",4
+hasLinker,67,P21f772eae77,potassium octacyanotungstate(iv) dihydrate,1
+hasLinker,68,P21fa58eaa6b,nicotinic acid n-oxide,1
+hasLinker,69,P21fcc60e062,dirhodium(ii) propionate,1
+hasLinker,70,P2203bce3474,maleic acid,3
+hasLinker,71,P2205b9f0124,disodium adipate,7
+hasLinker,72,P220707aa99b,"2,4'-bipyridine",8
+hasLinker,73,P2208838edc2,imidazole,7
+hasLinker,74,P220b8664d62,"4,4'-bipyridine",189
+hasLinker,75,P220cadd9b6c,dipotassium succinate,1
+hasLinker,76,P2218285b2a7,4-pyridylbenzoate,1
+hasLinker,77,P22184749af1,5-iodoisophthalic acid,14
+hasLinker,78,P2229490b5ac,4-methoxyphenol,1
+hasLinker,79,P2239ae48936,5-tert-butylisophthalic acid,5
+hasLinker,80,P224867e41c3,sodium formate dihydrate,2
+hasLinker,81,P224bb0377b3,"2,5-dihydroxyterephthalic acid (h2dhbdc)",1
+hasLinker,82,P225b5f6488b,d-camphor acid,1
+hasLinker,83,P2267160127c,"1,3-bis(dimethylamino)-2-propanol",2
+hasLinker,84,P2269349e36e,"anthrancene-9,10-dicarboxylic acid (h2adc)",1
+hasLinker,85,P226a1006478,suberic acid,7
+hasLinker,86,P226c59cce6c,trans-aconitic acid,1
+hasLinker,87,P2274eb5e2f8,benzene,1
+hasLinker,88,P227baefe870,silicic acid,6
+hasLinker,89,P22820e969cc,"1,2-phenylenedioxydiacetic acid",1
+hasLinker,90,P22889d79d6c,pyridine-4-carbaldehyde,4
+hasLinker,91,P228d08516c6,1.3-benzenedicarboxylic acid,2
+hasLinker,92,P228d36fa7e2,"1,4-dioxane",1
+hasLinker,93,P228edc455fb,benzonitrile,2
+hasLinker,94,P2293e7dbe3d,2-chloro-3-methylpyridine,1
+hasLinker,95,P22944a40455,na glutarate,1
+hasLinker,96,P22a1278cf3d,2-bromopyridine,1
+hasLinker,97,P22a15db49f3,"cis,trans-1,3,5-triaminocyclohexane",1
+hasLinker,98,P22a4a69b7fd,dicyanamide ligand,2
+hasLinker,99,P22aae22df15,triethylorthoformate,4
+hasLinker,100,P22abf6a75f6,"benzoic acid, phcooh",1
+hasLinker,101,P22aed81e1f2,"2,6-bis(3',5'-dimethylphenyl)pyrazine",2
+hasLinker,102,P22b6904be63,"4-(1,2,4-triazol-1-yl)benzoic acid",1
+hasLinker,103,P22c5ee2f770,sodium sulfite,1
+hasLinker,104,P22cfcad7d1c,"1,1'-(1,4-butanediyl)bis(imidazole)",2
+hasLinker,105,P22e1d7ef10f,"4-methyl-2,6-diformylphenol",2
+hasLinker,106,P22ed3726653,"trans-1,4-cyclohexanedicarboxylic acid",6
+hasLinker,107,P22edbafc429,disodium malonate,2
+hasLinker,108,P22fff470985,trimethylamine,1
+hasLinker,109,P23039d21b72,sodium acetate trihydrate,1
+hasLinker,110,P230c35c98ba,potassium t-butoxide,2
+hasLinker,111,P230df65d5c5,"5-(1h-1,2,3-triazoyl) isophthalic acid",1
+hasLinker,112,P231470abe84,sodium 1-naphthalenesulfonate,2
+hasLinker,113,P23173f49ed3,"n,n,n',n'-tetrakis(2-hydroxyethyl)ethylenediamine",1
+hasLinker,114,P231d84491a9,malic acid,4
+hasLinker,115,P2324de1b344,sodium terephthalate,1
+hasLinker,116,P232c92b5248,"1,2-phenylenediacetic acid",7
+hasLinker,117,P2335d5b1942,4'4-bis-(imidazolyl) biphenyl,1
+hasLinker,118,P233fd15706c,"2,2'-dibromo-6,6'-dinitrobiphenyl-4,4'-dicarboxylic acid",2
+hasLinker,119,P23425645679,aminophosphonic acid h4l,1
+hasLinker,120,P23559e46350,tris(para-carboxylphenyl)phosphine oxide,1
+hasLinker,121,P235aaf785a1,"2,6-pyridine dicarboxylate",2
+hasLinker,122,P236367da8cc,"2,2'-bipyridine-4,4'-dicarboxylic acid",2
+hasLinker,123,P23691adf56e,"disodium-1,3-benzenedicarboxylate (na2-1,3-bdc)",3
+hasLinker,124,P23716e6abf0,"n,n'-bis-pyridin-4-ylmethylene-hydrazine (4-bpdb)",3
+hasLinker,125,P23738275ec7,h4cbtc acid,1
+hasLinker,126,P237686dfa56,n-methyldiethanolamine,4
+hasLinker,127,P23831e0e52b,3-pyrimidin-2-yl-benzoic acid,1
+hasLinker,128,P238b2e2c171,ethylenediphosphonic acid,3
+hasLinker,129,P238da53e48e,1-pyrenesulfonic acid,1
+hasLinker,130,P239064de324,1-phenyl-3-methyl-4-benzoylpyrazol-5-one,1
+hasLinker,131,P23908723968,acid 1,1
+hasLinker,132,P239c0e1dbb0,"2,5-dihydroxy-terephthalic acid",2
+hasLinker,133,P23b1175cc15,benzoic acid,21
+hasLinker,134,P23bca10bb44,methylsuccinate (msuc2-) salt,1
+hasLinker,135,P23bf55358a6,potassium dihydrogenphosphate,3
+hasLinker,136,P23bffaef8b5,dimethylammonium chloride,1
+hasLinker,137,P23dc422fea9,"1,6-dimethoxynaphthalene",1
+hasLinker,138,P23dc47727dd,"[3-(2,6-diisopropylphenyl)-1-(2-pyridyl)imidazolium] bromide",1
+hasLinker,139,P23dd1732999,"α,α',α''-mesitylenetrisulfonic acid",1
+hasLinker,140,P23e401b5034,1h-5(4)-methylimidazole-4(5)-carbaldehyde oxime,1
+hasLinker,141,P23e42c00f96,m-xylylenediamine,2
+hasLinker,142,P23ee9773956,5-(2-pyridyl)tetrazole,1
+hasLinker,143,P23ef62cbd92,"1,3-bis(imidazol-1-ylmethyl)-benzene (m-bix)",1
+hasLinker,144,P23f20b5c0e6,diphosphonic acid h4l,1
+hasLinker,145,P23ff1fb360b,pyridin-n-oxide-4-carboxylic acid,1
+hasLinker,146,P240039d045c,"2,2'-bipy-5-amine",1
+hasLinker,147,P24048a83946,"1,4-benzenebisphosphonic acid",7
+hasLinker,148,P240a18a3847,h2ip acid,1
+hasLinker,149,P240c69cc761,trisodium 5-sulfoisophthalate,1
+hasLinker,150,P240d3da3865,5-hydroxyisophthalic acid,2
+hasLinker,151,P241cc44bccf,"1,4-naphthalenedicarboxylic acid",3
+hasLinker,152,P242bac578f4,ammonium tetrafluoroborate,1
+hasLinker,153,P243cdbf3579,"3,3'4,4'-benzophenone-tetracarboxylic dianhydride",2
+hasLinker,154,P244499b8b08,5-ethynylisophthalic acid,1
+hasLinker,155,P24471ca5cb8,6-thioguanine,1
+hasLinker,156,P244b1c31251,"1-h-1,2,3-benzotriazole",1
+hasLinker,157,P24500c1551a,l-proline,2
+hasLinker,158,P2450657b4f9,triethylamine,2
+hasLinker,159,P245185f92a5,ethylenediaminetetrapropionitrile,1
+hasLinker,160,P245185fdb57,"disodium 2,6-naphthalenedisulfonate",3
+hasLinker,161,P2465a36b392,"2,5-thiophenedicarboxylic acid",2
+hasLinker,162,P246609ce2e3,"4,4'-bypyridine",1
+hasLinker,163,P2485172a04b,2-cyanopyrimidine,4
+hasLinker,164,P248948d6c54,"n,n'-bis-(1-pyridin-4-yl-ethylidene)-hydrazine (4-bpdh)",4
+hasLinker,165,P2492944a46b,"2,3-dimethylpyrazine",1
+hasLinker,166,P2498df6ae8c,ammonium oxalate monohydrate,1
+hasLinker,167,P249959dda50,"4,5-dicarboxyimidazole",2
+hasLinker,168,P2499e02b2fc,4-methylpyridine,4
+hasLinker,169,P24a05ea9ed3,"4,4'-bipyridine (4,4'-bipy)",1
+hasLinker,170,P24ab5fbf3c7,(oxalato)tantalate(v),1
+hasLinker,171,P24af71092a0,"4,4'-bispyridylethane",1
+hasLinker,172,P24b1b734d12,terpyridine,1
+hasLinker,173,P24b521c1092,n-butyldiethanolamine,1
+hasLinker,174,P24b61f59687,"n,n'-dimethylethanolamine (hdmea)",1
+hasLinker,175,P24dfe686297,"9h-fluorene-9,9-dimethanol",1
+hasLinker,176,P24edb5d4236,benzimidazole,1
+hasLinker,177,P24f1543bd92,sodium oxalate,10
+hasLinker,178,P24f1def104a,benzylamine,3
+hasLinker,179,P24f75041a4b,aniline,3
+hasLinker,180,P24f9c8b70cf,ethylenediammonium bis(hydrogen oxalate) monohydrate,1
+hasLinker,181,P24fbc5c2f80,4-acetylpyridine,3
+hasLinker,182,P2509f1e10bd,adipic acid,27
+hasLinker,183,P2510062679f,"n,n'-bis(4-pyridyl)-1,4,5,8-naphthalene tetracarboxylic diimide",2
+hasLinker,184,P25329d216fe,disodium glutarate (na2 glut),1
+hasLinker,185,P2534f1a7a60,phenanthrene,3
+hasLinker,186,P253a1fa0693,"4'-chloro-2,2':6',2""-terpyridine",1
+hasLinker,187,P253a980a6ca,diaminomaleonitrile,1
+hasLinker,188,P2553c2f509b,3-cyanopyridine,6
+hasLinker,189,P2558ad1b67c,"2,6-diformyl-4-ethylphenol",1
+hasLinker,190,P2559ad108bb,"3,4-lutidine",1
+hasLinker,191,P255efbcceae,"2,3-bis(pyridyl)pyrazine",1
+hasLinker,192,P2568d3c0cd6,dipyridyl disulfide,1
+hasLinker,193,P256bdb521b4,1-methyl-1h-imidazole-2-carbaldehyde oxime,2
+hasLinker,194,P256eaa3a3d2,"1,4-phenylenediacetic acid",7
+hasLinker,195,P2571d99f4ca,"1,3-bis(benzimidazol-1-ylmethyl)benzene",1
+hasLinker,196,P2573a8c0f29,nalidixic acid,1
+hasLinker,197,P257793597ad,d-camphoric acid,5
+hasLinker,198,P25780de648c,hexahydro-4-methyl-phthalic anhydride,1
+hasLinker,199,P257c7012657,diethyl succinate,1
+hasLinker,200,P25889aaba26,pyrazine-2-carboxylate acid,1
+hasLinker,201,P2596e4b0751,fluoropyrazine,1
+hasLinker,202,P259eb035e33,bisamidine·2hcl,1
+hasLinker,203,P25a0a0ab24f,salicylaldoxime,1
+hasLinker,204,P25ada2d25e4,cucurbit[6]uril pentahydrate,5
+hasLinker,205,P25bcedb6b7e,trisodium citrate hydrate,1
+hasLinker,206,P25c2536d5f8,(e)-3-(pyridin-3-yl)acrylic acid,3
+hasLinker,207,P25c81a6adfc,2-mercaptonicotinic acid,1
+hasLinker,208,P25d39a446a9,3-(2-pyridyl)pyrazole,11
+hasLinker,209,P25dc87cb625,dipotassium naphthalate,1
+hasLinker,210,P25e86d113aa,meso-tartaric acid,1
+hasLinker,211,P25f3185c650,1-methylcyclobutenedione,5
+hasLinker,212,P25f96770bef,maleic anhydride,1
+hasLinker,213,P2607c511b93,"1,3,5-cyclohexanetricarboxylic acid",2
+hasLinker,214,P26119e00a3f,"pyridine-3,5-dicarboxylate (3,5-pydc)",1
+hasLinker,215,P2617aae5f67,"1h-benzimidazole-5,6-dicarboxylic acid",2
+hasLinker,216,P26205a80712,"na-1,5-napthalenedisulfonate",2
+hasLinker,217,P26205d0bb1b,2-methylpyrazine,2
+hasLinker,218,P262281d9888,"2,6-diisopropyl-4-bromophenol",1
+hasLinker,219,P26242842756,"2,3-dimethylquinozaline",1
+hasLinker,220,P2624461b868,diethylenetriamine,7
+hasLinker,221,P2629f2a7e58,"potassium 2-dicyanomethylene-1,1,3,3-tetracyanopropanediide",2
+hasLinker,222,P262fe8e1933,p-nitrobenzolic acid,3
+hasLinker,223,P263975416b4,"4,4'-(hexafluoroisopropylidene)bis(benzoic acid) (h2hfipbb)",1
+hasLinker,224,P2639b046f99,"1,4-diazabicyclo[2.2.2]octane",27
+hasLinker,225,P26410672466,"1,4-bis(imidazol-1-ylmethyl)benzene",4
+hasLinker,226,P264d8965d53,4-methylbenzonitrile,1
+hasLinker,227,P264dd00f77c,oxalic acid,59
+hasLinker,228,P26516569b9a,"2',5'-dimethylterphenyl-4,4""-dicarboxylic acid",2
+hasLinker,229,P265a64e33af,6-hydroxymethyl-pyridine-2-carbaldehyde,1
+hasLinker,230,P266d3326b45,glutaric acid,14
+hasLinker,231,P26787d000f9,"4,4'-dipyridylamine",1
+hasLinker,232,P2682ea6d54e,e-3-[2-(3-pyridyl)ethenyl]benzonitrile,3
+hasLinker,233,P268615a4cd4,neocuproine,6
+hasLinker,234,P268a590ae95,"1,1'-ferrocenedicarboxylic acid (h2fc)",1
+hasLinker,235,P268e3ea0ca1,"2-(2-fluoro-6-iodophenyl)-4,4,5,5-tetramethyl-1,3,2-dioxaborolane",2
+hasLinker,236,P268ef414e9e,2-benzoylpyridine,2
+hasLinker,237,P2692f0279eb,"3,3',4,4'-benzophenone tetracarboxylic dianhydride",3
+hasLinker,238,P26a36466fb5,"2,6-diisopropylphenol",1
+hasLinker,239,P26a3d730877,"2,2-dimethyl-1,3-propanediamine",1
+hasLinker,240,P26a94c13301,5-methyl-1h-imidazole-4-carbaldehyde,2
+hasLinker,241,P26b58901ae1,"3,5-lutidine",1
+hasLinker,242,P26b8194ccdc,tropolone,4
+hasLinker,243,P26c0463583c,triethyl phosphonoacetate,7
+hasLinker,244,P26c3c5c347e,sodium iminodiacetate,3
+hasLinker,245,P26c82893b07,iminodiacetic acid,2
+hasLinker,246,P26ce099676f,"2,2'-bipyrimidine",5
+hasLinker,247,P26d60034025,"pyridine-2,5-dicarboxylic acid",11
+hasLinker,248,P26e4e4b3c93,"4,4'-biphenyldicarboxylic acid",3
+hasLinker,249,P26f80af8e41,sebacylic acid,1
+hasLinker,250,P2704447c5c0,l-serine,1
+hasLinker,251,P27077178722,di-2-pyrimidyl sulfide,5
+hasLinker,252,P2709527a737,disodium succinate,4
+hasLinker,253,P270b7ed17d1,"3,4,5,6-tetrahydrophthalic anhydride",2
+hasLinker,254,P270d3a6122d,1-hydroxy-2-naphthoic acid,3
+hasLinker,255,P27126ad8484,h3cta acid,1
+hasLinker,256,P27266e0ca5b,"4,4'-oxybis(benzoic acid)",8
+hasLinker,257,P27273b7d810,5-methoxyisophthalic acid,2
+hasLinker,258,P272c88d449b,ascorbic acid,9
+hasLinker,259,P2734b5bcf4f,"2,2'-bipyridine-5,5'-dicarboxylic acid",2
+hasLinker,260,P273e2bbf74c,chloropyrazine,1
+hasLinker,261,P273e86d6b5e,tetramethylammonium bromide,1
+hasLinker,262,P27486e2c77d,"1,5-naphthalenedisulfonic acid",3
+hasLinker,263,P274cab3b7f5,"pyridine-2,6-dimethanol",2
+hasLinker,264,P274d16135d6,tris(4-iodophenyl)amine,1
+hasLinker,265,P2756dae52d5,"1,2-bis(1,2,4-triazole-1-yl)ethane",4
+hasLinker,266,P2758aaf164d,dicyanamide sodium salt,46
+hasLinker,267,P2759631f569,2-methylimidazole,2
+hasLinker,268,P275d2540f33,3-pyridinecarboxylic acid hydrazide,1
+hasLinker,269,P275e21b3533,disodium dihydroxymalonate,1
+hasLinker,270,P2760988ed88,"4,4'-dipyridine-n-oxide",1
+hasLinker,271,P2761eb3cef7,citric acid,8
+hasLinker,272,P27668b0a5d9,"1,3,5-tri(4-pyridyl)-benzene",1
+hasLinker,273,P276ccce6ea3,ammonium azide,1
+hasLinker,274,P276e6827f09,d-penicillamine,2
+hasLinker,275,P276f1ff0a1e,"4,7-phenanthroline",2
+hasLinker,276,P277fd42d1ec,piperidine,1
+hasLinker,277,P2788195db8e,"1,6-hexanediamine",1
+hasLinker,278,P278ae4045d4,malonic acid,12
+hasLinker,279,P278de126093,4-pyridylacetic acid hydrochloride,5
+hasLinker,280,P2792a4c7428,triisopropanolamine,1
+hasLinker,281,P2792d7ef4b2,terephthalic acid,113
+hasLinker,282,P27974647963,2-tetrazole 5-yl pyrazine,1
+hasLinker,283,P279760fd27a,9-methyladenine,3
+hasLinker,284,P27990f4486a,disodium glutarate,4
+hasLinker,285,P279d5da9f16,4-cyanobenzoic acid,2
+hasLinker,286,P27a7c5492c0,cesium carbonate,1
+hasLinker,287,P27add670112,sodium 5-sulfoisophthalic acid,3
+hasLinker,288,P27b5cbef035,"4,4'-azobispyridine",8
+hasLinker,289,P27c0eb434c4,3-cyanobenzoic acid,5
+hasLinker,290,P27e028f1e4f,18-crown-6,11
+hasLinker,291,P27ec1f76daf,cyclohexanecarboxylic,1
+hasLinker,292,P27eeacd2287,"4,5-imidazoledicarboxylic acid (h3imdc)",1
+hasLinker,293,P27f24a8a4de,"2,3-diaminopyridine",1
+hasLinker,294,P27f4e587445,"biphenyl-3,3',5,5'-tetracarboxylic acid",1
+hasLinker,295,P27fe2f26819,cyclopentylphosphonic acid,3
+hasLinker,296,P27ff09159e5,n-(2-aminoethyl)piperazine,1
+hasLinker,297,P2808b889ddc,l-cysteic acid,2
+hasLinker,298,P2810e74d5e4,tetrafluoroboric acid,1
+hasLinker,299,P281378b4adc,ethyl 2-(2-pyridin-imidazolyl) acetate,2
+hasLinker,300,P28217d78310,4-ethylpyridine,5
+hasLinker,301,P28248063f8c,tolfenamic acid,3
+hasLinker,302,P28307f047e8,hexamethylenetetraamine,1
+hasLinker,303,P2837f06b9dd,"1,10-phen·h2o",1
+hasLinker,304,P283bd19f0f1,"2,3'-bipyridine",1
+hasLinker,305,P28402105ce4,p-hydroxybenzoic acid,1
+hasLinker,306,P2847f729d3d,5-chlorosalicylaldehyde,4
+hasLinker,307,P284fd6dd209,5-(pyridin-4-yl)isophthalic acid,4
+hasLinker,308,P2850562cfd0,nitrilotriacetic acid,3
+hasLinker,309,P2853119ca65,fumaric acid,16
+hasLinker,310,P2854c5b4c75,α-phenylcinnamic acid,1
+hasLinker,311,P28561c5617f,tris(2-aminoethyl)amine,1
+hasLinker,312,P285957ab7eb,"3,5-diisobutyl-triazole",1
+hasLinker,313,P285fde18940,choline chloride,2
+hasLinker,314,P286752a32b5,"5,7-diiodo-8-hydroxyquinoline",1
+hasLinker,315,P28748d79bae,pyridine-2-carbaldehyde,10
+hasLinker,316,P28797459398,"1,3-diamino-2-propanol",3
+hasLinker,317,P287d48845cd,"6,6'-dithiodinicotinic acid",6
+hasLinker,318,P287d60484e5,"1,5-dihydroxynaphthalene",1
+hasLinker,319,P28830b81c8b,potassium bicarbonate,1
+hasLinker,320,P2889376a9e8,4-cyanopyridine,14
+hasLinker,321,P2889cb19d9b,"1,2-ethanedisulfonic acid",1
+hasLinker,322,P2892556a307,2-aminoethanol,2
+hasLinker,323,P28955ff12c3,trans-diaminocyclohexane,1
+hasLinker,324,P289979a1ca3,"hydrochloride salt of imidazo[1,2-a]pyridin-2(3h)-one",1
+hasLinker,325,P28af93cf15b,"3,8-diimidazol-1,10-phen",3
+hasLinker,326,P28b426eb47b,hypoxanthine,1
+hasLinker,327,P28b9d5264fb,4-ethynylpyridine,1
+hasLinker,328,P28bc8d3c7da,"pyridine-2,6-dicarboxylic acid",21
+hasLinker,329,P28c7282d5c3,pyrimidin-2-carboxylic acid,1
+hasLinker,330,P28c76e5e01a,5-(1h-pyrazol-4-yl)isophthalic acid,1
+hasLinker,331,P28cce7df1fa,"1,3-benzenedicarboxylate acid",1
+hasLinker,332,P28d62c35ec3,"2,2'-bipyridine-3,3'-(2-pyridinecarboxamide) (l 3 h2)",1
+hasLinker,333,P28d91b5134f,5-sulfosalicylic acid dihydrate,4
+hasLinker,334,P28dcbec88e2,n-(2-aminopropyl)morpholine,1
+hasLinker,335,P28de2f92fee,"d,l-thiolactic acid",1
+hasLinker,336,P28e62c83271,4-(4-pyridinyl)benzoic acid,1
+hasLinker,337,P28e9e7e5ca4,"2,6-diphenylpyrazine",1
+hasLinker,338,P28ed6d0852d,"4,4'-dipyridyl disulfide",3
+hasLinker,339,P28f40f227b9,methyl isonicotinate,1
+hasLinker,340,P29065b32cfd,pyrazole,18
+hasLinker,341,P290e02c8a21,"2,2':6'2'-terpyridine",1
+hasLinker,342,P291054989cf,ethylmalonic acid,4
+hasLinker,343,P291c0f52964,triazole,2
+hasLinker,344,P2921fa85d6d,"4,4'-bipyridine dihydrate",4
+hasLinker,345,P2927fd0a81e,d-(-)-citramalic acid,2
+hasLinker,346,P293184f47c5,"cis-1,4-cyclohexanedicarboxylic acid",2
+hasLinker,347,P29454cd27ec,"4,4'-phenthyletherdisulfonic acid",1
+hasLinker,348,P2950e3c9d64,2-(2-aminoethyl)pyridine,1
+hasLinker,349,P295255863f7,ethyl tetrazolate-5-carboxylate,2
+hasLinker,350,P295ce217aa6,"2,6-pyridinediylbis(3-pyridinyl)methanone l",1
+hasLinker,351,P2961be1699b,"pyridine-3,4-dicarbonitrile",1
+hasLinker,352,P2966ebf8c60,pyromellitic acid,2
+hasLinker,353,P29687255f54,"d,l-glutamic acid",1
+hasLinker,354,P29688feadf5,"(1r,3s)-(+)-camphoric acid",4
+hasLinker,355,P296b815a80b,5-aminoisophthlic acid,1
+hasLinker,356,P297a989bf7e,"3,5-diiodobenzoic acid",4
+hasLinker,357,P297ca2372e6,4-(1h-imidazol-1-yl)benzoic acid,1
+hasLinker,358,P297e416238d,o-anisidine,1
+hasLinker,359,P2985cf37fd2,phenylenediammonium,1
+hasLinker,360,P2988108fa5c,4-methyl salicylic acid (4-me-salh2),1
+hasLinker,361,P29a4a98017c,"1,2-bis(4-pyridyl)ethane",14
+hasLinker,362,P29a8e6cd4a5,n-(2-aminoethyl)morpholine,5
+hasLinker,363,P29a9e55b7b8,diglycolic acid,1
+hasLinker,364,P29b2b071ec5,salicylic acid,1
+hasLinker,365,P29b31737ccf,6-(dimethylamino)fulvene,1
+hasLinker,366,P29bce9be8d7,5-halo-2-hydroxypyrimidine,5
+hasLinker,367,P29c3d780880,potassium,1
+hasLinker,368,P29c476885a5,"1,2-bis(imidazol-1-ylmethyl)benzene",2
+hasLinker,369,P29c88e97b7b,"2,5-bis(2-pyridyl)pyrazine",1
+hasLinker,370,P29cf8dfdff2,"2,3-bis(3',5'-dimethylphenyl)pyrazine",1
+hasLinker,371,P29d07586140,trifluoroacetic acetic anhydride,1
+hasLinker,372,P29d59d47c26,p-nitrobenzoic acid,1
+hasLinker,373,P29d8a94f0cf,trans-2-butenoic acid,2
+hasLinker,374,P29e33fc726a,"biphenyl-3,3',4,4'-tetracarboxylic dianhydride",2
+hasLinker,375,P29e8db7aedc,(hf)x·pyridine,3
+hasLinker,376,P29eb2f1d1df,d-(-)-quinic acid,4
+hasLinker,377,P29f59930a5e,methylglutarate (mglu2-) salt,1
+hasLinker,378,P2a000fb5542,2-ethylimidazole,1
+hasLinker,379,P2a074c88678,cyanoacetic acid,6
+hasLinker,380,P2a0a2de2e76,oxalic ligand,3
+hasLinker,381,P2a103e7f848,"3,3'-dimethyl-n,n '-bis(pyridin-2-ylmethylene)biphenyl- 4,4'-diamine",1
+hasLinker,382,P2a11e53d0c8,glycine,1
+hasLinker,383,P2a17aec56be,"trans-1,2-bis(4-pyridyl)ethylene",3
+hasLinker,384,P2a1ba333f9b,4-phenylpyridine,1
+hasLinker,385,P2a2e943b58f,"1,4-chdc acid",2
+hasLinker,386,P2a353466739,5-(4-carboxy phenyl)picolinic acid,2
+hasLinker,387,P2a4533a1e0d,oxalic acid dihydrate,25
+hasLinker,388,P2a57a409d13,3-sulfobenzoic acid,3
+hasLinker,389,P2a5c0b8fbf0,pyrazinetetracarboxylic acid,1
+hasLinker,390,P2a62c49dbcd,4-benzoylpyridine,3
+hasLinker,391,P2a75152c630,"1,2-bis(imidazol-1'-yl)ethane",5
+hasLinker,392,P2a826e800b8,p-toluidine,1
+hasLinker,393,P2a961959c96,oxydiacetic acid (odah2),1
+hasLinker,394,P2a9728360db,"1,3,5-benzenetriacetic acid",5
+hasLinker,395,P2a9bf0a713c,trimethylammonioacetate,2
+hasLinker,396,P2aa8fbfb166,"N,N,N',N'-tetramethylethylenediamine",5
+hasLinker,397,P2aab12a9577,azelaic acid,1
+hasLinker,398,P2aab537890c,"3,3',4,4'-benzophenonetetracarboxylic dianhydride",1
+hasLinker,399,P2ac2bb18ab1,urea,3
+hasLinker,400,P2ac6b87373f,pyridazine,4
+hasLinker,401,P2adceaa5f33,succinate acid,1
+hasLinker,402,P2ade6d0f58b,sodium phenylsulfonate,2
+hasLinker,403,P2ae0ece25d7,rac-leucine,1
+hasLinker,404,P2ae2280a840,4-aminobenzoic acid,1
+hasLinker,405,P2ae75607ce1,pyrimidin-4-ol,1
+hasLinker,406,P2ae77502797,p-xylene,1
+hasLinker,407,P2af743168a7,eugenol,1
+hasLinker,408,P2b005f96dc0,2-hydroxymethylpyridine,4
+hasLinker,409,P2b060196481,5-phenyl-isophthalic acid,2
+hasLinker,410,P2b1504d429b,4-cyanopyridine n-oxide,1
+hasLinker,411,P2b19c9e171b,5-cyanopyridine-2-carboxylic acid,1
+hasLinker,412,P2b1e40ad97b,pyrophosphate,1
+hasLinker,413,P2b345df2159,2-iodopyrazine,3
+hasLinker,414,P2b3f045a32f,"2,6-dimethylpyrazine",3
+hasLinker,415,P2b467099344,"1,3-bis(4-carboxy-phenoxy)propane (h2bcp)",1
+hasLinker,416,P2b4a278622c,"bis(2-hydroxyethyl)1,4-benzenedicarboxylic acid",1
+hasLinker,417,P2b4f896a385,"1,4-cyclohexanedicarboxylic",1
+hasLinker,418,P2b62b9dbf2e,2-aminoterephthalic acid,2
+hasLinker,419,P2b690d87702,3(5)-methylpyrazole,3
+hasLinker,420,P2b6e7b5ae29,"1,2,4-benzenetricarboxylic acid",2
+hasLinker,421,P2b71e578259,fumaric acid ho2c-c2h2-co2h,1
+hasLinker,422,P2b833aa5109,1-(pyridin-3-yl)ethanone,1
+hasLinker,423,P2b852ad44f4,"4,4'-bipyridine-n,n'-dioxide hydrate",2
+hasLinker,424,P2b87ae192d6,glacial acetic acid,3
+hasLinker,425,P2b8d4a26fd1,pyridyl-4-phosphonic acid,3
+hasLinker,426,P2b93262e763,"N,N'-bis-pyridin-4-ylmethylene-hydrazine",2
+hasLinker,427,P2b9b4d02ead,"1,2- bis(2'-pyrazineethynyl)benzene",1
+hasLinker,428,P2ba1178c013,methylamine,1
+hasLinker,429,P2bc17702f6e,sodium benzoate,3
+hasLinker,430,P2bc18ba6b1b,1-methylimidazole,1
+hasLinker,431,P2bc2d121c0f,"3,5-dimethyl-2,4,6-trifluorobenzoic acid",1
+hasLinker,432,P2bdb24baa75,"1,2-bis(4-pyridyl)ethene",9
+hasLinker,433,P2be3f80d214,15-crown-5,5
+hasLinker,434,P2be4e338497,pph4[co(phen)(cn)4]·h2o·meoh,1
+hasLinker,435,P2be5d1fbd0f,tricarballylic acid,6
+hasLinker,436,P2be93db9edf,methylphosphonic acid,1
+hasLinker,437,P2beeb7915cb,quinazoline,1
+hasLinker,438,P2bf100cf946,salicylic acid hydrazide,1
+hasLinker,439,P2bf219fb189,sodium propionate,1
+hasLinker,440,P2bf300cd9b5,"undecane-1,11-dicarboxylic acid",2
+hasLinker,441,P2bf902581c5,pyridinedicarboxylic acid,2
+hasLinker,442,P2bfc25983e8,ethylenediamine,17
+hasLinker,443,P2bfe57f5637,2-methyl-2h-tetrazol,1
+hasLinker,444,P2c01404687f,"2,2-dimethylolpropionic acid",1
+hasLinker,445,P2c03977a07b,"1,3-bis(4-pyridyl)propane",13
+hasLinker,446,P2c09f112742,bromine,1
+hasLinker,447,P2c0a7ab2bb1,1h-tetrazole-5-acetic acid,2
+hasLinker,448,P2c0e79548ca,pyridine-N-oxide,1
+hasLinker,449,P2c17b866a0b,3-methyladenine,1
+hasLinker,450,P2c271179b97,mellitic acid,4
+hasLinker,451,P2c2f126aa78,dibenzoylmethane (hdbm),1
+hasLinker,452,P2c3b015e631,"1,10-phenanthroline",122
+hasLinker,453,P2c3e7d72102,benzoin,1
+hasLinker,454,P2c414cf1149,4-methylphthalic acid,2
+hasLinker,455,P2c4155cde33,"4,4'-sulfonyldicarboxylic acid",1
+hasLinker,456,P2c445318051,t-butyl ammonium bromide,1
+hasLinker,457,P2c4cb2b6818,2-methylpyrazine-5-carboxylic acid,1
+hasLinker,458,P2c4d4a2728c,"disodium 1,5-naphthalenedisulfonate",2
+hasLinker,459,P2c5d445eafc,4-nitro-1h-pyrazole,3
+hasLinker,460,P2c72003bd0c,"4,4'-dimethoxybenzoin",1
+hasLinker,461,P2c7762a53bf,isonicotinic acid,46
+hasLinker,462,P2c78db9568e,(4-aminophenyl)arsonic acid,1
+hasLinker,463,P2c81da8b575,3-[n-tris(hydroxymethyl)-methylamino]-2-hydroxypropanesulfonic acid,3
+hasLinker,464,P2c83fbae7db,diphenyl diselenide,1
+hasLinker,465,P2c87639c5a3,triphenylbismuth,2
+hasLinker,466,P2c8bb47d22e,"1,4-dimethyl-tetrazolium-chloride",1
+hasLinker,467,P2c919a9d060,m-toluidine,1
+hasLinker,468,P2c9456284d3,p-phenylenediamine,4
+hasLinker,469,P2c95b3974f7,triptycenyl phenanthroline,1
+hasLinker,470,P2c99900236c,salicylaldehyde,5
+hasLinker,471,P2c9be8d3704,bis(4-nitrophenyl)phosphoric acid,4
+hasLinker,472,P2c9fb509bb2,4-(2-(4-pyridyl)ethenyl) benzoic acid,1
+hasLinker,473,P2ca2c6caed8,"1,3-bis(4-carboxy-2,6-dimethylphenyl)-1h-imidazolium chloride",1
+hasLinker,474,P2ca4ecfa2af,"1-(4-(1h-imidazole-1-yl)butyl)-1h-imidazole (1,4-bib)",1
+hasLinker,475,P2cba8662703,"1,3-phenylenediacetic acid",6
+hasLinker,476,P2cc14e4e088,"4-methyl-1,2,4-triazole-3-thiol",4
+hasLinker,477,P2cc7ef641c2,diphenylaminosquarate,2
+hasLinker,478,P2cc86fbda81,"3,5-diaminobenzoic acid",2
+hasLinker,479,P2ccd366dd85,"2,6-naphthalenedicarboxylic acid",8
+hasLinker,480,P2ccdfab3171,"2,2':6',2''-terpyridine",9
+hasLinker,481,P2cce4987d0d,h4adip ligand,1
+hasLinker,482,P2cd1d290dc9,tetrafluorosuccinic acid,2
+hasLinker,483,P2cda6b80e59,isopropylmagnesium chloride·licl,2
+hasLinker,484,P2cde5b910e3,dirhodium(ii) acetate,1
+hasLinker,485,P2ce29e95a97,ciprofloxacin hydrochloride,2
+hasLinker,486,P2d01a9e2bc7,3-methylpyrazole,1
+hasLinker,487,P2d0255327e4,2-carboxyethylphosphonic acid,1
+hasLinker,488,P2d0a14defb7,tert-butylphosphonic acid,1
+hasLinker,489,P2d0a56e2027,[n(ch3)4][cr(phen)(cn)4]·0.5h2o,1
+hasLinker,490,P2d0fb54fc86,oxalate,1
+hasLinker,491,P2d111f2041a,tetrazole,1
+hasLinker,492,P2d2029f52ee,isophthalic acid,58
+hasLinker,493,P2d23732cebc,"2,2'-bipyridine",117
+hasLinker,494,P2d283f3015f,3-hydroxypyridine-2-carboxylic acid,1
+hasLinker,495,P2d2da131d3c,2-bromo-3-methylpyridine,1
+hasLinker,496,P2d33b076cc1,"1,4-bis(imidazol-1-ylmethyl)naphthalene",2
+hasLinker,497,P2d478c6e29a,propionic acid,1
+hasLinker,498,P2d489799bb1,4-nitroaniline,1
+hasLinker,499,P2d4a4d2646f,o-dichlorobenzene,2
+hasLinker,500,P2d5053a73c5,1h-imidazole-2-carbaldehyde oxime,1
+hasLinker,501,P2d5062c0c87,"d,l-alanine",1
+hasLinker,502,P2d546653062,"n,n '-bis(pyridin-2-ylmethylene)benzene-1,4-diamine",1
+hasLinker,503,P2d554018377,"1,3-bis(carboxypropyl)tetramethyldisiloxane",1
+hasLinker,504,P2d58456b684,"1,2,4,5-tetracarboxylic acid",1
+hasLinker,505,P2d627b43b42,potassium salt of 4-sulfobenzoic acid,1
+hasLinker,506,P2d766ece5bd,pph4[fe(phen)(cn)4]·2h2o,4
+hasLinker,507,P2d79c840c02,"1,4-dimethylpiperazine",1
+hasLinker,508,P2d7aba32bc5,ethylpyrazine,1
+hasLinker,509,P2d7b336c175,theobromine,3
+hasLinker,510,P2d853003b51,"1,8-naphthalenedicarboxylic acid",1
+hasLinker,511,P2d8632152d5,"naphthalene-2,7-disulfonate",3
+hasLinker,512,P2d9131bc29f,glycolic acid,1
+hasLinker,513,P2da873c08e9,"1,2-bis(2'-pyrazineethynyl)benzene",4
+hasLinker,514,P2daba28d1f3,potassium thiobenzoate,1
+hasLinker,515,P2dacc85dac6,piperazine,12
+hasLinker,516,P2db4b18a3f1,"1,10-phenathroline monohydrate",1
+hasLinker,517,P2db84034a3b,2-methylpyrazine vapor,1
+hasLinker,518,P2dba156698b,"4,4'-bipyridine-n,n'-dioxide",2
+hasLinker,519,P2dc9812c246,"4,4'-dipyridyl n,n'-dioxide (dpyo)",1
+hasLinker,520,P2dcb4e3f6c8,formamide,1
+hasLinker,521,P2dcd75246bb,hydroxylamine hydrochloride,5
+hasLinker,522,P2dd57320ee7,purine,4
+hasLinker,523,P2dd899498f2,phenylphosphonic acid,6
+hasLinker,524,P2dea491a273,"2,2'-diethoxy-1,1'-binaphthalene-6,6'-bisphosphonic acid, l-h4",1
+hasLinker,525,P2df169b81c7,"2,6-dimethylpyridine",1
+hasLinker,526,P2df4cb54b2e,5-(dihydroxyphosphoryl)isophthalic acid,1
+hasLinker,527,P2df66e9d336,sodium p-toluenesulfonate,1
+hasLinker,528,P2e02a0df849,ethanediamine,1
+hasLinker,529,P2e1630806b3,triethanolamine,1
+hasLinker,530,P2e1be926991,benzil,1
+hasLinker,531,P2e20c1bd807,trifluoroacetic acid,7
+hasLinker,532,P2e271f88454,"rac-2-methylpentane-2,4-diol",1
+hasLinker,533,P2e288f8bbb9,5-fluoro-2-hydroxypyrimidine,1
+hasLinker,534,P2e331ae47f8,"1,2,4-triazole",8
+hasLinker,535,P2e3369794d2,6-amino-1-naphthalenesulfonic acid,1
+hasLinker,536,P2e3447641de,4-carboxyphenylphosphonic acid,2
+hasLinker,537,P2e39137551b,nitrobenzene,2
+hasLinker,538,P2e3d3a92d37,dipotassium terephthalate,3
+hasLinker,539,P2e49814f298,2-cyanopyridine,2
+hasLinker,540,P2e4cd6a6b13,"3,5-diethynylpyridine",2
+hasLinker,541,P2e5996f4c09,5-aminoisophthalate,1
+hasLinker,542,P2e5d41079d1,2-aminobenzoic acid (haba),1
+hasLinker,543,P2e5d929c6e8,d-histidine hydrochloride,1
+hasLinker,544,P2e60568ab64,"2,6-bis(2',6'-dimethylphenyl)pyrazine",1
+hasLinker,545,P2e66f2f0b85,"disodium 1,4-phenylenediacrylate (na2ppda)",3
+hasLinker,546,P2e68daf71d7,tetraethylammonium salt of h3bta,1
+hasLinker,547,P2e6ff54a509,succinylsalicylic acid,1
+hasLinker,548,P2e748975497,"1,3-imidazolidine-2-thione",5
+hasLinker,549,P2e77f39c68b,diethylamine,1
+hasLinker,550,P2e84da6bd89,succinic acid,36
+hasLinker,551,P2e881728fc3,"cis-1,3-diaminocyclohexane",1
+hasLinker,552,P2e8fea44894,"1,3-dimethyl-tetrazolium-chloride",1
+hasLinker,553,P2e975d4ac3c,4-bromobenzoic acid,1
+hasLinker,554,P2eaa3619943,4-(benzimidazole -1-yl)benzoic acid,1
+hasLinker,555,P2eacb3d9c5b,"2-(pyridine-3-yl)-1h-4,5-imidazoledicarboxylic acid",1
+hasLinker,556,P2eacda95c91,p-chlorobenzoic acid,1
+hasLinker,557,P2eb39618451,"5,6-dimethyl-1,10-phenanthroline",1
+hasLinker,558,P2ec44214d7c,mesoxalic acid,2
+hasLinker,559,P2ecc403576d,barbituric acid,1
+hasLinker,560,P2ed27368e85,"3,6-bis(4-pyridyl)-1,2,4,5-tetrazine",3
+hasLinker,561,P2ed876e8b02,"2,7-naphthalenedicarboxylic acid dimethyl ester",1
+hasLinker,562,P2ee40566602,"cis-3,5-diaminopiperidine",1
+hasLinker,563,P2ef5df5d944,tetraphenylphosphonium bromide,1
+hasLinker,564,P2ef6b3f41d3,"2,2'-biimidazole",1
+hasLinker,565,P2ef93f83015,4-aminopyridine,1
+hasLinker,566,P2f05b46a4b8,1-(2-aminoethyl)-piperidine,1
+hasLinker,567,P2f11e37e805,"1,10-phenanthroline monohydrate",9
+hasLinker,568,P2f1525df200,3-cyanomethylpyridine,1
+hasLinker,569,P2f2adc5b4a9,guanidine carbonate,1
+hasLinker,570,P2f35d01f521,"1,2,4,5-benzentetracarboxylic dianhydride",1
+hasLinker,571,P2f37c5204bd,"dipyrido[3,2-d:2',3'-f]quinoxaline",1
+hasLinker,572,P2f4929eedf5,"disodium-1,4-benzenedicarboxylate (na2-1,4-bdc)",4
+hasLinker,573,P2f4e2117a05,"3,3',4,4'-tetracarboxydiphenyl sulfone dianhydride",1
+hasLinker,574,P2f4e772f041,"pentane-2,4-diol",1
+hasLinker,575,P2f502efd73a,"4-amino-3,5-bis(4-pyridyl)-1,2,4-triazole",1
+hasLinker,576,P2f5f8acf1f9,"1,3,5-tris(imidazol-1-ylmethyl)benzene",1
+hasLinker,577,P2f6158624ae,thymine-1-acetic acid,1
+hasLinker,578,P2f643551a19,adenine,7
+hasLinker,579,P2f64eb79617,dipotassium malonate,2
+hasLinker,580,P2f77abf8d34,pentylamine,2
+hasLinker,581,P2f81807bfbd,sodium 2-naphthalenesulfonate,1
+hasLinker,582,P2f939b9fc4f,l-cysteine,2
+hasLinker,583,P2f9b2b8871d,phosphonoacetic acid,12
+hasLinker,584,P2fa18714f34,sodium azide salt,1
+hasLinker,585,P2fa995d58d4,"4,4'-bispyridylethane (bpe)",1
+hasLinker,586,P2fbf016cde1,squaric acid,4
+hasLinker,587,P2fc1bf78c8d,sodium salt of 5-sulfoisophthalic acid,1
+hasLinker,588,P2fd28213849,"3,5-diamino-1,2,4-triazole",1
+hasLinker,589,P2fe8f414632,pamoic acid,3
+hasLinker,590,P2fea2cfc602,ammonium oxalate,1
+hasLinker,591,P2fed6a39e02,"1,3-diaminopropane",8
+hasLinker,592,P2ff9e765be4,4-Pyridinecarboxaldehyde isonicotinoyl hydrazone,1
+hasLinker,593,P2ffeb34b78d,"sodium 3,5-dicarboxybenzenesulfonate",4
+hasSolvent,0,P1962,water,2366
+hasSolvent,1,P2011e55f568,2-butanol,1
+hasSolvent,2,P201534f9311,cyclohexane,6
+hasSolvent,3,P203037f9dd6,pyridine,7
+hasSolvent,4,P20776810d6f,chloroform,6
+hasSolvent,5,P20dee11a518,2-propanol,7
+hasSolvent,6,P212575ddb2a,butanol (isomer unspecified),5
+hasSolvent,7,P21342c61a4a,tetrahydrofuran,9
+hasSolvent,8,P2220378abd7,2-methylpropan-1-ol,4
+hasSolvent,9,P223f2672905,1-propanol,3
+hasSolvent,10,P2274eb5e2f8,benzene,2
+hasSolvent,11,P228d36fa7e2,"1,4-dioxane",4
+hasSolvent,12,P22dbfa36850,"1,3-dimethyl-3,4,5,6-tetrahydro-2(1H)-pyrimidinone",3
+hasSolvent,13,P22f52e8e7fb,"1,2-dichlorobenzene",1
+hasSolvent,14,P241858dcc22,N-methyl-2-pyrrolidone,15
+hasSolvent,15,P260f616b376,dichloromethane,16
+hasSolvent,16,P26ba169952f,dimethyl sulfoxide,20
+hasSolvent,17,P2785608442d,acetone,4
+hasSolvent,18,P27e79d360a2,ethanol,294
+hasSolvent,19,P27edcbfee29,benzyl alcohol,1
+hasSolvent,20,P27f77653ee9,ethylene glycol,6
+hasSolvent,21,P288827ba786,2-methylpropan-2-ol,1
+hasSolvent,22,P294aa2a4817,1-n-butyl-3-methylimidazolium tetrafluoroborate,1
+hasSolvent,23,P2b3bee3bbe9,hydrazine,1
+hasSolvent,24,P2b4ec7e0a6c,toluene,7
+hasSolvent,25,P2b563a5b9dc,hexanes,3
+hasSolvent,26,P2b7c176c8e5,formic acid,3
+hasSolvent,27,P2bfc25983e8,ethylenediamine,5
+hasSolvent,28,P2c2f2485ec0,methanol,284
+hasSolvent,29,P2c46208d6c3,"N,N-dimethylacetamide",90
+hasSolvent,30,P2c49aa1b4dd,acetonitrile,180
+hasSolvent,31,P2dcb4e3f6c8,formamide,7
+hasSolvent,32,P2dfcfa802b4,diethyl ether,16
+hasSolvent,33,P2e047afbb43,"N,N-diethylformamide",16
+hasSolvent,34,P2f2bef3ae2f,"N,N-dimethylformamide",515
+hasSolvent,35,P2f41aa2ef7f,cyclohexanone,1
+hasMethod,0,M100adac1a1b,hydro(solvo)thermal synthesis,2
+hasMethod,1,M1074b4d5bd7,sonochemical synthesis,31
+hasMethod,2,M13ad81cb8d7,microwave-assisted synthesis,4
+hasMethod,3,M13e78102992,hydrothermal synthesis,108
+hasMethod,4,M164ef3339ee,solvothermal synthesis,2632
+hasMethod,5,M1770fd8ad4e,chemical synthesis,3124
+hasMethod,6,M1b78d0468d2,microwave-assisted hydrothermal synthesis,2
+hasMethod,7,M1bf0d9812db,hydrothermal solution synthesis,1
+hasMethod,8,M1c849f666ca,diffusion synthesis,1
+hasMethod,9,M1d7a1ee5689,layered solution synthesis,1
+hasOperation,0,O06b76eeaac0,drying,887
+hasOperation,1,O07498ac992f,pH adjustment,632
+hasOperation,2,O07a6d7ced12,filtration,1005
+hasOperation,3,O08692ea256e,cooling,33
+hasOperation,4,O0c9304154e1,washing,1556
+hasOtherPrecursor,0,P1962,water,20
+hasOtherPrecursor,1,P207dcd04fd7,potassium iodide,16
+hasOtherPrecursor,2,P20987c7b83e,phosphorous acid,6
+hasOtherPrecursor,3,P21342c61a4a,tetrahydrofuran,1
+hasOtherPrecursor,4,P218aa5de8eb,potassium hydroxide,95
+hasOtherPrecursor,5,P21a737b4c79,potassium dihydrogen phosphate,1
+hasOtherPrecursor,6,P21ae276a135,ammonium fluoride,2
+hasOtherPrecursor,7,P21c0f947362,potassium nitrate,5
+hasOtherPrecursor,8,P2237320ab88,tetrabutylammonium hydroxide,3
+hasOtherPrecursor,9,P223925ce577,perchloric acid,12
+hasOtherPrecursor,10,P225c2589e85,hydrazine monohydrate,1
+hasOtherPrecursor,11,P22de665bc68,ammonium nitrate,2
+hasOtherPrecursor,12,P23251b2ad4e,phosphoric acid,21
+hasOtherPrecursor,13,P234b3a2611e,potassium bromide,14
+hasOtherPrecursor,14,P234f26124d5,sodium fluoride,5
+hasOtherPrecursor,15,P237202e784c,sodium sulfate,1
+hasOtherPrecursor,16,P23d7b9c24bb,sodium methoxide,6
+hasOtherPrecursor,17,P241b66d4131,sodium thiosulfate,4
+hasOtherPrecursor,18,P244320dc440,sodium tetrafluoroborate,2
+hasOtherPrecursor,19,P2450657b4f9,triethylamine,112
+hasOtherPrecursor,20,P249b0e0a214,sodium dihydrogen phosphate dihydrate,3
+hasOtherPrecursor,21,P24a6e59641a,sodium hexafluorophosphate,1
+hasOtherPrecursor,22,P24bdcfe38ec,hydroiodic acid,2
+hasOtherPrecursor,23,P2510b3a5b3f,aqueous sodium hydroxide,1
+hasOtherPrecursor,24,P263298e97e1,acetic acid,9
+hasOtherPrecursor,25,P26ba169952f,dimethyl sulfoxide,1
+hasOtherPrecursor,26,P26ca1e37bad,isoniazid,3
+hasOtherPrecursor,27,P26ff9541517,potassium hexafluorophosphate,4
+hasOtherPrecursor,28,P271d264f638,sodium iodide,4
+hasOtherPrecursor,29,P27204fc58df,aqueous ammonia,7
+hasOtherPrecursor,30,P2785608442d,acetone,1
+hasOtherPrecursor,31,P27e72d506a7,ammonium chloride,1
+hasOtherPrecursor,32,P27e79d360a2,ethanol,1
+hasOtherPrecursor,33,P27f77653ee9,ethylene glycol,1
+hasOtherPrecursor,34,P2810e74d5e4,tetrafluoroboric acid,5
+hasOtherPrecursor,35,P281d6ad8ae4,sodium thiocyanate,10
+hasOtherPrecursor,36,P282f9ce6ce3,ammonium sulfate,1
+hasOtherPrecursor,37,P2831fe4e2a9,ammonium thiocyanate,31
+hasOtherPrecursor,38,P2870451a261,ammonium hexafluorophosphate,9
+hasOtherPrecursor,39,P2889210c8bc,ammonia,2
+hasOtherPrecursor,40,P289e508105a,tetraethylammonium hydroxide,6
+hasOtherPrecursor,41,P28b56feb72e,sodium thiosulfate pentahydrate,5
+hasOtherPrecursor,42,P28e227d9ee0,potassium chloride,13
+hasOtherPrecursor,43,P29084ef714e,tetrapropylammonium hydroxide,1
+hasOtherPrecursor,44,P2959154f0ef,iodine,2
+hasOtherPrecursor,45,P2aa4fd81766,sodium carbonate,38
+hasOtherPrecursor,46,P2aaa82dda26,tetraethylammonium bromide,1
+hasOtherPrecursor,47,P2ac852aa81e,sodium hydroxide solution,2
+hasOtherPrecursor,48,P2b4ec7e0a6c,toluene,2
+hasOtherPrecursor,49,P2b6f5f466eb,sodium azide,172
+hasOtherPrecursor,50,P2b7c176c8e5,formic acid,13
+hasOtherPrecursor,51,P2b8eb25831b,sodium,4
+hasOtherPrecursor,52,P2c488d37d34,sodium bicarbonate,16
+hasOtherPrecursor,53,P2c49aa1b4dd,acetonitrile,3
+hasOtherPrecursor,54,P2c52c5f3cb5,hydrofluoric acid,14
+hasOtherPrecursor,55,P2c65cc205aa,sodium nitrate,5
+hasOtherPrecursor,56,P2c9c321e777,sodium hydride,3
+hasOtherPrecursor,57,P2cc8db74d2e,hydrogen peroxide,3
+hasOtherPrecursor,58,P2d104f32a8e,sodium hydroxide,400
+hasOtherPrecursor,59,P2d1306fbb21,boric acid,3
+hasOtherPrecursor,60,P2d6c06fd265,potassium cyanide,1
+hasOtherPrecursor,61,P2d9e6de916b,tetramethylammonium hydroxide,2
+hasOtherPrecursor,62,P2de7c27c635,nitric acid,30
+hasOtherPrecursor,63,P2dee4d9f75a,sodium perchlorate,6
+hasOtherPrecursor,64,P2dfcfa802b4,diethyl ether,2
+hasOtherPrecursor,65,P2e912f60d94,sodium nitrite,2
+hasOtherPrecursor,66,P2eac48fa129,potassium thiocyanate,22
+hasOtherPrecursor,67,P2f2bef3ae2f,"N,N-dimethylformamide",7
+hasOtherPrecursor,68,P2f37085c0da,potassium carbonate,10
+hasOtherPrecursor,69,P2faedebe3cc,potassium fluoride,3
+hasOtherPrecursor,70,P2fb48e91f3c,potassium hydride,1
+hasOtherPrecursor,71,P2fc1a20308b,sodium chloride,6
+hasOtherPrecursor,72,P2ff4842915a,hydrochloric acid,11
+hasTemperatureRange,0,T001,"[, 40) °C",1169
+hasTemperatureRange,1,T002,"[40, 100) °C",616
+hasTemperatureRange,2,T003,"[100, 130) °C",788
+hasTemperatureRange,3,T004,"[130, 160) °C",703
+hasTemperatureRange,4,T005,"[160, 180) °C",689
+hasTemperatureRange,5,T006,"[180, ) °C",413
+hasTimeRange,0,D001,"[, 0.25) day",688
+hasTimeRange,1,D002,"[0.25, 1) day",260
+hasTimeRange,2,D003,"[1, 2) day",350
+hasTimeRange,3,D004,"[2, 3) day",653
+hasTimeRange,4,D005,"[3, 4) day",1624
+hasTimeRange,5,D006,"[4, 7) day",839
+hasTimeRange,6,D007,"[7, ) day",784
+hasSolution,0,P1962,water,1709
+hasSolution,1,P203037f9dd6,pyridine,27
+hasSolution,2,P20776810d6f,chloroform,115
+hasSolution,3,P20972dec750,chlorobenzene,1
+hasSolution,4,P20dee11a518,2-propanol,14
+hasSolution,5,P212575ddb2a,butanol (isomer unspecified),2
+hasSolution,6,P21342c61a4a,tetrahydrofuran,144
+hasSolution,7,P213d3913736,2-(2-ethoxyethoxy)ethyl acetate,1
+hasSolution,8,P223f2672905,1-propanol,3
+hasSolution,9,P2274eb5e2f8,benzene,62
+hasSolution,10,P228d36fa7e2,"1,4-dioxane",6
+hasSolution,11,P228edc455fb,benzonitrile,1
+hasSolution,12,P22de5c1abfd,nitromethane,10
+hasSolution,13,P22f52e8e7fb,"1,2-dichlorobenzene",4
+hasSolution,14,P2370f3b9de8,pentane,6
+hasSolution,15,P241858dcc22,N-methyl-2-pyrrolidone,5
+hasSolution,16,P24430a69306,morpholine,2
+hasSolution,17,P24aad7d35a6,bromobenzene,1
+hasSolution,18,P25604d761f2,heptane,7
+hasSolution,19,P25bec3f6c56,mesitylene,2
+hasSolution,20,P260f616b376,dichloromethane,242
+hasSolution,21,P263298e97e1,acetic acid,3
+hasSolution,22,P26420f32505,hexane,15
+hasSolution,23,P26ba169952f,dimethyl sulfoxide,42
+hasSolution,24,P273a2fbd799,o-xylene,3
+hasSolution,25,P2785608442d,acetone,84
+hasSolution,26,P27e79d360a2,ethanol,423
+hasSolution,27,P27edcbfee29,benzyl alcohol,2
+hasSolution,28,P27f77653ee9,ethylene glycol,9
+hasSolution,29,P285fe084f61,"1,2-propanediol",2
+hasSolution,30,P2871b23eec7,diglyme,3
+hasSolution,31,P288827ba786,2-methylpropan-2-ol,2
+hasSolution,32,P29de9aaf4e9,anisole,1
+hasSolution,33,P2ab923a15e6,petroleum ether,2
+hasSolution,34,P2ae77502797,p-xylene,4
+hasSolution,35,P2b4ec7e0a6c,toluene,60
+hasSolution,36,P2b563a5b9dc,hexanes,3
+hasSolution,37,P2c0cc2364fa,fluorobenzene,1
+hasSolution,38,P2c2f2485ec0,methanol,1142
+hasSolution,39,P2c46208d6c3,"N,N-dimethylacetamide",27
+hasSolution,40,P2c49aa1b4dd,acetonitrile,492
+hasSolution,41,P2dcb4e3f6c8,formamide,1
+hasSolution,42,P2de848039ab,ethyl acetate,3
+hasSolution,43,P2dfcfa802b4,diethyl ether,45
+hasSolution,44,P2e047afbb43,"N,N-diethylformamide",7
+hasSolution,45,P2e39137551b,nitrobenzene,5
+hasSolution,46,P2f1844d706f,iodobenzene,1
+hasSolution,47,P2f2bef3ae2f,"N,N-dimethylformamide",412

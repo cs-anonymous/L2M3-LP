@@ -1,0 +1,146 @@
+{
+  "config": {
+    "width": 512,
+    "drop": 0.65,
+    "lr": 0.0008,
+    "batch": 96,
+    "power": 1,
+    "white": 0.25,
+    "gain": 1.0,
+    "paper": 0.04,
+    "idf": 0.25,
+    "epochs": 24
+  },
+  "seed": 42,
+  "trace": [
+    {
+      "epoch": 7,
+      "mrr": 0.6212541163746059,
+      "hits1": 0.4855360402411748
+    }
+  ],
+  "relations": {
+    "hasMetal": {
+      "mrr": 0.4155161328688078,
+      "hits_at_1": 0.31422018348623854,
+      "hits_at_3": 0.4801223241590214,
+      "hits_at_10": 0.5978593272171254,
+      "random_mrr": 0.00431779092809998,
+      "edges": 1308,
+      "candidates": 1880,
+      "distinct_top1": 53,
+      "dominant_top1_share": 0.13448275862068965
+    },
+    "hasLinker": {
+      "mrr": 0.3008817140025917,
+      "hits_at_1": 0.22641509433962265,
+      "hits_at_3": 0.33962264150943394,
+      "hits_at_10": 0.429769392033543,
+      "random_mrr": 0.004317933834584636,
+      "edges": 477,
+      "candidates": 1880,
+      "distinct_top1": 31,
+      "dominant_top1_share": 0.35172413793103446
+    },
+    "hasSolvent": {
+      "mrr": 0.8192627646645668,
+      "hits_at_1": 0.7322121604139715,
+      "hits_at_3": 0.888745148771022,
+      "hits_at_10": 0.9676584734799483,
+      "random_mrr": 0.00431851691583375,
+      "edges": 773,
+      "candidates": 1880,
+      "distinct_top1": 7,
+      "dominant_top1_share": 0.8629310344827587
+    },
+    "hasMethod": {
+      "mrr": 0.8493339125398205,
+      "hits_at_1": 0.7063423110338836,
+      "hits_at_3": 0.9973935708079931,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.2928968253968254,
+      "edges": 1151,
+      "candidates": 10,
+      "distinct_top1": 2,
+      "dominant_top1_share": 0.5094827586206897
+    },
+    "hasOperation": {
+      "mrr": 0.7931159420289855,
+      "hits_at_1": 0.6381074168797954,
+      "hits_at_3": 0.9475703324808185,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.5272058823529412,
+      "edges": 782,
+      "candidates": 5,
+      "distinct_top1": 4,
+      "dominant_top1_share": 0.7517241379310344
+    },
+    "hasOtherPrecursor": {
+      "mrr": 0.5692612551992221,
+      "hits_at_1": 0.4666666666666667,
+      "hits_at_3": 0.6407407407407407,
+      "hits_at_10": 0.7444444444444445,
+      "random_mrr": 0.004317485855338899,
+      "edges": 270,
+      "candidates": 1880,
+      "distinct_top1": 18,
+      "dominant_top1_share": 0.5629310344827586
+    },
+    "hasTemperatureRange": {
+      "mrr": 0.5659047619047619,
+      "hits_at_1": 0.3405714285714286,
+      "hits_at_3": 0.7314285714285714,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.4083333333333333,
+      "edges": 875,
+      "candidates": 6,
+      "distinct_top1": 6,
+      "dominant_top1_share": 0.4025862068965517
+    },
+    "hasTimeRange": {
+      "mrr": 0.5802635808421729,
+      "hits_at_1": 0.3876567020250723,
+      "hits_at_3": 0.6962391513982642,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.3704081632653061,
+      "edges": 1037,
+      "candidates": 7,
+      "distinct_top1": 7,
+      "dominant_top1_share": 0.5353448275862069
+    },
+    "hasSolution": {
+      "mrr": 0.6977469833205238,
+      "hits_at_1": 0.557632398753894,
+      "hits_at_3": 0.8078920041536864,
+      "hits_at_10": 0.9470404984423676,
+      "random_mrr": 0.004318999179565079,
+      "edges": 963,
+      "candidates": 1880,
+      "distinct_top1": 9,
+      "dominant_top1_share": 0.7232758620689655
+    }
+  },
+  "covered": 7636,
+  "test_edges": 7636,
+  "graph_version": "graph_7160_filtered_1205_v1",
+  "graph_sha256": "4aea16537916e845a919ce0cf6db3a9307449d94fc10a2a9c338454cb4681fc6",
+  "experiment": "size_4000",
+  "scores_sha256": "375295eb55c6d4770815567c44858649dd74297d5553a7e58555932c80ec0183",
+  "spectrum": {
+    "graph_sha256": "4aea16537916e845a919ce0cf6db3a9307449d94fc10a2a9c338454cb4681fc6",
+    "experiment": "size_4000",
+    "seed": 42,
+    "sha256": "50a0b4473e2bc8f7785651e2e8c6699821e529262a04bea5c9ba3f1ccb95018d"
+  },
+  "device": "cuda:1",
+  "torch_version": "2.12.0+cu130",
+  "python_version": "3.13.9",
+  "parent_configuration_sha256": "80353345b8cde67dcff41843b539204f8bea053c375bb7f1befa11c165ab398f",
+  "train_mofs": 4000,
+  "test_mofs": 1160,
+  "train_dois": 1423,
+  "test_dois": 407,
+  "train_synthesis_edges": 26166,
+  "optimizer_steps": 294,
+  "candidate_pool": "graph_tail_type"
+}

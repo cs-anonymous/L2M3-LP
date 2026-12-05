@@ -1,0 +1,66 @@
+model,seed,refcode,doi,relation,step,role,branch,original_branch,tail_id,label,covered,raw_rank,filtered_rank
+frequency,,TULXIJ,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXIJ/processes/1,reaction,1,50 μL of water,P1962,water,1,1,1
+frequency,,TULXIJ,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXIJ/processes/1,reaction,2,water/acetonitrile solution 1:1,P1962,water,1,1,1
+frequency,,TULXIJ,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXIJ/processes/1,reaction,2,water/acetonitrile solution 1:1,P2c49aa1b4dd,acetonitrile,1,5,4
+frequency,,TULXOP,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXOP/processes/1,reaction,1,100 μL of water,P1962,water,1,1,1
+frequency,,TULXOP,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXOP/processes/1,reaction,2,water/acetonitrile solution 1:1,P1962,water,1,1,1
+frequency,,TULXOP,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXOP/processes/1,reaction,2,water/acetonitrile solution 1:1,P2c49aa1b4dd,acetonitrile,1,5,4
+frequency,,TULXUV,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXUV/processes/1,reaction,1,50 μL water,P1962,water,1,1,1
+frequency,,TULXUV,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXUV/processes/1,reaction,2,water/acetonitrile solution 1:1,P1962,water,1,1,1
+frequency,,TULXUV,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXUV/processes/1,reaction,2,water/acetonitrile solution 1:1,P2c49aa1b4dd,acetonitrile,1,5,4
+frequency,,TUZYUJ,10.1021/ic902048b,hasSolution,M0TUZYUJ/processes/1,reaction,1,sodium acetate,,,0,,
+frequency,,TUZYUJ,10.1021/ic902048b,hasSolution,M0TUZYUJ/processes/1,reaction,2,potassium acetate,,,0,,
+frequency,,TUZZIY,10.1021/ic902048b,hasSolution,M0TUZZIY/processes/1,reaction,1,sodium acetate,,,0,,
+frequency,,TUZZIY,10.1021/ic902048b,hasSolution,M0TUZZIY/processes/1,reaction,2,potassium acetate,,,0,,
+kernel3,,TULXIJ,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXIJ/processes/1,reaction,1,50 μL of water,P1962,water,1,2,2
+kernel3,,TULXIJ,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXIJ/processes/1,reaction,2,water/acetonitrile solution 1:1,P1962,water,1,2,1
+kernel3,,TULXIJ,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXIJ/processes/1,reaction,2,water/acetonitrile solution 1:1,P2c49aa1b4dd,acetonitrile,1,1,1
+kernel3,,TULXOP,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXOP/processes/1,reaction,1,100 μL of water,P1962,water,1,1,1
+kernel3,,TULXOP,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXOP/processes/1,reaction,2,water/acetonitrile solution 1:1,P1962,water,1,1,1
+kernel3,,TULXOP,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXOP/processes/1,reaction,2,water/acetonitrile solution 1:1,P2c49aa1b4dd,acetonitrile,1,3,2
+kernel3,,TULXUV,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXUV/processes/1,reaction,1,50 μL water,P1962,water,1,2,2
+kernel3,,TULXUV,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXUV/processes/1,reaction,2,water/acetonitrile solution 1:1,P1962,water,1,2,1
+kernel3,,TULXUV,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXUV/processes/1,reaction,2,water/acetonitrile solution 1:1,P2c49aa1b4dd,acetonitrile,1,1,1
+kernel3,,TUZYUJ,10.1021/ic902048b,hasSolution,M0TUZYUJ/processes/1,reaction,1,sodium acetate,,,0,,
+kernel3,,TUZYUJ,10.1021/ic902048b,hasSolution,M0TUZYUJ/processes/1,reaction,2,potassium acetate,,,0,,
+kernel3,,TUZZIY,10.1021/ic902048b,hasSolution,M0TUZZIY/processes/1,reaction,1,sodium acetate,,,0,,
+kernel3,,TUZZIY,10.1021/ic902048b,hasSolution,M0TUZZIY/processes/1,reaction,2,potassium acetate,,,0,,
+compgcn,42,TULXIJ,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXIJ/processes/1,reaction,1,50 μL of water,P1962,water,1,2,2
+compgcn,42,TULXIJ,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXIJ/processes/1,reaction,2,water/acetonitrile solution 1:1,P1962,water,1,2,1
+compgcn,42,TULXIJ,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXIJ/processes/1,reaction,2,water/acetonitrile solution 1:1,P2c49aa1b4dd,acetonitrile,1,1,1
+compgcn,42,TULXOP,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXOP/processes/1,reaction,1,100 μL of water,P1962,water,1,1,1
+compgcn,42,TULXOP,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXOP/processes/1,reaction,2,water/acetonitrile solution 1:1,P1962,water,1,1,1
+compgcn,42,TULXOP,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXOP/processes/1,reaction,2,water/acetonitrile solution 1:1,P2c49aa1b4dd,acetonitrile,1,3,2
+compgcn,42,TULXUV,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXUV/processes/1,reaction,1,50 μL water,P1962,water,1,2,2
+compgcn,42,TULXUV,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXUV/processes/1,reaction,2,water/acetonitrile solution 1:1,P1962,water,1,2,1
+compgcn,42,TULXUV,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXUV/processes/1,reaction,2,water/acetonitrile solution 1:1,P2c49aa1b4dd,acetonitrile,1,1,1
+compgcn,42,TUZYUJ,10.1021/ic902048b,hasSolution,M0TUZYUJ/processes/1,reaction,1,sodium acetate,,,0,,
+compgcn,42,TUZYUJ,10.1021/ic902048b,hasSolution,M0TUZYUJ/processes/1,reaction,2,potassium acetate,,,0,,
+compgcn,42,TUZZIY,10.1021/ic902048b,hasSolution,M0TUZZIY/processes/1,reaction,1,sodium acetate,,,0,,
+compgcn,42,TUZZIY,10.1021/ic902048b,hasSolution,M0TUZZIY/processes/1,reaction,2,potassium acetate,,,0,,
+compgcn,43,TULXIJ,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXIJ/processes/1,reaction,1,50 μL of water,P1962,water,1,2,2
+compgcn,43,TULXIJ,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXIJ/processes/1,reaction,2,water/acetonitrile solution 1:1,P1962,water,1,2,1
+compgcn,43,TULXIJ,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXIJ/processes/1,reaction,2,water/acetonitrile solution 1:1,P2c49aa1b4dd,acetonitrile,1,1,1
+compgcn,43,TULXOP,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXOP/processes/1,reaction,1,100 μL of water,P1962,water,1,1,1
+compgcn,43,TULXOP,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXOP/processes/1,reaction,2,water/acetonitrile solution 1:1,P1962,water,1,1,1
+compgcn,43,TULXOP,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXOP/processes/1,reaction,2,water/acetonitrile solution 1:1,P2c49aa1b4dd,acetonitrile,1,3,2
+compgcn,43,TULXUV,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXUV/processes/1,reaction,1,50 μL water,P1962,water,1,2,2
+compgcn,43,TULXUV,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXUV/processes/1,reaction,2,water/acetonitrile solution 1:1,P1962,water,1,2,1
+compgcn,43,TULXUV,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXUV/processes/1,reaction,2,water/acetonitrile solution 1:1,P2c49aa1b4dd,acetonitrile,1,1,1
+compgcn,43,TUZYUJ,10.1021/ic902048b,hasSolution,M0TUZYUJ/processes/1,reaction,1,sodium acetate,,,0,,
+compgcn,43,TUZYUJ,10.1021/ic902048b,hasSolution,M0TUZYUJ/processes/1,reaction,2,potassium acetate,,,0,,
+compgcn,43,TUZZIY,10.1021/ic902048b,hasSolution,M0TUZZIY/processes/1,reaction,1,sodium acetate,,,0,,
+compgcn,43,TUZZIY,10.1021/ic902048b,hasSolution,M0TUZZIY/processes/1,reaction,2,potassium acetate,,,0,,
+compgcn,44,TULXIJ,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXIJ/processes/1,reaction,1,50 μL of water,P1962,water,1,2,2
+compgcn,44,TULXIJ,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXIJ/processes/1,reaction,2,water/acetonitrile solution 1:1,P1962,water,1,2,1
+compgcn,44,TULXIJ,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXIJ/processes/1,reaction,2,water/acetonitrile solution 1:1,P2c49aa1b4dd,acetonitrile,1,1,1
+compgcn,44,TULXOP,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXOP/processes/1,reaction,1,100 μL of water,P1962,water,1,2,2
+compgcn,44,TULXOP,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXOP/processes/1,reaction,2,water/acetonitrile solution 1:1,P1962,water,1,2,1
+compgcn,44,TULXOP,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXOP/processes/1,reaction,2,water/acetonitrile solution 1:1,P2c49aa1b4dd,acetonitrile,1,1,1
+compgcn,44,TULXUV,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXUV/processes/1,reaction,1,50 μL water,P1962,water,1,2,2
+compgcn,44,TULXUV,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXUV/processes/1,reaction,2,water/acetonitrile solution 1:1,P1962,water,1,2,1
+compgcn,44,TULXUV,10.1021/acs.cgd.5b00352,hasSolvent,M0TULXUV/processes/1,reaction,2,water/acetonitrile solution 1:1,P2c49aa1b4dd,acetonitrile,1,1,1
+compgcn,44,TUZYUJ,10.1021/ic902048b,hasSolution,M0TUZYUJ/processes/1,reaction,1,sodium acetate,,,0,,
+compgcn,44,TUZYUJ,10.1021/ic902048b,hasSolution,M0TUZYUJ/processes/1,reaction,2,potassium acetate,,,0,,
+compgcn,44,TUZZIY,10.1021/ic902048b,hasSolution,M0TUZZIY/processes/1,reaction,1,sodium acetate,,,0,,
+compgcn,44,TUZZIY,10.1021/ic902048b,hasSolution,M0TUZZIY/processes/1,reaction,2,potassium acetate,,,0,,

@@ -1,0 +1,76 @@
+{
+  "version": "graph_7160_filtered_1205_v1",
+  "base_git_revision": "5eeb39c774b4c9001d3d285bd3a2e298e3b95ecd",
+  "files": {
+    "output/data_audit/graph_7160_filtered/nodes.csv": "a4442acfd3fb9c380ff9101efc0864d7a66cbed19928895009329effc91839fb",
+    "output/data_audit/graph_7160_filtered/triples.tsv": "7e89fcf062e5a710e1eff56b62e45f55d5497744ad883f1074e711dadeea8e57",
+    "data/l2m3/ACS_CSD_8790.jsonl": "1631773e1767954517614ab139ba46072b616a6dcc377fed61ab4b4d809980c3",
+    "data/l2m3/ACS_CSD_8790_synonym_mapping.csv": "1b4fe72d9f372ca0ff6ec57a1c6481c28d1624ec0ef74dd01adf408e2f789061",
+    "data/l2m3/ACS_CSD_8790_standardized.csv": "5b387aaee68d099be1fa97675ac9553d616c66ac42711dea74d04b27853bd37a",
+    "data/l2m3/ACS_CSD_8790.csv": "3a4fcd1f38fef0a5ced148b0722f14b9e87b197a7401130ac996bc18062f70cd",
+    "data/splits/ablation_splits.csv": "0d43f79ae45652292af73f2790938569c4a89d7a117d3e712147956e309bf667",
+    "src/build_exp1205.py": "ac5e3d054bd192692c67e13b2a434a9c906f619183cb0006bc70ccfbb72d752d",
+    "output/data_audit/graph_7160_filtered_1205_v1/nodes.csv": "9fe80b6587b133a48b0e58f6137e51a770e8a12d8c9d3e84effc50b94c6c0c79",
+    "output/data_audit/graph_7160_filtered_1205_v1/triples.tsv": "4aea16537916e845a919ce0cf6db3a9307449d94fc10a2a9c338454cb4681fc6",
+    "output/data_audit/graph_7160_filtered_1205_v1/medium_labels.csv": "aed99c98ee6fa4bbd2fb5290a5a6e1b97f0b03440a7caa1bc2bdaa87d111dac6",
+    "output/data_audit/graph_7160_filtered_1205_v1/source_steps.jsonl": "49cfd0d5763a7e925f70ad08aae44b26f7a0e04abeba771b269a289f7f163165",
+    "output/data_audit/graph_7160_filtered_1205_v1/edge_changes.csv": "3699c333e5aaad34afddd197c22d40bc906774274f621be37b6d69fdd68e14c6",
+    "output/data_audit/graph_7160_filtered_1205_v1/relation_counts.csv": "c48353de83ce837788090500f53e41087e6368fed8361e25a0a709205a5b1bd0"
+  },
+  "nodes": 25976,
+  "edges_before": 362913,
+  "edges_after": 362580,
+  "mofs": 7160,
+  "relations": [
+    "hasAuthor",
+    "hasBond",
+    "hasColor",
+    "hasHabit",
+    "hasJournal",
+    "hasKernel",
+    "hasLinker",
+    "hasMetal",
+    "hasMethod",
+    "hasOperation",
+    "hasOtherPrecursor",
+    "hasPaper",
+    "hasSolution",
+    "hasSolvent",
+    "hasTemperatureRange",
+    "hasTimeRange",
+    "subKernel"
+  ],
+  "hydroxide_counts": {
+    "hasSolvent": {
+      "sodium hydroxide": [
+        11,
+        0
+      ],
+      "potassium hydroxide": [
+        1,
+        0
+      ]
+    },
+    "hasSolution": {
+      "sodium hydroxide": [
+        34,
+        0
+      ],
+      "potassium hydroxide": [
+        7,
+        0
+      ]
+    }
+  },
+  "liquid_roles": {
+    "reaction_medium": 10221,
+    "post_treatment_field": 2025,
+    "medium_and_additive": 143,
+    "crystallization_after_reaction": 93,
+    "additive_or_role_uncertain": 152,
+    "unresolved_medium": 83,
+    "post_treatment": 13,
+    "additional_route_unassigned": 171,
+    "alternative_condition": 10
+  }
+}

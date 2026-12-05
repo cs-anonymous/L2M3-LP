@@ -1,0 +1,146 @@
+{
+  "config": {
+    "width": 512,
+    "drop": 0.65,
+    "lr": 0.0008,
+    "batch": 96,
+    "power": 1,
+    "white": 0.25,
+    "gain": 1.0,
+    "paper": 0.04,
+    "idf": 0.25,
+    "epochs": 24
+  },
+  "seed": 44,
+  "trace": [
+    {
+      "epoch": 7,
+      "mrr": 0.6694403011357732,
+      "hits1": 0.5262022388739126
+    }
+  ],
+  "relations": {
+    "hasMetal": {
+      "mrr": 0.5487687185237589,
+      "hits_at_1": 0.41907261592300965,
+      "hits_at_3": 0.6404199475065617,
+      "hits_at_10": 0.8031496062992126,
+      "random_mrr": 0.00761891646023964,
+      "edges": 1143,
+      "candidates": 980,
+      "distinct_top1": 106,
+      "dominant_top1_share": 0.09568965517241379
+    },
+    "hasLinker": {
+      "mrr": 0.5050694810957083,
+      "hits_at_1": 0.40502793296089384,
+      "hits_at_3": 0.5614525139664804,
+      "hits_at_10": 0.6899441340782123,
+      "random_mrr": 0.011728793477858806,
+      "edges": 358,
+      "candidates": 594,
+      "distinct_top1": 89,
+      "dominant_top1_share": 0.19310344827586207
+    },
+    "hasSolvent": {
+      "mrr": 0.8220313994050477,
+      "hits_at_1": 0.7340286831812256,
+      "hits_at_3": 0.8904823989569752,
+      "hits_at_10": 0.9778357235984355,
+      "random_mrr": 0.11747567860131494,
+      "edges": 767,
+      "candidates": 36,
+      "distinct_top1": 11,
+      "dominant_top1_share": 0.7413793103448276
+    },
+    "hasMethod": {
+      "mrr": 0.8532435563278309,
+      "hits_at_1": 0.7167680278019114,
+      "hits_at_3": 0.9973935708079931,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.2928968253968254,
+      "edges": 1151,
+      "candidates": 10,
+      "distinct_top1": 2,
+      "dominant_top1_share": 0.5232758620689655
+    },
+    "hasOperation": {
+      "mrr": 0.7911977834612106,
+      "hits_at_1": 0.6329923273657289,
+      "hits_at_3": 0.9603580562659847,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.5272058823529412,
+      "edges": 782,
+      "candidates": 5,
+      "distinct_top1": 4,
+      "dominant_top1_share": 0.6043103448275862
+    },
+    "hasOtherPrecursor": {
+      "mrr": 0.6223922456280347,
+      "hits_at_1": 0.49193548387096775,
+      "hits_at_3": 0.717741935483871,
+      "hits_at_10": 0.8508064516129032,
+      "random_mrr": 0.06685159452176824,
+      "edges": 248,
+      "candidates": 73,
+      "distinct_top1": 34,
+      "dominant_top1_share": 0.4939655172413793
+    },
+    "hasTemperatureRange": {
+      "mrr": 0.5691809523809523,
+      "hits_at_1": 0.3417142857142857,
+      "hits_at_3": 0.7268571428571429,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.4083333333333333,
+      "edges": 875,
+      "candidates": 6,
+      "distinct_top1": 6,
+      "dominant_top1_share": 0.36379310344827587
+    },
+    "hasTimeRange": {
+      "mrr": 0.5933393029342885,
+      "hits_at_1": 0.4030858244937319,
+      "hits_at_3": 0.7135969141755063,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.3704081632653061,
+      "edges": 1037,
+      "candidates": 7,
+      "distinct_top1": 7,
+      "dominant_top1_share": 0.5293103448275862
+    },
+    "hasSolution": {
+      "mrr": 0.7197392704651271,
+      "hits_at_1": 0.5911949685534591,
+      "hits_at_3": 0.8165618448637316,
+      "hits_at_10": 0.9654088050314465,
+      "random_mrr": 0.09420161986424194,
+      "edges": 954,
+      "candidates": 48,
+      "distinct_top1": 10,
+      "dominant_top1_share": 0.696551724137931
+    }
+  },
+  "covered": 7315,
+  "test_edges": 7636,
+  "graph_version": "graph_7160_filtered_1205_v1",
+  "graph_sha256": "4aea16537916e845a919ce0cf6db3a9307449d94fc10a2a9c338454cb4681fc6",
+  "experiment": "depth_3",
+  "scores_sha256": "5863491f7851e60e4299a1fb57d1170501cec52fe3eb23084ed320a5797d7122",
+  "spectrum": {
+    "graph_sha256": "4aea16537916e845a919ce0cf6db3a9307449d94fc10a2a9c338454cb4681fc6",
+    "experiment": "depth_3",
+    "seed": 42,
+    "sha256": "332c6ddc3a546c9952ab02af858f8b4ee5f401559629f2583ef51237ffa96558"
+  },
+  "device": "cuda:2",
+  "torch_version": "2.12.0+cu130",
+  "python_version": "3.13.9",
+  "parent_configuration_sha256": "80353345b8cde67dcff41843b539204f8bea053c375bb7f1befa11c165ab398f",
+  "train_mofs": 6000,
+  "test_mofs": 1160,
+  "train_dois": 2128,
+  "test_dois": 407,
+  "train_synthesis_edges": 39279,
+  "optimizer_steps": 441,
+  "candidate_pool": "per_relation_training_tails"
+}

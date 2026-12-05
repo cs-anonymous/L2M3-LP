@@ -1,0 +1,146 @@
+{
+  "config": {
+    "width": 512,
+    "drop": 0.65,
+    "lr": 0.0008,
+    "batch": 96,
+    "power": 1,
+    "white": 0.25,
+    "gain": 1.0,
+    "paper": 0.04,
+    "idf": 0.25,
+    "epochs": 24
+  },
+  "seed": 42,
+  "trace": [
+    {
+      "epoch": 7,
+      "mrr": 0.588298846179164,
+      "hits1": 0.45200862617006954
+    }
+  ],
+  "relations": {
+    "hasMetal": {
+      "mrr": 0.311809805758219,
+      "hits_at_1": 0.22935779816513763,
+      "hits_at_3": 0.36085626911314983,
+      "hits_at_10": 0.4503058103975535,
+      "random_mrr": 0.00431779092809998,
+      "edges": 1308,
+      "candidates": 1880,
+      "distinct_top1": 19,
+      "dominant_top1_share": 0.2396551724137931
+    },
+    "hasLinker": {
+      "mrr": 0.22494179279109572,
+      "hits_at_1": 0.14675052410901468,
+      "hits_at_3": 0.2431865828092243,
+      "hits_at_10": 0.3689727463312369,
+      "random_mrr": 0.004317933834584636,
+      "edges": 477,
+      "candidates": 1880,
+      "distinct_top1": 11,
+      "dominant_top1_share": 0.6077586206896551
+    },
+    "hasSolvent": {
+      "mrr": 0.8083851345445393,
+      "hits_at_1": 0.7179818887451488,
+      "hits_at_3": 0.8822768434670116,
+      "hits_at_10": 0.9586028460543338,
+      "random_mrr": 0.00431851691583375,
+      "edges": 773,
+      "candidates": 1880,
+      "distinct_top1": 3,
+      "dominant_top1_share": 0.9810344827586207
+    },
+    "hasMethod": {
+      "mrr": 0.8486823052418188,
+      "hits_at_1": 0.7028670721112077,
+      "hits_at_3": 1.0,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.2928968253968254,
+      "edges": 1151,
+      "candidates": 10,
+      "distinct_top1": 2,
+      "dominant_top1_share": 0.503448275862069
+    },
+    "hasOperation": {
+      "mrr": 0.7784100596760444,
+      "hits_at_1": 0.6112531969309463,
+      "hits_at_3": 0.9578005115089514,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.5272058823529412,
+      "edges": 782,
+      "candidates": 5,
+      "distinct_top1": 4,
+      "dominant_top1_share": 0.7336206896551725
+    },
+    "hasOtherPrecursor": {
+      "mrr": 0.5366297738962342,
+      "hits_at_1": 0.43703703703703706,
+      "hits_at_3": 0.6,
+      "hits_at_10": 0.7074074074074074,
+      "random_mrr": 0.004317485855338899,
+      "edges": 270,
+      "candidates": 1880,
+      "distinct_top1": 7,
+      "dominant_top1_share": 0.7086206896551724
+    },
+    "hasTemperatureRange": {
+      "mrr": 0.5606095238095238,
+      "hits_at_1": 0.344,
+      "hits_at_3": 0.712,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.4083333333333333,
+      "edges": 875,
+      "candidates": 6,
+      "distinct_top1": 6,
+      "dominant_top1_share": 0.4241379310344828
+    },
+    "hasTimeRange": {
+      "mrr": 0.5784795885567342,
+      "hits_at_1": 0.3876567020250723,
+      "hits_at_3": 0.6856316297010607,
+      "hits_at_10": 1.0,
+      "random_mrr": 0.3704081632653061,
+      "edges": 1037,
+      "candidates": 7,
+      "distinct_top1": 7,
+      "dominant_top1_share": 0.6637931034482759
+    },
+    "hasSolution": {
+      "mrr": 0.6467416313382663,
+      "hits_at_1": 0.49117341640706125,
+      "hits_at_3": 0.7653167185877466,
+      "hits_at_10": 0.9335410176531672,
+      "random_mrr": 0.004318999179565079,
+      "edges": 963,
+      "candidates": 1880,
+      "distinct_top1": 6,
+      "dominant_top1_share": 0.7741379310344828
+    }
+  },
+  "covered": 7636,
+  "test_edges": 7636,
+  "graph_version": "graph_7160_filtered_1205_v1",
+  "graph_sha256": "4aea16537916e845a919ce0cf6db3a9307449d94fc10a2a9c338454cb4681fc6",
+  "experiment": "size_2000",
+  "scores_sha256": "ac9b2b578ccfd2a0c0d267159d7ae94129f4a586cd8987966a96738492288200",
+  "spectrum": {
+    "graph_sha256": "4aea16537916e845a919ce0cf6db3a9307449d94fc10a2a9c338454cb4681fc6",
+    "experiment": "size_2000",
+    "seed": 42,
+    "sha256": "d0ce96e8d17025c7edb9e8fb97be46c398028463c691508eb2e2aae50053e1b9"
+  },
+  "device": "cuda:2",
+  "torch_version": "2.12.0+cu130",
+  "python_version": "3.13.9",
+  "parent_configuration_sha256": "80353345b8cde67dcff41843b539204f8bea053c375bb7f1befa11c165ab398f",
+  "train_mofs": 2000,
+  "test_mofs": 1160,
+  "train_dois": 730,
+  "test_dois": 407,
+  "train_synthesis_edges": 13094,
+  "optimizer_steps": 147,
+  "candidate_pool": "graph_tail_type"
+}

@@ -40,3 +40,9 @@ __pycache__
 !/output/result/benchmark/doi_filtered/compgcn_training_sizes/train_[246]000/compgcn_seed42_scores.npz
 !/output/result/benchmark/doi_filtered/exp1203/*.csv
 !/output/result/benchmark/doi_filtered/exp1203/*.csv.gz
+!/output/data_audit/graph_7160_filtered_1205_v1/
+!/output/result/benchmark/doi_filtered/exp1205/
+!/output/result/benchmark/doi_filtered/exp1205/*/
+!/output/result/benchmark/doi_filtered/exp1205/*
+!/output/result/benchmark/doi_filtered/exp1205/*/compgcn_seed*.json
+!/output/result/benchmark/doi_filtered/exp1205/depth_3/compgcn_seed*_scores.npz

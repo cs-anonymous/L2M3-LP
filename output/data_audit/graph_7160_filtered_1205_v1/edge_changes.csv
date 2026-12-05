@@ -1,0 +1,784 @@
+mof_id,refcode,doi,relation,tail_id,label,change,reason,source_item_ids_json,source_jsonl_line
+M0ACODEE,ACODEE,10.1021/acs.inorgchem.7b01818,hasSolution,P2b7c176c8e5,formic acid,removed,dual_role_or_context_not_established,"[""M0ACODEE/processes/1/solution/2""]",8036
+M0ADIXOB,ADIXOB,10.1021/ic070309k,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0ADIXOB/processes/1/solvent/1""]",7893
+M0ADIXUH,ADIXUH,10.1021/ic070309k,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0ADIXUH/processes/1/solvent/1""]",7894
+M0ADIYAO,ADIYAO,10.1021/ic070309k,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0ADIYAO/processes/1/solvent/1""]",7895
+M0AHEMEG,AHEMEG,10.1021/cg801208z,hasSolvent,P223925ce577,perchloric acid,removed,reagent_excluded_from_medium,"[""M0AHEMEG/processes/1/solvent/1""]",1387
+M0AMEJOS,AMEJOS,10.1021/ic101668f,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0AMEJOS/processes/1/hasSolution/1""]",6740
+M0AMEJOS,AMEJOS,10.1021/ic101668f,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6740
+M0ASUCIC,ASUCIC,10.1021/acs.inorgchem.6b00999,hasSolvent,P27e79d360a2,ethanol,added,verified_reaction_step_component,"[""M0ASUCIC/processes/1/hasSolvent/1""]",2350
+M0ASUCOI01,ASUCOI01,10.1021/acs.inorgchem.6b00999,hasSolvent,P27e79d360a2,ethanol,added,verified_reaction_step_component,"[""M0ASUCOI01/processes/1/hasSolvent/1""]",2349
+M0AVINAV,AVINAV,10.1021/cg200229h,hasSolvent,P2c46208d6c3,"N,N-dimethylacetamide",added,verified_reaction_step_component,"[""M0AVINAV/processes/1/hasSolvent/1""]",7742
+M0AVOLAZ,AVOLAZ,10.1021/cg101610k,hasSolvent,P2b7c176c8e5,formic acid,removed,dual_role_or_context_not_established,"[""M0AVOLAZ/processes/1/solvent/1""]",5712
+M0AWEHAM,AWEHAM,10.1021/cg200360e,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0AWEHAM/processes/1/hasSolution/1""]",6260
+M0AWEHAM,AWEHAM,10.1021/cg200360e,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6260
+M0AWIBAL,AWIBAL,10.1021/acs.cgd.6b00274,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],5073
+M0AYIWEK,AYIWEK,10.1021/om0498807,hasSolvent,P28f1f014897,hot toluene,removed,solvent_name_standardized,"[""M0AYIWEK/processes/2/solvent/1""]",3295
+M0BEGKAA,BEGKAA,10.1021/ic0348502,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0BEGKAA/processes/1/hasSolution/1""]",2408
+M0BEGKAA,BEGKAA,10.1021/ic0348502,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2408
+M0BEKPAJ,BEKPAJ,10.1021/cm034352r,hasSolution,P27a4a308d5b,anhydrous toluene,removed,solvent_name_standardized,"[""M0BEKPAJ/processes/1/solution/1""]",371
+M0BEKPAJ,BEKPAJ,10.1021/cm034352r,hasSolution,P2b4ec7e0a6c,toluene,added,verified_reaction_step_component,"[""M0BEKPAJ/processes/1/hasSolution/1""]",371
+M0BEKPEN,BEKPEN,10.1021/cm034352r,hasSolution,P27a4a308d5b,anhydrous toluene,removed,solvent_name_standardized,"[""M0BEKPEN/processes/1/solution/1""]",372
+M0BEKPEN,BEKPEN,10.1021/cm034352r,hasSolution,P2b4ec7e0a6c,toluene,added,verified_reaction_step_component,"[""M0BEKPEN/processes/1/hasSolution/1""]",372
+M0BEKPIR,BEKPIR,10.1021/cm034352r,hasSolution,P21460ad7776,anhydrous acetonitrile,removed,solvent_name_standardized,"[""M0BEKPIR/processes/1/solution/1""]",373
+M0BEKPIR,BEKPIR,10.1021/cm034352r,hasSolution,P2c49aa1b4dd,acetonitrile,added,verified_reaction_step_component,"[""M0BEKPIR/processes/1/hasSolution/1""]",373
+M0BIWFAP,BIWFAP,10.1021/ic701669x,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0BIWFAP/processes/1/hasSolution/1""]",8625
+M0BIWFAP,BIWFAP,10.1021/ic701669x,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],8625
+M0BIWFET,BIWFET,10.1021/ic701669x,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0BIWFET/processes/1/hasSolution/1""]",8626
+M0BIWFET,BIWFET,10.1021/ic701669x,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],8626
+M0BIWFIX,BIWFIX,10.1021/ic701669x,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0BIWFIX/processes/1/hasSolution/1""]",8627
+M0BIWFIX,BIWFIX,10.1021/ic701669x,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],8627
+M0BOGXIF,BOGXIF,10.1021/ja800550a,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0BOGXIF/processes/1/solution/2""]",80
+M0BOHKAM,BOHKAM,10.1021/ja500330a,hasSolvent,P2b7c176c8e5,formic acid,removed,dual_role_or_context_not_established,"[""M0BOHKAM/processes/1/solvent/1"",""M0BOHKAM/processes_1/1/solvent/1""]",7371
+M0BOHWUS,BOHWUS,10.1021/ja500330a,hasSolvent,P2b7c176c8e5,formic acid,removed,dual_role_or_context_not_established,"[""M0BOHWUS/processes/1/solvent/1""]",7373
+M0BOHXED,BOHXED,10.1021/ja500330a,hasSolvent,P2b7c176c8e5,formic acid,removed,dual_role_or_context_not_established,"[""M0BOHXED/processes/1/solvent/1""]",7372
+M0BULGIZ,BULGIZ,10.1021/ic901085p,hasSolvent,P1962,water,added,verified_reaction_step_component,"[""M0BULGIZ/processes/1/hasSolvent/1""]",4906
+M0BULGIZ,BULGIZ,10.1021/ic901085p,hasSolvent,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4906
+M0CAHJOL,CAHJOL,10.1021/om001033q,hasSolution,P212575ddb2a,butanol (isomer unspecified),added,verified_reaction_step_component,"[""M0CAHJOL/processes/1/hasSolution/1""]",4534
+M0CAHJOL,CAHJOL,10.1021/om001033q,hasSolution,P227ebd85861,BuOH,removed,solvent_name_standardized,"[""M0CAHJOL/processes/1/solution/2""]",4534
+M0CAHJUR,CAHJUR,10.1021/om001033q,hasSolution,P212575ddb2a,butanol (isomer unspecified),added,verified_reaction_step_component,"[""M0CAHJUR/processes/1/hasSolution/1""]",4535
+M0CAHJUR,CAHJUR,10.1021/om001033q,hasSolution,P227ebd85861,BuOH,removed,solvent_name_standardized,"[""M0CAHJUR/processes/1/solution/2""]",4535
+M0CAJVUG,CAJVUG,10.1021/ic200967b,hasSolution,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0CAJVUG/processes/1/solution/2""]",1070
+M0CAJWER,CAJWER,10.1021/ic200967b,hasSolution,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0CAJWER/processes/1/solution/2""]",1071
+M0CAPICL,CAPICL,10.1021/cg101558e,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0CAPICL/processes/1/solvent/2""]",5442
+M0CECPEG,CECPEG,10.1021/ic051606x,hasSolution,P27e79d360a2,ethanol,added,verified_reaction_step_component,"[""M0CECPEG/processes/1/hasSolution/1""]",1414
+M0CERGAH01,CERGAH01,10.1021/ic990905h,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0CERGAH01/processes/1/hasSolution/1""]",4449
+M0CERGAH01,CERGAH01,10.1021/ic990905h,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4449
+M0CETFOZ,CETFOZ,10.1021/acs.cgd.7b01616,hasSolution,P27e79d360a2,ethanol,added,verified_reaction_step_component,"[""M0CETFOZ/processes/1/hasSolution/1""]",1176
+M0CETHER,CETHER,10.1021/acs.inorgchem.7b03016,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0CETHER/processes/2/solvent/1""]",3597
+M0CETHIV,CETHIV,10.1021/acs.inorgchem.7b03016,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0CETHIV/processes/2/solvent/1""]",3598
+M0CETJAP,CETJAP,10.1021/acs.inorgchem.7b03016,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0CETJAP/processes/2/solvent/1""]",3599
+M0CETKEU,CETKEU,10.1021/acs.inorgchem.7b03016,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0CETKEU/processes/2/solvent/1""]",3595
+M0CIKCIK,CIKCIK,10.1021/cg400486q,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0CIKCIK/processes/1/solvent/3""]",6900
+M0CIKCOQ,CIKCOQ,10.1021/cg400486q,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0CIKCOQ/processes/1/solvent/4""]",6899
+M0COQLOK,COQLOK,10.1021/ic800861m,hasSolvent,P1962,water,removed,relation_corrected_to_source_field,"[""M0COQLOK/processes/1/solution/1"",""M0COQLOK/processes/2/solvent/1""]",7823
+M0COQLOK,COQLOK,10.1021/ic800861m,hasSolvent,P2c49aa1b4dd,acetonitrile,removed,source_roles=crystallization_after_reaction,"[""M0COQLOK/processes/2/solvent/1""]",7823
+M0COQLUQ,COQLUQ,10.1021/ic800861m,hasSolvent,P2c49aa1b4dd,acetonitrile,removed,source_roles=crystallization_after_reaction,"[""M0COQLUQ/processes/2/solvent/1""]",7824
+M0COVFID,COVFID,10.1021/ja074915q,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0COVFID/processes/1/hasSolution/1""]",5363
+M0COVFID,COVFID,10.1021/ja074915q,hasSolution,P279d57c33ef,degassed water,removed,solvent_name_standardized,"[""M0COVFID/processes/1/solution/1"",""M0COVFID/processes/1/solution/2"",""M0COVFID/processes/3/washing solution/1""]",5363
+M0COVFID,COVFID,10.1021/ja074915q,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],5363
+M0COWKEF,COWKEF,10.1021/cg8008943,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0COWKEF/processes/1/hasSolution/1""]",2001
+M0COWKEF,COWKEF,10.1021/cg8008943,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2001
+M0CURZEV,CURZEV,10.1021/cg9014465,hasSolution,P27e79d360a2,ethanol,added,verified_reaction_step_component,"[""M0CURZEV/processes/4/hasSolution/1""]",1937
+M0CUSVOC,CUSVOC,10.1021/cg901297y,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0CUSVOC/processes/1/hasSolution/1""]",1834
+M0CUSVOC,CUSVOC,10.1021/cg901297y,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1834
+M0CUSWAP,CUSWAP,10.1021/cg901297y,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0CUSWAP/processes/1/hasSolution/1""]",1833
+M0CUSWAP,CUSWAP,10.1021/cg901297y,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1833
+M0CUZKEP,CUZKEP,10.1021/acs.cgd.5b01222,hasSolution,P216b785d124,dry methanol,removed,solvent_name_standardized,"[""M0CUZKEP/processes/1/solution/1"",""M0CUZKEP/processes/1/solution/2""]",5209
+M0CUZKEP,CUZKEP,10.1021/acs.cgd.5b01222,hasSolution,P2c2f2485ec0,methanol,added,verified_reaction_step_component,"[""M0CUZKEP/processes/1/hasSolution/1""]",5209
+M0CUZKIT,CUZKIT,10.1021/acs.cgd.5b01222,hasSolution,P216b785d124,dry methanol,removed,solvent_name_standardized,"[""M0CUZKIT/processes/1/solution/1""]",5210
+M0CUZKIT,CUZKIT,10.1021/acs.cgd.5b01222,hasSolution,P2c2f2485ec0,methanol,added,verified_reaction_step_component,"[""M0CUZKIT/processes/1/hasSolution/1""]",5210
+M0CUZKIT,CUZKIT,10.1021/acs.cgd.5b01222,hasSolution,P2c49aa1b4dd,acetonitrile,added,verified_reaction_step_component,"[""M0CUZKIT/processes/1/hasSolution/1""]",5210
+M0CUZKIT,CUZKIT,10.1021/acs.cgd.5b01222,hasSolution,P2e2f0d7b4fa,dry acetonitrile,removed,solvent_name_standardized,"[""M0CUZKIT/processes/1/solution/2""]",5210
+M0CUZKOZ,CUZKOZ,10.1021/acs.cgd.5b01222,hasSolution,P216b785d124,dry methanol,removed,solvent_name_standardized,"[""M0CUZKOZ/processes/1/solution/1"",""M0CUZKOZ/processes/1/solution/2""]",5211
+M0CUZKOZ,CUZKOZ,10.1021/acs.cgd.5b01222,hasSolution,P2c2f2485ec0,methanol,added,verified_reaction_step_component,"[""M0CUZKOZ/processes/1/hasSolution/1""]",5211
+M0CUZKUF,CUZKUF,10.1021/acs.cgd.5b01222,hasSolution,P216b785d124,dry methanol,removed,solvent_name_standardized,"[""M0CUZKUF/processes/1/solution/1"",""M0CUZKUF/processes/1/solution/2""]",5212
+M0CUZKUF,CUZKUF,10.1021/acs.cgd.5b01222,hasSolution,P2c2f2485ec0,methanol,added,verified_reaction_step_component,"[""M0CUZKUF/processes/1/hasSolution/1""]",5212
+M0DADLOM,DADLOM,10.1021/acs.cgd.6b01524,hasSolvent,P2a8815200d0,DMI,removed,solvent_name_standardized,"[""M0DADLOM/processes/1/solvent/1"",""M0DADLOM/processes/3/washing solution/1""]",2332
+M0DADLOM,DADLOM,10.1021/acs.cgd.6b01524,hasSolvent,P2cc66a660f3,"1,3-dimethyl-2-imidazolidinone",added,verified_reaction_step_component,"[""M0DADLOM/processes/1/hasSolvent/1""]",2332
+M0DAPMAK,DAPMAK,10.1021/ic202129a,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0DAPMAK/processes/1/hasSolution/1""]",474
+M0DAPMAK,DAPMAK,10.1021/ic202129a,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],474
+M0DAPMIS,DAPMIS,10.1021/ic202129a,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0DAPMIS/processes/1/hasSolution/1""]",476
+M0DAPMIS,DAPMIS,10.1021/ic202129a,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],476
+M0DASVOK,DASVOK,10.1021/cg200675u,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0DASVOK/processes/1/hasSolution/1""]",4542
+M0DASVOK,DASVOK,10.1021/cg200675u,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4542
+M0DASVUQ,DASVUQ,10.1021/cg200675u,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0DASVUQ/processes/1/hasSolution/1""]",4544
+M0DASVUQ,DASVUQ,10.1021/cg200675u,hasSolution,P27e79d360a2,ethanol,added,verified_reaction_step_component,"[""M0DASVUQ/processes/1/hasSolution/1""]",4544
+M0DASVUQ,DASVUQ,10.1021/cg200675u,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4544
+M0DASWAX,DASWAX,10.1021/cg200675u,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0DASWAX/processes/1/hasSolution/1""]",4546
+M0DASWAX,DASWAX,10.1021/cg200675u,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4546
+M0DATHAJ,DATHAJ,10.1021/cg2013717,hasSolvent,P2b7c176c8e5,formic acid,removed,dual_role_or_context_not_established,"[""M0DATHAJ/processes/1/solvent/1""]",2792
+M0DATHEN,DATHEN,10.1021/cg2013717,hasSolvent,P27e79d360a2,ethanol,added,verified_reaction_step_component,"[""M0DATHEN/processes/1/hasSolvent/1""]",2790
+M0DATHEN,DATHEN,10.1021/cg2013717,hasSolvent,P285adf79677,alcohol,removed,no_matching_reaction_medium_in_source_steps,[],2790
+M0DATHIR,DATHIR,10.1021/cg2013717,hasSolvent,P27e79d360a2,ethanol,added,verified_reaction_step_component,"[""M0DATHIR/processes/1/hasSolvent/1""]",2791
+M0DATHIR,DATHIR,10.1021/cg2013717,hasSolvent,P285adf79677,alcohol,removed,no_matching_reaction_medium_in_source_steps,[],2791
+M0DAWBIO,DAWBIO,10.1021/cg201447c,hasSolvent,P1962,water,added,verified_reaction_step_component,"[""M0DAWBIO/processes/1/hasSolvent/1""]",2534
+M0DAWBIO,DAWBIO,10.1021/cg201447c,hasSolvent,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2534
+M0DAWBUA,DAWBUA,10.1021/cg201447c,hasSolvent,P1962,water,added,verified_reaction_step_component,"[""M0DAWBUA/processes/1/hasSolvent/1""]",2535
+M0DAWBUA,DAWBUA,10.1021/cg201447c,hasSolvent,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2535
+M0DAXFEP,DAXFEP,10.1021/cg2015447,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0DAXFEP/processes/1/solution/1""]",4411
+M0DAXNEX,DAXNEX,10.1021/cg201619x,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0DAXNEX/processes/1/solution/2""]",8417
+M0DAXNIB,DAXNIB,10.1021/cg201619x,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0DAXNIB/processes/1/solution/2""]",8418
+M0DIDKEJ,DIDKEJ,10.1021/acs.cgd.8b00447,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0DIDKEJ/processes/1/solution/2""]",4151
+M0DOHCEJ,DOHCEJ,10.1021/cg800091y,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0DOHCEJ/processes/1/solution/2""]",16
+M0DOHCIN,DOHCIN,10.1021/cg800091y,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0DOHCIN/processes/1/solution/2""]",15
+M0DOKKEW,DOKKEW,10.1021/acs.cgd.9b00657,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0DOKKEW/processes/1/solvent/3""]",3032
+M0DOKKIA,DOKKIA,10.1021/acs.cgd.9b00657,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0DOKKIA/processes/1/solvent/3""]",3033
+M0DOTVEP,DOTVEP,10.1021/ic501898x,hasSolvent,P2450657b4f9,triethylamine,removed,dual_role_or_context_not_established,"[""M0DOTVEP/processes/1/solvent/2""]",6565
+M0DOTVOZ,DOTVOZ,10.1021/ic501898x,hasSolvent,P2450657b4f9,triethylamine,removed,dual_role_or_context_not_established,"[""M0DOTVOZ/processes/1/solvent/2""]",6566
+M0DOTVUF,DOTVUF,10.1021/ic501898x,hasSolvent,P2450657b4f9,triethylamine,removed,dual_role_or_context_not_established,"[""M0DOTVUF/processes/1/solvent/2""]",6567
+M0DOTWAM,DOTWAM,10.1021/ic501898x,hasSolvent,P260fbc8703c,TEA,removed,reagent_excluded_from_medium,[],6564
+M0DOWGUT,DOWGUT,10.1021/cg501004u,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0DOWGUT/processes/1/solution/1""]",3133
+M0DOWHAA,DOWHAA,10.1021/cg501004u,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0DOWHAA/processes/1/solution/1""]",3134
+M0DUDKEU,DUDKEU,10.1021/ic502488c,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0DUDKEU/processes/1/solvent/1""]",6456
+M0DUDKIY,DUDKIY,10.1021/ic502488c,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0DUDKIY/processes/1/solvent/1""]",6458
+M0DUDKUK,DUDKUK,10.1021/ic502488c,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0DUDKUK/processes/1/solvent/1""]",6459
+M0DUMMAB,DUMMAB,10.1021/acs.cgd.5b00453,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0DUMMAB/processes/1/hasSolution/1""]",5007
+M0DUMMAB,DUMMAB,10.1021/acs.cgd.5b00453,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],5007
+M0DUXSIZ,DUXSIZ,10.1021/cg100465u,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0DUXSIZ/processes/1/hasSolution/1""]",7734
+M0DUXSIZ,DUXSIZ,10.1021/cg100465u,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],7734
+M0DUXSOF,DUXSOF,10.1021/cg100465u,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0DUXSOF/processes/1/hasSolution/1""]",7735
+M0DUXSOF,DUXSOF,10.1021/cg100465u,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],7735
+M0DUXSUL,DUXSUL,10.1021/cg100465u,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0DUXSUL/processes/1/hasSolution/1""]",7736
+M0DUXSUL,DUXSUL,10.1021/cg100465u,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],7736
+M0DUXTAS,DUXTAS,10.1021/cg100465u,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0DUXTAS/processes/1/hasSolution/1""]",7737
+M0DUXTAS,DUXTAS,10.1021/cg100465u,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],7737
+M0DUXTEW,DUXTEW,10.1021/cg100465u,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0DUXTEW/processes/1/hasSolution/1""]",7738
+M0DUXTEW,DUXTEW,10.1021/cg100465u,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],7738
+M0DUXTIA,DUXTIA,10.1021/cg100465u,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0DUXTIA/processes/1/hasSolution/1""]",7739
+M0DUXTIA,DUXTIA,10.1021/cg100465u,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],7739
+M0DUXTOG,DUXTOG,10.1021/cg100465u,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0DUXTOG/processes/1/hasSolution/1""]",7740
+M0DUXTOG,DUXTOG,10.1021/cg100465u,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],7740
+M0DUXTUM,DUXTUM,10.1021/cg100465u,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0DUXTUM/processes/1/hasSolution/1""]",7741
+M0DUXTUM,DUXTUM,10.1021/cg100465u,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],7741
+M0DUYBIK,DUYBIK,10.1021/acs.inorgchem.5b01324,hasSolvent,P24bdcfe38ec,hydroiodic acid,removed,reagent_excluded_from_medium,"[""M0DUYBIK/processes/1/solvent/1""]",206
+M0ECUMIA,ECUMIA,10.1021/ic301504p,hasSolution,P21d787f2c8e,magnesium sulfate,removed,reagent_excluded_from_medium,"[""M0ECUMIA/processes/1/solution/4""]",7015
+M0ECUMIA,ECUMIA,10.1021/ic301504p,hasSolution,P237202e784c,sodium sulfate,removed,reagent_excluded_from_medium,"[""M0ECUMIA/processes/1/solution/2""]",7015
+M0ECUMIA,ECUMIA,10.1021/ic301504p,hasSolution,P26420f32505,hexane,removed,no_matching_reaction_medium_in_source_steps,[],7015
+M0ECUMIA,ECUMIA,10.1021/ic301504p,hasSolution,P2b563a5b9dc,hexanes,added,verified_reaction_step_component,"[""M0ECUMIA/processes/1/hasSolution/1""]",7015
+M0ECUMOG,ECUMOG,10.1021/ic301504p,hasSolution,P21d787f2c8e,magnesium sulfate,removed,reagent_excluded_from_medium,"[""M0ECUMOG/processes/1/solution/4""]",7016
+M0ECUMOG,ECUMOG,10.1021/ic301504p,hasSolution,P237202e784c,sodium sulfate,removed,reagent_excluded_from_medium,"[""M0ECUMOG/processes/1/solution/2""]",7016
+M0ECUMOG,ECUMOG,10.1021/ic301504p,hasSolution,P26420f32505,hexane,removed,no_matching_reaction_medium_in_source_steps,[],7016
+M0ECUMOG,ECUMOG,10.1021/ic301504p,hasSolution,P2b563a5b9dc,hexanes,added,verified_reaction_step_component,"[""M0ECUMOG/processes/1/hasSolution/1""]",7016
+M0ECUMUM,ECUMUM,10.1021/ic301504p,hasSolution,P21d787f2c8e,magnesium sulfate,removed,reagent_excluded_from_medium,"[""M0ECUMUM/processes/1/solution/4""]",7017
+M0ECUMUM,ECUMUM,10.1021/ic301504p,hasSolution,P237202e784c,sodium sulfate,removed,reagent_excluded_from_medium,"[""M0ECUMUM/processes/1/solution/2""]",7017
+M0ECUMUM,ECUMUM,10.1021/ic301504p,hasSolution,P26420f32505,hexane,removed,no_matching_reaction_medium_in_source_steps,[],7017
+M0ECUMUM,ECUMUM,10.1021/ic301504p,hasSolution,P2b563a5b9dc,hexanes,added,verified_reaction_step_component,"[""M0ECUMUM/processes/1/hasSolution/1""]",7017
+M0EGECID,EGECID,10.1021/ic8008706,hasSolvent,P2c49aa1b4dd,acetonitrile,removed,source_roles=crystallization_after_reaction,"[""M0EGECID/processes/3/solvent/1""]",3269
+M0EGEROY,EGEROY,10.1021/ic801165b,hasSolvent,P2f2bef3ae2f,"N,N-dimethylformamide",removed,source_roles=crystallization_after_reaction,"[""M0EGEROY/processes/3/solvent/1""]",6136
+M0EGERUE,EGERUE,10.1021/ic801165b,hasSolvent,P2f2bef3ae2f,"N,N-dimethylformamide",removed,source_roles=crystallization_after_reaction,"[""M0EGERUE/processes/3/solvent/1""]",6137
+M0EMEPER01,EMEPER01,10.1021/ic202129a,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0EMEPER01/processes/1/hasSolution/1""]",475
+M0EMEPER01,EMEPER01,10.1021/ic202129a,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],475
+M0ENEPUJ,ENEPUJ,10.1021/ic101901w,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0ENEPUJ/processes/1/solvent/3""]",3289
+M0ENEQAQ,ENEQAQ,10.1021/ic101901w,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0ENEQAQ/processes/1/solvent/3""]",3290
+M0ENEQEU,ENEQEU,10.1021/ic101901w,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0ENEQEU/processes/1/solvent/1""]",3291
+M0ENEQIY,ENEQIY,10.1021/ic101901w,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0ENEQIY/processes/1/solvent/1""]",3292
+M0EQAQUK,EQAQUK,10.1021/acs.cgd.6b00613,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0EQAQUK/processes/1/hasSolution/1""]",3919
+M0EQAQUK,EQAQUK,10.1021/acs.cgd.6b00613,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],3919
+M0EQUMUA,EQUMUA,10.1021/acs.cgd.6b01031,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0EQUMUA/processes/1/solvent/3""]",667
+M0EQUNAH,EQUNAH,10.1021/acs.cgd.6b01031,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0EQUNAH/processes/1/solvent/2""]",668
+M0EQUNEL,EQUNEL,10.1021/acs.cgd.6b01031,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0EQUNEL/processes/1/solvent/3""]",669
+M0ESIPUT,ESIPUT,10.1021/acs.cgd.6b00921,hasSolvent,P2207aa6fca9,n-heptane,removed,solvent_name_standardized,"[""M0ESIPUT/processes/2/washing solution/1"",""M0ESIPUT/processes/3/solvent/1""]",2720
+M0ESIPUT,ESIPUT,10.1021/acs.cgd.6b00921,hasSolvent,P271519b3cc2,wet tetrahydrofuran,removed,solvent_name_standardized,"[""M0ESIPUT/processes/3/solvent/1""]",2720
+M0EWIMAZ,EWIMAZ,10.1021/ic100928t,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0EWIMAZ/processes/1/hasSolution/1""]",4277
+M0EWIMAZ,EWIMAZ,10.1021/ic100928t,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4277
+M0EWIMED,EWIMED,10.1021/ic100928t,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0EWIMED/processes/1/hasSolution/1""]",4278
+M0EWIMED,EWIMED,10.1021/ic100928t,hasSolution,P25ef116f1bd,hot water,removed,solvent_name_standardized,"[""M0EWIMED/processes/1/solution/1""]",4278
+M0EWIMIH,EWIMIH,10.1021/ic100928t,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0EWIMIH/processes/1/hasSolution/1""]",4279
+M0EWIMIH,EWIMIH,10.1021/ic100928t,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4279
+M0EWUQIX,EWUQIX,10.1021/cg200022j,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0EWUQIX/processes/1/hasSolution/1""]",2343
+M0EWUQIX,EWUQIX,10.1021/cg200022j,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2343
+M0EXEMUR,EXEMUR,10.1021/acs.inorgchem.6b01119,hasSolvent,P228d36fa7e2,"1,4-dioxane",added,verified_reaction_step_component,"[""M0EXEMUR/processes/1/hasSolvent/1""]",5118
+M0EXEMUR,EXEMUR,10.1021/acs.inorgchem.6b01119,hasSolvent,P2b525a21c56,dioxane,removed,solvent_name_standardized,"[""M0EXEMUR/processes/1/solvent/2""]",5118
+M0EXEPED,EXEPED,10.1021/ic101038z,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0EXEPED/processes/1/hasSolution/1""]",2827
+M0EXEPED,EXEPED,10.1021/ic101038z,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2827
+M0EYOLEL,EYOLEL,10.1021/acsami.6b11772,hasSolution,P22f52e8e7fb,"1,2-dichlorobenzene",added,verified_reaction_step_component,"[""M0EYOLEL/processes/1/hasSolution/1""]",7706
+M0EYOLEL,EYOLEL,10.1021/acsami.6b11772,hasSolution,P2c46208d6c3,"N,N-dimethylacetamide",added,verified_reaction_step_component,"[""M0EYOLEL/processes/1/hasSolution/1""]",7706
+M0EYOLIP,EYOLIP,10.1021/acsami.6b11772,hasSolution,P22f52e8e7fb,"1,2-dichlorobenzene",added,verified_reaction_step_component,"[""M0EYOLIP/processes/1/hasSolution/1""]",7708
+M0EYOLIP,EYOLIP,10.1021/acsami.6b11772,hasSolution,P2c46208d6c3,"N,N-dimethylacetamide",added,verified_reaction_step_component,"[""M0EYOLIP/processes/1/hasSolution/1""]",7708
+M0EYOLOV,EYOLOV,10.1021/acsami.6b11772,hasSolution,P22f52e8e7fb,"1,2-dichlorobenzene",added,verified_reaction_step_component,"[""M0EYOLOV/processes/1/hasSolution/1""]",7707
+M0EYOLOV,EYOLOV,10.1021/acsami.6b11772,hasSolution,P2c46208d6c3,"N,N-dimethylacetamide",added,verified_reaction_step_component,"[""M0EYOLOV/processes/1/hasSolution/1""]",7707
+M0EYOLUB,EYOLUB,10.1021/acsami.6b11772,hasSolution,P22f52e8e7fb,"1,2-dichlorobenzene",added,verified_reaction_step_component,"[""M0EYOLUB/processes/1/hasSolution/1""]",7709
+M0EYOLUB,EYOLUB,10.1021/acsami.6b11772,hasSolution,P2c46208d6c3,"N,N-dimethylacetamide",added,verified_reaction_step_component,"[""M0EYOLUB/processes/1/hasSolution/1""]",7709
+M0FAMMIQ01,FAMMIQ01,10.1021/ic0484194,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],7840
+M0FEJXIC,FEJXIC,10.1021/cg034237t,hasSolution,P2c13b1ec065,NaOH aqueous,removed,reagent_excluded_from_medium,[],2270
+M0FEVXEM,FEVXEM,10.1021/acs.cgd.8b00103,hasSolvent,P2207aa6fca9,n-heptane,removed,solvent_name_standardized,"[""M0FEVXEM/processes/3/solvent/1""]",73
+M0FEVXEM,FEVXEM,10.1021/acs.cgd.8b00103,hasSolvent,P271519b3cc2,wet tetrahydrofuran,removed,solvent_name_standardized,"[""M0FEVXEM/processes/3/solvent/1""]",73
+M0FUTDII,FUTDII,10.1021/ic900217t,hasSolution,P2810e74d5e4,tetrafluoroboric acid,removed,reagent_excluded_from_medium,"[""M0FUTDII/processes/1/solution/3""]",3641
+M0GAMTUK,GAMTUK,10.1021/cg049600q,hasSolvent,P263298e97e1,acetic acid,removed,dual_role_or_context_not_established,"[""M0GAMTUK/processes/1/solvent/1""]",4394
+M0GAMVAS,GAMVAS,10.1021/cg049600q,hasSolvent,P263298e97e1,acetic acid,removed,dual_role_or_context_not_established,"[""M0GAMVAS/processes/1/solvent/1""]",4395
+M0GAMYID,GAMYID,10.1021/ic048240t,hasSolvent,P2c2f2485ec0,methanol,removed,relation_corrected_to_source_field,"[""M0GAMYID/processes/1/solution/1"",""M0GAMYID/processes/3/solvent/1""]",4524
+M0GASPUO,GASPUO,10.1021/acs.cgd.6b01558,hasSolvent,P2d9e6de916b,tetramethylammonium hydroxide,removed,reagent_excluded_from_medium,"[""M0GASPUO/processes/1/solvent/3""]",3498
+M0GEQTAZ,GEQTAZ,10.1021/cg301190d,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0GEQTAZ/processes/1/hasSolution/1""]",737
+M0GEQTAZ,GEQTAZ,10.1021/cg301190d,hasSolution,P2ae77502797,p-xylene,added,verified_reaction_step_component,"[""M0GEQTAZ/processes/1/hasSolution/1""]",737
+M0GEQTED,GEQTED,10.1021/cg301190d,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0GEQTED/processes/1/hasSolution/1""]",738
+M0GEQTED,GEQTED,10.1021/cg301190d,hasSolution,P2274eb5e2f8,benzene,added,verified_reaction_step_component,"[""M0GEQTED/processes/1/hasSolution/1""]",738
+M0GEQTON,GEQTON,10.1021/cg301190d,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0GEQTON/processes/1/hasSolution/1""]",734
+M0GEQTON,GEQTON,10.1021/cg301190d,hasSolution,P2274eb5e2f8,benzene,added,verified_reaction_step_component,"[""M0GEQTON/processes/1/hasSolution/1""]",734
+M0GEQTUT,GEQTUT,10.1021/cg301190d,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0GEQTUT/processes/1/hasSolution/1""]",735
+M0GEQTUT,GEQTUT,10.1021/cg301190d,hasSolution,P2ae77502797,p-xylene,added,verified_reaction_step_component,"[""M0GEQTUT/processes/1/hasSolution/1""]",735
+M0GEQVAB,GEQVAB,10.1021/cg301190d,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0GEQVAB/processes/1/hasSolution/1""]",736
+M0GEQVAB,GEQVAB,10.1021/cg301190d,hasSolution,P2ae77502797,p-xylene,added,verified_reaction_step_component,"[""M0GEQVAB/processes/1/hasSolution/1""]",736
+M0GEXBES,GEXBES,10.1021/ic301888p,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0GEXBES/processes/1/hasSolution/1""]",6072
+M0GEXBES,GEXBES,10.1021/ic301888p,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6072
+M0GIBQUE,GIBQUE,10.1021/ic061720v,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0GIBQUE/processes/1/hasSolution/1""]",2183
+M0GIBQUE,GIBQUE,10.1021/ic061720v,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2183
+M0GIBRAL,GIBRAL,10.1021/ic061720v,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0GIBRAL/processes/1/hasSolution/1""]",2184
+M0GIBRAL,GIBRAL,10.1021/ic061720v,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2184
+M0GIBREP,GIBREP,10.1021/ic061720v,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0GIBREP/processes/1/hasSolution/1""]",2185
+M0GIBREP,GIBREP,10.1021/ic061720v,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2185
+M0GIBRIT,GIBRIT,10.1021/ic061720v,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0GIBRIT/processes/1/hasSolution/1""]",2186
+M0GIBRIT,GIBRIT,10.1021/ic061720v,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2186
+M0GIBROZ,GIBROZ,10.1021/ic061720v,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0GIBROZ/processes/1/hasSolution/1""]",2187
+M0GIBROZ,GIBROZ,10.1021/ic061720v,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2187
+M0GIBRUF,GIBRUF,10.1021/ic061720v,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0GIBRUF/processes/1/hasSolution/1""]",2188
+M0GIBRUF,GIBRUF,10.1021/ic061720v,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2188
+M0GIBSAM,GIBSAM,10.1021/ic061720v,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0GIBSAM/processes/1/hasSolution/1""]",2189
+M0GIBSAM,GIBSAM,10.1021/ic061720v,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2189
+M0GIBSEQ,GIBSEQ,10.1021/ic061720v,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0GIBSEQ/processes/1/hasSolution/1""]",2190
+M0GIBSEQ,GIBSEQ,10.1021/ic061720v,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2190
+M0GIMDUC,GIMDUC,10.1021/cg070250s,hasSolution,P216b785d124,dry methanol,removed,solvent_name_standardized,"[""M0GIMDUC/processes/1/solution/1""]",3748
+M0GIMDUC,GIMDUC,10.1021/cg070250s,hasSolution,P2c2f2485ec0,methanol,added,verified_reaction_step_component,"[""M0GIMDUC/processes/1/hasSolution/1""]",3748
+M0GIMFEO,GIMFEO,10.1021/cg070250s,hasSolution,P216b785d124,dry methanol,removed,solvent_name_standardized,"[""M0GIMFEO/processes/1/solution/1""]",3749
+M0GIMFEO,GIMFEO,10.1021/cg070250s,hasSolution,P2c2f2485ec0,methanol,added,verified_reaction_step_component,"[""M0GIMFEO/processes/1/hasSolution/1""]",3749
+M0GIXQOV,GIXQOV,10.1021/ic401928m,hasSolution,P2e7d84dadad,"hot N,N-dimethylformamide",removed,solvent_name_standardized,"[""M0GIXQOV/processes/1/solution/1""]",2279
+M0GIXQOV,GIXQOV,10.1021/ic401928m,hasSolution,P2f2bef3ae2f,"N,N-dimethylformamide",added,verified_reaction_step_component,"[""M0GIXQOV/processes/1/hasSolution/1""]",2279
+M0GOBLAK,GOBLAK,10.1021/ic971592y,hasSolvent,P2c49aa1b4dd,acetonitrile,removed,source_roles=crystallization_after_reaction,"[""M0GOBLAK/processes/3/solvent/1""]",7187
+M0GUXTOJ,GUXTOJ,10.1021/cg801348n,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0GUXTOJ/processes/1/solution/1""]",7482
+M0HAWSOQ,HAWSOQ,10.1021/acs.inorgchem.6b03091,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0HAWSOQ/processes/1/solvent/2""]",302
+M0HEBJAB,HEBJAB,10.1021/cg300829c,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0HEBJAB/processes/1/solution/2""]",5248
+M0HEBJEF,HEBJEF,10.1021/cg300829c,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0HEBJEF/processes/1/solution/3""]",5251
+M0HEBJIJ,HEBJIJ,10.1021/cg300829c,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0HEBJIJ/processes/1/solution/2""]",5250
+M0HEBJOP,HEBJOP,10.1021/cg300829c,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0HEBJOP/processes/1/solution/2""]",5249
+M0HECRAJ,HECRAJ,10.1021/ic051297a,hasSolvent,P2dfcfa802b4,diethyl ether,removed,source_roles=crystallization_after_reaction,"[""M0HECRAJ/processes/3/solvent/1""]",7216
+M0HIPVEH01,HIPVEH01,10.1021/ic020375g,hasSolvent,P27e79d360a2,ethanol,removed,relation_corrected_to_source_field,"[""M0HIPVEH01/processes/1/solution/1"",""M0HIPVEH01/processes/2/washing solution/1"",""M0HIPVEH01/processes/3/solvent/1""]",1974
+M0HIQKID,HIQKID,10.1021/cg400643g,hasSolvent,P2b7c176c8e5,formic acid,removed,dual_role_or_context_not_established,"[""M0HIQKID/processes/1/solvent/1""]",5078
+M0HIQKOJ,HIQKOJ,10.1021/cg400643g,hasSolvent,P2b7c176c8e5,formic acid,removed,dual_role_or_context_not_established,"[""M0HIQKOJ/processes/1/solvent/1""]",5077
+M0HOCZOR,HOCZOR,10.1021/acs.cgd.9b00152,hasSolution,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0HOCZOR/processes/1/solution/3""]",840
+M0HONQUX,HONQUX,10.1021/cg701119g,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0HONQUX/processes/1/solution/2""]",7279
+M0HONREI,HONREI,10.1021/cg701119g,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0HONREI/processes/1/solution/2""]",7280
+M0HOWRUI,HOWRUI,10.1021/ic501849g,hasSolution,P228d36fa7e2,"1,4-dioxane",added,verified_reaction_step_component,"[""M0HOWRUI/processes/1/hasSolution/1""]",7836
+M0HOWRUI,HOWRUI,10.1021/ic501849g,hasSolution,P2b525a21c56,dioxane,removed,solvent_name_standardized,"[""M0HOWRUI/processes/1/solution/1""]",7836
+M0HOWSAP,HOWSAP,10.1021/ic501849g,hasSolution,P228d36fa7e2,"1,4-dioxane",added,verified_reaction_step_component,"[""M0HOWSAP/processes/1/hasSolution/1""]",7837
+M0HOWSAP,HOWSAP,10.1021/ic501849g,hasSolution,P2b525a21c56,dioxane,removed,solvent_name_standardized,"[""M0HOWSAP/processes/1/solution/1""]",7837
+M0HOYZOM,HOYZOM,10.1021/cg501142v,hasSolution,P2ff4842915a,hydrochloric acid,removed,reagent_excluded_from_medium,"[""M0HOYZOM/processes/1/solution/2""]",2608
+M0HOYZUS,HOYZUS,10.1021/cg501142v,hasSolution,P2ff4842915a,hydrochloric acid,removed,reagent_excluded_from_medium,"[""M0HOYZUS/processes/1/solution/2""]",2609
+M0HOZFIN,HOZFIN,10.1021/cg500477s,hasSolvent,P229f0d5387f,2-ethoxyethanol,added,verified_reaction_step_component,"[""M0HOZFIN/processes/1/hasSolvent/1""]",6679
+M0HUKDUM,HUKDUM,10.1021/ic020179+,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0HUKDUM/processes/1/hasSolution/1""]",859
+M0HUKDUM,HUKDUM,10.1021/ic020179+,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],859
+M0HUNZIZ,HUNZIZ,10.1021/ic020375g,hasSolvent,P27e79d360a2,ethanol,removed,relation_corrected_to_source_field,"[""M0HUNZIZ/processes/1/solution/1"",""M0HUNZIZ/processes/2/washing solution/1"",""M0HUNZIZ/processes/3/solvent/1""]",1973
+M0HUNZUL,HUNZUL,10.1021/ic020375g,hasSolvent,P27e79d360a2,ethanol,removed,relation_corrected_to_source_field,"[""M0HUNZUL/processes/1/solution/1"",""M0HUNZUL/processes/2/washing solution/1"",""M0HUNZUL/processes/3/solvent/1""]",1975
+M0HUPBEZ,HUPBEZ,10.1021/ic020375g,hasSolvent,P27e79d360a2,ethanol,removed,relation_corrected_to_source_field,"[""M0HUPBEZ/processes/1/solution/1"",""M0HUPBEZ/processes/2/washing solution/1"",""M0HUPBEZ/processes/3/solvent/1""]",1976
+M0HUPBID,HUPBID,10.1021/ic020375g,hasSolvent,P27e79d360a2,ethanol,removed,relation_corrected_to_source_field,"[""M0HUPBID/processes/1/solution/1"",""M0HUPBID/processes/2/washing solution/1"",""M0HUPBID/processes/3/solvent/1""]",1977
+M0HUPCAW,HUPCAW,10.1021/ic020375g,hasSolvent,P27e79d360a2,ethanol,removed,relation_corrected_to_source_field,"[""M0HUPCAW/processes/1/solution/1"",""M0HUPCAW/processes/2/washing solution/1"",""M0HUPCAW/processes/3/solvent/1""]",1978
+M0HUPCEA,HUPCEA,10.1021/ic020375g,hasSolvent,P27e79d360a2,ethanol,removed,relation_corrected_to_source_field,"[""M0HUPCEA/processes/1/solution/1"",""M0HUPCEA/processes/2/washing solution/1"",""M0HUPCEA/processes/3/solvent/1""]",1979
+M0HUSFUX,HUSFUX,10.1021/ic9007813,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0HUSFUX/processes/1/solvent/2""]",1271
+M0HUSGAE,HUSGAE,10.1021/ic9007813,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0HUSGAE/processes/1/solvent/2""]",1272
+M0HUSGEI,HUSGEI,10.1021/ic9007813,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0HUSGEI/processes/1/solvent/2""]",1273
+M0HUTWUQ,HUTWUQ,10.1021/acs.cgd.5b00741,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4716
+M0HUTXAX,HUTXAX,10.1021/acs.cgd.5b00741,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4717
+M0HUTXEB,HUTXEB,10.1021/acs.cgd.5b00741,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4718
+M0HUTXIF,HUTXIF,10.1021/acs.cgd.5b00741,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4719
+M0HUTXOL,HUTXOL,10.1021/acs.cgd.5b00741,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4720
+M0HUTXUR,HUTXUR,10.1021/acs.cgd.5b00741,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4721
+M0HUTYAY,HUTYAY,10.1021/acs.cgd.5b00741,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4722
+M0HUYGAK,HUYGAK,10.1021/ic901066v,hasSolution,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0HUYGAK/processes/1/solution/1""]",3150
+M0IDUKIE,IDUKIE,10.1021/acs.cgd.8b00664,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],3939
+M0IFACAT01,IFACAT01,10.1021/ic0612303,hasSolution,P260fbc8703c,TEA,removed,reagent_excluded_from_medium,[],2928
+M0IJEVIE,IJEVIE,10.1021/acs.cgd.6b00093,hasSolvent,P2ff4842915a,hydrochloric acid,removed,reagent_excluded_from_medium,"[""M0IJEVIE/processes/1/solvent/3""]",3468
+M0IQINAZ,IQINAZ,10.1021/acs.cgd.6b00482,hasSolvent,P2c46208d6c3,"N,N-dimethylacetamide",added,verified_reaction_step_component,"[""M0IQINAZ/processes/1/hasSolvent/1""]",7197
+M0IQIWOU,IQIWOU,10.1021/ic0343307,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0IQIWOU/processes/1/hasSolution/1""]",4855
+M0IQIWOU,IQIWOU,10.1021/ic0343307,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4855
+M0IQIXAH,IQIXAH,10.1021/ic0343307,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0IQIXAH/processes/1/hasSolution/1""]",4857
+M0IQIXAH,IQIXAH,10.1021/ic0343307,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4857
+M0IQUYAU,IQUYAU,10.1021/ic030244v,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0IQUYAU/processes/1/hasSolution/1""]",5386
+M0IQUYAU,IQUYAU,10.1021/ic030244v,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],5386
+M0IRIZEO,IRIZEO,10.1021/om034081u,hasSolution,P21342c61a4a,tetrahydrofuran,removed,relation_corrected_to_source_field,"[""M0IRIZEO/processes/1/solvent/1"",""M0IRIZEO/processes/2/filtration solution/1"",""M0IRIZEO/processes/3/washing solution/1""]",975
+M0IRIZOY,IRIZOY,10.1021/om034081u,hasSolution,P21342c61a4a,tetrahydrofuran,removed,relation_corrected_to_source_field,"[""M0IRIZOY/processes/1/solvent/1"",""M0IRIZOY/processes/2/filtration solution/1"",""M0IRIZOY/processes/3/washing solution/1""]",976
+M0IROROY,IROROY,10.1021/acs.cgd.6b00610,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0IROROY/processes/1/hasSolution/1""]",124
+M0IROROY,IROROY,10.1021/acs.cgd.6b00610,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],124
+M0ISAJOD,ISAJOD,10.1021/acs.cgd.6b00710,hasSolution,P216b785d124,dry methanol,removed,solvent_name_standardized,"[""M0ISAJOD/processes/1/solution/1""]",5620
+M0ISAJOD,ISAJOD,10.1021/acs.cgd.6b00710,hasSolution,P2c2f2485ec0,methanol,added,verified_reaction_step_component,"[""M0ISAJOD/processes/1/hasSolution/1""]",5620
+M0IXEKUS,IXEKUS,10.1021/ic102305v,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0IXEKUS/processes/1/hasSolution/1""]",1906
+M0IXEKUS,IXEKUS,10.1021/ic102305v,hasSolution,P2c2f2485ec0,methanol,added,verified_reaction_step_component,"[""M0IXEKUS/processes/1/hasSolution/1""]",1906
+M0IXELON,IXELON,10.1021/ic102305v,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0IXELON/processes/1/hasSolution/1""]",1905
+M0IXELON,IXELON,10.1021/ic102305v,hasSolution,P2c2f2485ec0,methanol,added,verified_reaction_step_component,"[""M0IXELON/processes/1/hasSolution/1""]",1905
+M0IZEVIU,IZEVIU,10.1021/acs.cgd.6b01364,hasSolvent,P212575ddb2a,butanol (isomer unspecified),added,verified_reaction_step_component,"[""M0IZEVIU/processes/1/hasSolvent/1""]",6997
+M0IZEVIU,IZEVIU,10.1021/acs.cgd.6b01364,hasSolvent,P227ebd85861,BuOH,removed,solvent_name_standardized,"[""M0IZEVIU/processes/1/solvent/1""]",6997
+M0IZEVIU,IZEVIU,10.1021/acs.cgd.6b01364,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0IZEVIU/processes/1/solvent/2""]",6997
+M0IZEVOA,IZEVOA,10.1021/acs.cgd.6b01364,hasSolvent,P212575ddb2a,butanol (isomer unspecified),added,verified_reaction_step_component,"[""M0IZEVOA/processes/1/hasSolvent/1""]",6996
+M0IZEVOA,IZEVOA,10.1021/acs.cgd.6b01364,hasSolvent,P227ebd85861,BuOH,removed,solvent_name_standardized,"[""M0IZEVOA/processes/1/solvent/1""]",6996
+M0IZEVOA,IZEVOA,10.1021/acs.cgd.6b01364,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0IZEVOA/processes/1/solvent/2""]",6996
+M0JACNUZ,JACNUZ,10.1021/acs.cgd.5b01391,hasSolvent,P223925ce577,perchloric acid,removed,reagent_excluded_from_medium,"[""M0JACNUZ/processes/1/solvent/1""]",7349
+M0JEJKEP,JEJKEP,10.1021/cg050382q,hasSolvent,P229e4f6841e,absolute ethanol,removed,solvent_name_standardized,"[""M0JEJKEP/processes/1/solvent/2""]",6032
+M0JEJKEP,JEJKEP,10.1021/cg050382q,hasSolvent,P27e79d360a2,ethanol,added,verified_reaction_step_component,"[""M0JEJKEP/processes/1/hasSolvent/1""]",6032
+M0JEJKIT,JEJKIT,10.1021/cg050382q,hasSolvent,P229e4f6841e,absolute ethanol,removed,solvent_name_standardized,"[""M0JEJKIT/processes/1/solvent/2""]",6034
+M0JEJKIT,JEJKIT,10.1021/cg050382q,hasSolvent,P27e79d360a2,ethanol,added,verified_reaction_step_component,"[""M0JEJKIT/processes/1/hasSolvent/1""]",6034
+M0JEMNAR,JEMNAR,10.1021/cg050382q,hasSolvent,P27e79d360a2,ethanol,added,verified_reaction_step_component,"[""M0JEMNAR/processes/1/hasSolvent/1""]",6033
+M0JEMNAR,JEMNAR,10.1021/cg050382q,hasSolvent,P285adf79677,alcohol,removed,no_matching_reaction_medium_in_source_steps,[],6033
+M0JETQOP,JETQOP,10.1021/ic0617341,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0JETQOP/processes/1/solvent/1""]",618
+M0JEVCUJ,JEVCUJ,10.1021/cg060512a,hasSolution,P2c2f2485ec0,methanol,added,verified_reaction_step_component,"[""M0JEVCUJ/processes/1/hasSolution/1""]",8200
+M0JEWZOD,JEWZOD,10.1021/acsomega.7b01964,hasSolution,P2c2f2485ec0,methanol,added,verified_reaction_step_component,"[""M0JEWZOD/processes/1/hasSolution/1""]",3828
+M0JIWBUN,JIWBUN,10.1021/ic701440x,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0JIWBUN/processes/1/hasSolution/1""]",3631
+M0JOCPIB,JOCPIB,10.1021/ja078074z,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0JOCPIB/processes/1/solution/1""]",3016
+M0KAQXIJ,KAQXIJ,10.1021/ic990843v,hasSolvent,P2f2bef3ae2f,"N,N-dimethylformamide",removed,source_roles=crystallization_after_reaction,"[""M0KAQXIJ/processes/2/solvent/1""]",842
+M0KAWNED,KAWNED,10.1021/ic201589p,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0KAWNED/processes/1/hasSolution/1""]",1484
+M0KAWNED,KAWNED,10.1021/ic201589p,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1484
+M0KAWNIH,KAWNIH,10.1021/ic201589p,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0KAWNIH/processes/1/hasSolution/1""]",1476
+M0KAWNIH,KAWNIH,10.1021/ic201589p,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1476
+M0KAWNON,KAWNON,10.1021/ic201589p,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0KAWNON/processes/1/hasSolution/1""]",1477
+M0KAWNON,KAWNON,10.1021/ic201589p,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1477
+M0KAWNUT,KAWNUT,10.1021/ic201589p,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0KAWNUT/processes/1/hasSolution/1""]",1478
+M0KAWNUT,KAWNUT,10.1021/ic201589p,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1478
+M0KAWPAB,KAWPAB,10.1021/ic201589p,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0KAWPAB/processes/1/hasSolution/1""]",1479
+M0KAWPAB,KAWPAB,10.1021/ic201589p,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1479
+M0KAWPEF,KAWPEF,10.1021/ic201589p,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0KAWPEF/processes/1/hasSolution/1""]",1480
+M0KAWPEF,KAWPEF,10.1021/ic201589p,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1480
+M0KAWPIJ,KAWPIJ,10.1021/ic201589p,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0KAWPIJ/processes/1/hasSolution/1""]",1481
+M0KAWPIJ,KAWPIJ,10.1021/ic201589p,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1481
+M0KAWPOP,KAWPOP,10.1021/ic201589p,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0KAWPOP/processes/1/hasSolution/1""]",1482
+M0KAWPOP,KAWPOP,10.1021/ic201589p,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1482
+M0KAWPUV,KAWPUV,10.1021/ic201589p,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0KAWPUV/processes/1/hasSolution/1""]",1483
+M0KAWPUV,KAWPUV,10.1021/ic201589p,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1483
+M0KEBKEJ,KEBKEJ,10.1021/cg300330p,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0KEBKEJ/processes/1/solution/2""]",3137
+M0KEBKIN,KEBKIN,10.1021/cg300330p,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0KEBKIN/processes/1/solution/2""]",3138
+M0KEBKOT,KEBKOT,10.1021/cg300330p,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0KEBKOT/processes/1/solution/2""]",3139
+M0KEBKUZ,KEBKUZ,10.1021/cg300330p,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0KEBKUZ/processes/1/solution/2""]",3140
+M0KEGQOC,KEGQOC,10.1021/ic981093c,hasSolution,P2c49aa1b4dd,acetonitrile,added,verified_reaction_step_component,"[""M0KEGQOC/processes/1/hasSolution/1""]",5440
+M0KEGQOC,KEGQOC,10.1021/ic981093c,hasSolution,P2e2f0d7b4fa,dry acetonitrile,removed,solvent_name_standardized,"[""M0KEGQOC/processes/1/solution/1""]",5440
+M0KETHEY01,KETHEY01,10.1021/cg400486q,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0KETHEY01/processes/1/solvent/3""]",6898
+M0KEWZAP,KEWZAP,10.1021/cg301224z,hasSolution,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0KEWZAP/processes/1/solution/3""]",8653
+M0KEWZOD,KEWZOD,10.1021/cg301224z,hasSolution,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0KEWZOD/processes/1/solution/3""]",8650
+M0KIDYOM,KIDYOM,10.1021/cg060619y,hasSolvent,P2dfcfa802b4,diethyl ether,removed,source_roles=crystallization_after_reaction,"[""M0KIDYOM/processes/5/solvent/1""]",6343
+M0KIDZED,KIDZED,10.1021/cg060619y,hasSolution,P2c49aa1b4dd,acetonitrile,removed,source_roles=crystallization_after_reaction,"[""M0KIDZED/processes/5/solution/1""]",6341
+M0KIDZED,KIDZED,10.1021/cg060619y,hasSolvent,P2dfcfa802b4,diethyl ether,removed,source_roles=crystallization_after_reaction,"[""M0KIDZED/processes/5/solvent/1""]",6341
+M0KIDZIH,KIDZIH,10.1021/cg060619y,hasSolution,P2c49aa1b4dd,acetonitrile,removed,source_roles=crystallization_after_reaction,"[""M0KIDZIH/processes/5/solution/1""]",6342
+M0KIDZIH,KIDZIH,10.1021/cg060619y,hasSolvent,P2dfcfa802b4,diethyl ether,removed,source_roles=crystallization_after_reaction,"[""M0KIDZIH/processes/5/solvent/1""]",6342
+M0KIMXOV,KIMXOV,10.1021/cg3018387,hasSolvent,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0KIMXOV/processes/1/solvent/2""]",8619
+M0KIMYAI,KIMYAI,10.1021/cg3018387,hasSolvent,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0KIMYAI/processes/1/solvent/2""]",8621
+M0KIMYEM,KIMYEM,10.1021/cg3018387,hasSolvent,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0KIMYEM/processes/1/solvent/2""]",8622
+M0KIMYIQ,KIMYIQ,10.1021/cg3018387,hasSolvent,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0KIMYIQ/processes/1/solvent/2""]",8623
+M0KIMYOW,KIMYOW,10.1021/cg3018387,hasSolvent,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0KIMYOW/processes/1/solvent/2""]",8624
+M0KODSUT,KODSUT,10.1021/ic500306y,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],8484
+M0KOMHEB,KOMHEB,10.1021/ic403080n,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0KOMHEB/processes/1/solution/2""]",2645
+M0KOMHIF,KOMHIF,10.1021/ic403080n,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0KOMHIF/processes/1/solution/2""]",2646
+M0KOMHOL,KOMHOL,10.1021/ic403080n,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0KOMHOL/processes/1/solution/2""]",2647
+M0KOMHUR,KOMHUR,10.1021/ic403080n,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0KOMHUR/processes/1/solution/2""]",2648
+M0KOMJAZ,KOMJAZ,10.1021/ic403080n,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0KOMJAZ/processes/1/solution/2""]",2649
+M0LARXUA,LARXUA,10.1021/acs.cgd.7b00188,hasSolution,P2ff4842915a,hydrochloric acid,removed,reagent_excluded_from_medium,"[""M0LARXUA/processes/1/solution/1""]",8322
+M0LAZRUB,LAZRUB,10.1021/cg300434k,hasSolvent,P212575ddb2a,butanol (isomer unspecified),added,verified_reaction_step_component,"[""M0LAZRUB/processes/1/hasSolvent/1""]",3603
+M0LAZRUB,LAZRUB,10.1021/cg300434k,hasSolvent,P227ebd85861,BuOH,removed,solvent_name_standardized,"[""M0LAZRUB/processes/1/solvent/1""]",3603
+M0LELCUB01,LELCUB01,10.1021/ja075408b,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0LELCUB01/processes/1/solution/1""]",7118
+M0LIFHAL,LIFHAL,10.1021/cg301612g,hasSolvent,P2c52c5f3cb5,hydrofluoric acid,removed,reagent_excluded_from_medium,"[""M0LIFHAL/processes/1/solvent/1""]",5959
+M0LIHJUJ,LIHJUJ,10.1021/cg301612g,hasSolvent,P2c52c5f3cb5,hydrofluoric acid,removed,reagent_excluded_from_medium,"[""M0LIHJUJ/processes/1/solvent/1""]",5958
+M0LINNUS,LINNUS,10.1021/ic070147s,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0LINNUS/processes/1/solution/1""]",1313
+M0LINPUU,LINPUU,10.1021/ic070147s,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0LINPUU/processes/1/solution/1""]",1317
+M0LIQFEY,LIQFEY,10.1021/cg301224z,hasSolution,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0LIQFEY/processes/1/solution/3""]",8651
+M0LIQFIC,LIQFIC,10.1021/cg301224z,hasSolution,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0LIQFIC/processes/1/solution/3""]",8654
+M0LIWWIY,LIWWIY,10.1021/cg700736v,hasSolvent,P27e79d360a2,ethanol,removed,source_roles=crystallization_after_reaction,"[""M0LIWWIY/processes/2/solvent/1""]",4759
+M0LIWWUK,LIWWUK,10.1021/cg700736v,hasSolvent,P2dfcfa802b4,diethyl ether,removed,source_roles=crystallization_after_reaction,"[""M0LIWWUK/processes/2/solvent/1""]",4761
+M0LIWXAR,LIWXAR,10.1021/cg700736v,hasSolvent,P2dfcfa802b4,diethyl ether,removed,source_roles=crystallization_after_reaction,"[""M0LIWXAR/processes/3/solvent/1""]",4762
+M0LOQZIB,LOQZIB,10.1021/ic8011519,hasSolvent,P216b785d124,dry methanol,removed,solvent_name_standardized,"[""M0LOQZIB/processes/1/solution/1"",""M0LOQZIB/processes/1/solution/2"",""M0LOQZIB/processes/1/solution/3"",""M0LOQZIB/processes/3/solvent/1"",""M0LOQZIB/processes/4/solvent/1""]",6921
+M0LOQZIB,LOQZIB,10.1021/ic8011519,hasSolvent,P2c2f2485ec0,methanol,removed,relation_corrected_to_source_field,"[""M0LOQZIB/processes/1/solution/1"",""M0LOQZIB/processes/1/solution/2"",""M0LOQZIB/processes/1/solution/3"",""M0LOQZIB/processes/3/solvent/1"",""M0LOQZIB/processes/4/solvent/1""]",6921
+M0LULGAB,LULGAB,10.1021/ic9004533,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0LULGAB/processes/1/solvent/2""]",3750
+M0LULGEF,LULGEF,10.1021/ic9004533,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0LULGEF/processes/1/solvent/2""]",3751
+M0LULGIJ,LULGIJ,10.1021/ic9004533,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0LULGIJ/processes/1/solvent/2""]",3752
+M0LUQHAG,LUQHAG,10.1021/ic020461g,hasSolvent,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],5160
+M0MAHFOT,MAHFOT,10.1021/acs.cgd.5b01178,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0MAHFOT/processes/1/solution/2""]",3896
+M0MARFEQ,MARFEQ,10.1021/ic990905h,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0MARFEQ/processes/1/hasSolution/1""]",4448
+M0MARFEQ,MARFEQ,10.1021/ic990905h,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4448
+M0MAWPOS,MAWPOS,10.1021/acs.cgd.7b00251,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0MAWPOS/processes/1/hasSolution/1""]",7744
+M0MAWPOS,MAWPOS,10.1021/acs.cgd.7b00251,hasSolution,P26ca1e37bad,isoniazid,removed,no_matching_reaction_medium_in_source_steps,[],7744
+M0MAWPOS,MAWPOS,10.1021/acs.cgd.7b00251,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],7744
+M0MAWPUY,MAWPUY,10.1021/acs.cgd.7b00251,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0MAWPUY/processes/1/hasSolution/1""]",7746
+M0MAWPUY,MAWPUY,10.1021/acs.cgd.7b00251,hasSolution,P26ca1e37bad,isoniazid,removed,no_matching_reaction_medium_in_source_steps,[],7746
+M0MAWPUY,MAWPUY,10.1021/acs.cgd.7b00251,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],7746
+M0MAWQEJ,MAWQEJ,10.1021/acs.cgd.7b00251,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0MAWQEJ/processes/1/hasSolution/1""]",7745
+M0MAWQEJ,MAWQEJ,10.1021/acs.cgd.7b00251,hasSolution,P26ca1e37bad,isoniazid,removed,no_matching_reaction_medium_in_source_steps,[],7745
+M0MAWQEJ,MAWQEJ,10.1021/acs.cgd.7b00251,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],7745
+M0MAYKOO,MAYKOO,10.1021/ic300950h,hasSolvent,P228d36fa7e2,"1,4-dioxane",added,verified_reaction_step_component,"[""M0MAYKOO/processes/1/hasSolvent/1""]",4928
+M0MAYKOO,MAYKOO,10.1021/ic300950h,hasSolvent,P2b525a21c56,dioxane,removed,solvent_name_standardized,"[""M0MAYKOO/processes/1/solvent/2""]",4928
+M0MIDXAZ,MIDXAZ,10.1021/cg060944l,hasSolvent,P2c49aa1b4dd,acetonitrile,removed,source_roles=crystallization_after_reaction,"[""M0MIDXAZ/processes/2/solvent/1""]",3680
+M0MIDXAZ,MIDXAZ,10.1021/cg060944l,hasSolvent,P2dfcfa802b4,diethyl ether,removed,source_roles=crystallization_after_reaction,"[""M0MIDXAZ/processes/2/solvent/1""]",3680
+M0MIDXED,MIDXED,10.1021/cg060944l,hasSolvent,P2c49aa1b4dd,acetonitrile,removed,source_roles=crystallization_after_reaction,"[""M0MIDXED/processes/3/solvent/1""]",3679
+M0MIDXED,MIDXED,10.1021/cg060944l,hasSolvent,P2dfcfa802b4,diethyl ether,removed,source_roles=crystallization_after_reaction,"[""M0MIDXED/processes/3/solvent/1""]",3679
+M0MIKBEP,MIKBEP,10.1021/ic400247q,hasSolution,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0MIKBEP/processes/1/solution/3""]",1755
+M0MITSEO,MITSEO,10.1021/cg070604f,hasSolution,P260fbc8703c,TEA,removed,reagent_excluded_from_medium,[],6355
+M0MITSIS,MITSIS,10.1021/cg070604f,hasSolution,P260fbc8703c,TEA,removed,reagent_excluded_from_medium,[],6356
+M0MITSOY,MITSOY,10.1021/cg070604f,hasSolution,P28720ffd547,TPA,removed,no_matching_reaction_medium_in_source_steps,[],6357
+M0MITSUE,MITSUE,10.1021/cg070604f,hasSolution,P28720ffd547,TPA,removed,no_matching_reaction_medium_in_source_steps,[],6358
+M0MITTAL,MITTAL,10.1021/cg070604f,hasSolution,P2e5741aaf4c,TBA,removed,no_matching_reaction_medium_in_source_steps,[],6359
+M0MIYGUX,MIYGUX,10.1021/ja075408b,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0MIYGUX/processes/1/solvent/1""]",7116
+M0MIYHAE,MIYHAE,10.1021/ja075408b,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0MIYHAE/processes/1/solution/1""]",7117
+M0MOTMAK,MOTMAK,10.1021/cg701173x,hasSolvent,P2f2bef3ae2f,"N,N-dimethylformamide",added,verified_reaction_step_component,"[""M0MOTMAK/processes/1/hasSolvent/1""]",6156
+M0MUDCOD,MUDCOD,10.1021/ic010585d,hasSolution,P212575ddb2a,butanol (isomer unspecified),added,verified_reaction_step_component,"[""M0MUDCOD/processes/1/hasSolution/1""]",2264
+M0MUDCOD,MUDCOD,10.1021/ic010585d,hasSolution,P227ebd85861,BuOH,removed,solvent_name_standardized,"[""M0MUDCOD/processes/1/solution/1"",""M0MUDCOD/processes/2/washing solution/1""]",2264
+M0MUPMEQ,MUPMEQ,10.1021/cg901438x,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0MUPMEQ/processes/1/hasSolution/1""]",8139
+M0MUPMIU,MUPMIU,10.1021/cg901438x,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0MUPMIU/processes/1/hasSolution/1""]",8140
+M0MUTJIU,MUTJIU,10.1021/ic025931l,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0MUTJIU/processes/1/solution/2""]",662
+M0MUZCAM,MUZCAM,10.1021/cg8012014,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0MUZCAM/processes/1/hasSolution/1""]",8757
+M0MUZCAM,MUZCAM,10.1021/cg8012014,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],8757
+M0MUZQUU,MUZQUU,10.1021/cg100060p,hasSolvent,P2c2f2485ec0,methanol,removed,relation_corrected_to_source_field,"[""M0MUZQUU/processes/1/solution/1"",""M0MUZQUU/processes/2/solvent/1""]",4098
+M0MUZREF,MUZREF,10.1021/cg100060p,hasSolvent,P2c2f2485ec0,methanol,removed,relation_corrected_to_source_field,"[""M0MUZREF/processes/1/solution/1"",""M0MUZREF/processes/2/solvent/1""]",4099
+M0MUZRIJ,MUZRIJ,10.1021/cg100060p,hasSolvent,P2c2f2485ec0,methanol,removed,relation_corrected_to_source_field,"[""M0MUZRIJ/processes/1/solution/1"",""M0MUZRIJ/processes/2/solvent/1""]",4100
+M0NAMNUM,NAMNUM,10.1021/ic201622p,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0NAMNUM/processes/1/hasSolution/1""]",3843
+M0NAMNUM,NAMNUM,10.1021/ic201622p,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],3843
+M0NEGVEB,NEGVEB,10.1021/ja0605772,hasSolvent,P21342c61a4a,tetrahydrofuran,removed,relation_corrected_to_source_field,"[""M0NEGVEB/processes/1/solution/1"",""M0NEGVEB/processes/2/solvent/1""]",461
+M0NEMZIR,NEMZIR,10.1021/acs.cgd.7b01430,hasSolvent,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0NEMZIR/processes/1/solvent/1""]",51
+M0NERLOL,NERLOL,10.1021/ic0104712,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0NERLOL/processes/1/hasSolution/1""]",7381
+M0NERLOL,NERLOL,10.1021/ic0104712,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],7381
+M0NINHIB,NINHIB,10.1021/ic0105765,hasSolvent,P2c49aa1b4dd,acetonitrile,removed,source_roles=crystallization_after_reaction,"[""M0NINHIB/processes/2/solvent/1""]",8710
+M0NINHIB,NINHIB,10.1021/ic0105765,hasSolvent,P2dfcfa802b4,diethyl ether,removed,source_roles=crystallization_after_reaction,"[""M0NINHIB/processes/2/solvent/1""]",8710
+M0NINLAX,NINLAX,10.1021/ic0105765,hasSolvent,P2c49aa1b4dd,acetonitrile,removed,source_roles=crystallization_after_reaction,"[""M0NINLAX/processes/2/solvent/1""]",8711
+M0NINLAX,NINLAX,10.1021/ic0105765,hasSolvent,P2dfcfa802b4,diethyl ether,removed,source_roles=crystallization_after_reaction,"[""M0NINLAX/processes/2/solvent/1""]",8711
+M0NIRCAT,NIRCAT,10.1021/cg060666q,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0NIRCAT/processes/2/solvent/1""]",6949
+M0NIRCOH,NIRCOH,10.1021/cg060666q,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0NIRCOH/processes/2/solvent/1""]",6947
+M0NIRDAU,NIRDAU,10.1021/cg060666q,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0NIRDAU/processes/2/solvent/1""]",6951
+M0NITJAD,NITJAD,10.1021/om401059x,hasSolvent,P2b4ec7e0a6c,toluene,removed,relation_corrected_to_source_field,"[""M0NITJAD/processes/1/solution/2"",""M0NITJAD/processes/2/solvent/1""]",1121
+M0NONQAJ,NONQAJ,10.1021/ic801124z,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0NONQAJ/processes/1/solution/2""]",8242
+M0NUYTOR01,NUYTOR01,10.1021/acs.inorgchem.7b03016,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0NUYTOR01/processes/2/solvent/1""]",3596
+M0OBEKIQ,OBEKIQ,10.1021/ic0495517,hasSolution,P27e79d360a2,ethanol,added,verified_reaction_step_component,"[""M0OBEKIQ/processes/1/hasSolution/1""]",3587
+M0OBEKIQ,OBEKIQ,10.1021/ic0495517,hasSolution,P2a3e6135562,anhydrous ethanol,removed,solvent_name_standardized,"[""M0OBEKIQ/processes/1/solution/1""]",3587
+M0OFIWAC,OFIWAC,10.1021/cg701049n,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0OFIWAC/processes/1/hasSolution/1"",""M0OFIWAC/processes/5/hasSolution/1""]",6831
+M0OFIWAC,OFIWAC,10.1021/cg701049n,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6831
+M0OKEXOS,OKEXOS,10.1021/cg100742c,hasSolvent,P26ba169952f,dimethyl sulfoxide,removed,source_roles=crystallization_after_reaction,"[""M0OKEXOS/processes/2/solvent/1""]",3027
+M0OKEXOS,OKEXOS,10.1021/cg100742c,hasSolvent,P27e79d360a2,ethanol,removed,relation_corrected_to_source_field,"[""M0OKEXOS/processes/1/solution/1"",""M0OKEXOS/processes/2/solvent/1"",""M0OKEXOS/processes_1/1/solution/2""]",3027
+M0OLUWUP,OLUWUP,10.1021/acs.cgd.6b00115,hasSolvent,P2dfcfa802b4,diethyl ether,removed,source_roles=crystallization_after_reaction|post_treatment_field,"[""M0OLUWUP/processes/2/solvent/1"",""M0OLUWUP/processes/4/washing solution/1""]",5674
+M0OMABEL,OMABEL,10.1021/acs.cgd.6b00115,hasSolvent,P2dfcfa802b4,diethyl ether,removed,source_roles=crystallization_after_reaction|post_treatment_field,"[""M0OMABEL/processes/2/solvent/1"",""M0OMABEL/processes/4/washing solution/1""]",5676
+M0OMAQUQ,OMAQUQ,10.1021/acs.cgd.6b00115,hasSolvent,P203037f9dd6,pyridine,removed,source_roles=crystallization_after_reaction,"[""M0OMAQUQ/processes/2/solvent/1""]",5672
+M0OMAQUQ,OMAQUQ,10.1021/acs.cgd.6b00115,hasSolvent,P2dfcfa802b4,diethyl ether,removed,source_roles=crystallization_after_reaction|post_treatment_field,"[""M0OMAQUQ/processes/2/solvent/2"",""M0OMAQUQ/processes/4/washing solution/1""]",5672
+M0OMARAX,OMARAX,10.1021/acs.cgd.6b00115,hasSolvent,P203037f9dd6,pyridine,removed,source_roles=crystallization_after_reaction,"[""M0OMARAX/processes/2/solvent/1""]",5673
+M0OMARAX,OMARAX,10.1021/acs.cgd.6b00115,hasSolvent,P2dfcfa802b4,diethyl ether,removed,source_roles=crystallization_after_reaction|post_treatment_field,"[""M0OMARAX/processes/2/solvent/2"",""M0OMARAX/processes/4/washing solution/1""]",5673
+M0OMAREB,OMAREB,10.1021/acs.cgd.6b00115,hasSolvent,P2dfcfa802b4,diethyl ether,removed,source_roles=crystallization_after_reaction|post_treatment_field,"[""M0OMAREB/processes/2/solvent/1"",""M0OMAREB/processes/4/washing solution/1""]",5675
+M0OSAQIJ,OSAQIJ,10.1021/ic1022714,hasSolution,P2450657b4f9,triethylamine,removed,dual_role_or_context_not_established,"[""M0OSAQIJ/processes/1/solution/3""]",7952
+M0OSEYAN,OSEYAN,10.1021/cg101519b,hasSolvent,P26ba169952f,dimethyl sulfoxide,removed,source_roles=additional_route_unassigned|crystallization_after_reaction,"[""M0OSEYAN/processes/5/solvent/1"",""M0OSEYAN/processes_1/5/solvent/1"",""M0OSEYAN/processes_2/5/solvent/1""]",303
+M0OSEYAN,OSEYAN,10.1021/cg101519b,hasSolvent,P27e79d360a2,ethanol,removed,relation_corrected_to_source_field,"[""M0OSEYAN/processes/1/solution/1"",""M0OSEYAN/processes/3/washing solution/1"",""M0OSEYAN/processes/5/solvent/1"",""M0OSEYAN/processes_1/1/solution/1"",""M0OSEYAN/processes_1/3/washing solution/1"",""M0OSEYAN/processes_1/5/solvent/1"",""M0OSEYAN/processes_2/1/solution/1"",""M0OSEYAN/processes_2/3/washing solution/1"",""M0OSEYAN/processes_2/5/solvent/1""]",303
+M0OSIWIX,OSIWIX,10.1021/cg101435b,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0OSIWIX/processes/1/solution/1""]",6709
+M0OSIWOD,OSIWOD,10.1021/cg101435b,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0OSIWOD/processes/1/solution/1""]",6710
+M0OSIWUJ,OSIWUJ,10.1021/cg101435b,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0OSIWUJ/processes/1/solution/1""]",6711
+M0OSIXOE,OSIXOE,10.1021/cg101435b,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0OSIXOE/processes/1/solution/1""]",6712
+M0OVUZIP,OVUZIP,10.1021/cg2002749,hasSolvent,P260f616b376,dichloromethane,removed,source_roles=post_treatment,"[""M0OVUZIP/processes/4/solvent/1""]",6833
+M0OVUZIP,OVUZIP,10.1021/cg2002749,hasSolvent,P280084394f7,"1,3-dibromopropane",removed,source_roles=post_treatment,"[""M0OVUZIP/processes/4/solvent/1""]",6833
+M0OVUZOV,OVUZOV,10.1021/cg2002749,hasSolvent,P260f616b376,dichloromethane,removed,source_roles=post_treatment,"[""M0OVUZOV/processes/4/solvent/1""]",6834
+M0OVUZOV,OVUZOV,10.1021/cg2002749,hasSolvent,P280084394f7,"1,3-dibromopropane",removed,source_roles=post_treatment,"[""M0OVUZOV/processes/4/solvent/1""]",6834
+M0OVUZUB,OVUZUB,10.1021/cg2002749,hasSolvent,P260f616b376,dichloromethane,removed,source_roles=post_treatment,"[""M0OVUZUB/processes/2/solvent/1""]",6835
+M0OVUZUB,OVUZUB,10.1021/cg2002749,hasSolvent,P280084394f7,"1,3-dibromopropane",removed,source_roles=post_treatment,"[""M0OVUZUB/processes/2/solvent/1""]",6835
+M0OWABEU,OWABEU,10.1021/cg2002749,hasSolvent,P260f616b376,dichloromethane,removed,source_roles=post_treatment,"[""M0OWABEU/processes/2/solvent/1""]",6836
+M0OWABEU,OWABEU,10.1021/cg2002749,hasSolvent,P280084394f7,"1,3-dibromopropane",removed,source_roles=post_treatment,"[""M0OWABEU/processes/2/solvent/1""]",6836
+M0OWABOE,OWABOE,10.1021/cg2002749,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0OWABOE/processes/1/hasSolution/1""]",6838
+M0OWABOE,OWABOE,10.1021/cg2002749,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6838
+M0OWABUK,OWABUK,10.1021/cg2002749,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0OWABUK/processes/1/hasSolution/1""]",6839
+M0OWABUK,OWABUK,10.1021/cg2002749,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6839
+M0PALZEJ,PALZEJ,10.1021/cg2008182,hasSolution,P2450657b4f9,triethylamine,removed,dual_role_or_context_not_established,"[""M0PALZEJ/processes/1/solution/3""]",7500
+M0PAZTEQ,PAZTEQ,10.1021/cg050293d,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0PAZTEQ/processes/2/solvent/1""]",8571
+M0PEWXOH,PEWXOH,10.1021/acs.cgd.7b01453,hasSolution,P2c46208d6c3,"N,N-dimethylacetamide",added,verified_reaction_step_component,"[""M0PEWXOH/processes/1/hasSolution/1""]",5525
+M0PEWXOH,PEWXOH,10.1021/acs.cgd.7b01453,hasSolution,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0PEWXOH/processes/1/solution/2""]",5525
+M0PEWXUN,PEWXUN,10.1021/acs.cgd.7b01453,hasSolution,P2c46208d6c3,"N,N-dimethylacetamide",added,verified_reaction_step_component,"[""M0PEWXUN/processes/1/hasSolution/1""]",5526
+M0PEZLIS,PEZLIS,10.1021/acs.cgd.7b01523,hasSolvent,P2c2f2485ec0,methanol,removed,source_roles=crystallization_after_reaction,"[""M0PEZLIS/processes/2/solvent/1""]",1634
+M0PIGHAR,PIGHAR,10.1021/acs.cgd.8b00714,hasSolvent,P2c2f2485ec0,methanol,removed,source_roles=crystallization_after_reaction,"[""M0PIGHAR/processes/4/solvent/1""]",2817
+M0PIKXIR,PIKXIR,10.1021/ic070260i,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0PIKXIR/processes/1/solution/2""]",7655
+M0PIZHOW,PIZHOW,10.1021/ic7014513,hasSolution,P263298e97e1,acetic acid,removed,dual_role_or_context_not_established,"[""M0PIZHOW/processes/1/solution/2""]",6295
+M0PIZHUC,PIZHUC,10.1021/ic7014513,hasSolution,P263298e97e1,acetic acid,removed,dual_role_or_context_not_established,"[""M0PIZHUC/processes/1/solution/2""]",6296
+M0POKHON,POKHON,10.1021/cg8004568,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0POKHON/processes/1/solution/1""]",3484
+M0POKHUT,POKHUT,10.1021/cg8004568,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0POKHUT/processes/1/solution/1""]",3485
+M0POZTUV,POZTUV,10.1021/ic5026813,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0POZTUV/processes/1/solution/2""]",514
+M0POZVEH,POZVEH,10.1021/ic5026813,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0POZVEH/processes/1/solution/2""]",515
+M0PUPPUM,PUPPUM,10.1021/cg900934u,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0PUPPUM/processes/1/solution/1""]",8102
+M0PUPQEX,PUPQEX,10.1021/cg900934u,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0PUPQEX/processes/1/solution/1""]",8104
+M0PUPQUN,PUPQUN,10.1021/cg900934u,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0PUPQUN/processes/1/solution/1""]",8107
+M0PUVLAV,PUVLAV,10.1021/acs.cgd.5b01084,hasSolution,P21342c61a4a,tetrahydrofuran,added,verified_reaction_step_component,"[""M0PUVLAV/processes/1/hasSolution/1""]",8002
+M0PUVLAV,PUVLAV,10.1021/acs.cgd.5b01084,hasSolution,P28d1e59aabd,dry tetrahydrofuran,removed,solvent_name_standardized,"[""M0PUVLAV/processes/1/solution/1""]",8002
+M0QANSIJ,QANSIJ,10.1021/ic201571n,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0QANSIJ/processes/1/solvent/2""]",150
+M0QANYAH,QANYAH,10.1021/ic201795b,hasSolution,P29c2a491394,deoxygenized diethyl ether,removed,solvent_name_standardized,"[""M0QANYAH/processes/1/solution/2""]",1148
+M0QANYAH,QANYAH,10.1021/ic201795b,hasSolution,P2dfcfa802b4,diethyl ether,added,verified_reaction_step_component,"[""M0QANYAH/processes/1/hasSolution/1""]",1148
+M0QANYIP,QANYIP,10.1021/ic201795b,hasSolution,P29c2a491394,deoxygenized diethyl ether,removed,solvent_name_standardized,"[""M0QANYIP/processes/1/solution/1""]",1150
+M0QANYIP,QANYIP,10.1021/ic201795b,hasSolution,P2dfcfa802b4,diethyl ether,added,verified_reaction_step_component,"[""M0QANYIP/processes/1/hasSolution/1""]",1150
+M0QAPMID,QAPMID,10.1021/ic9904790,hasSolvent,P21342c61a4a,tetrahydrofuran,removed,relation_corrected_to_source_field,"[""M0QAPMID/processes/1/solution/1"",""M0QAPMID/processes/3/recrystallization solvent/1""]",1660
+M0QAPMID,QAPMID,10.1021/ic9904790,hasSolvent,P26420f32505,hexane,removed,source_roles=post_treatment_field,"[""M0QAPMID/processes/3/recrystallization solvent/1""]",1660
+M0QAPPED,QAPPED,10.1021/cg049801u,hasSolution,P27e79d360a2,ethanol,added,verified_reaction_step_component,"[""M0QAPPED/processes/1/hasSolution/1""]",4142
+M0QAPPED,QAPPED,10.1021/cg049801u,hasSolution,P2a3e6135562,anhydrous ethanol,removed,solvent_name_standardized,"[""M0QAPPED/processes/1/solution/1""]",4142
+M0QASBOC,QASBOC,10.1021/cg050040k,hasSolution,P2f7579bc143,sulfuric acid,removed,reagent_excluded_from_medium,"[""M0QASBOC/processes/1/solution/1""]",1605
+M0QAXBIB,QAXBIB,10.1021/cm050739d,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0QAXBIB/processes/1/solution/1"",""M0QAXBIB/processes/1/solution/2""]",7833
+M0QAYLIL,QAYLIL,10.1021/ic0006549,hasSolvent,P21342c61a4a,tetrahydrofuran,removed,relation_corrected_to_source_field,"[""M0QAYLIL/processes/1/solution/1"",""M0QAYLIL/processes/1/solution/2"",""M0QAYLIL/processes/3/solvent/1""]",874
+M0QEWCON,QEWCON,10.1021/acs.cgd.7b01769,hasSolvent,P27e79d360a2,ethanol,removed,relation_corrected_to_source_field,"[""M0QEWCON/processes/1/solution/1"",""M0QEWCON/processes/2/solvent/1""]",3889
+M0QEWCON,QEWCON,10.1021/acs.cgd.7b01769,hasSolvent,P2c49aa1b4dd,acetonitrile,removed,relation_corrected_to_source_field,"[""M0QEWCON/processes/1/solution/1"",""M0QEWCON/processes/2/solvent/1""]",3889
+M0QIMFAW,QIMFAW,10.1021/acs.inorgchem.8b02312,hasSolution,P21a49996b67,NMA,removed,no_matching_reaction_medium_in_source_steps,[],3503
+M0QIYPUK,QIYPUK,10.1021/cg7010925,hasSolution,P26ad9b424ac,europium(iii) nitrate hexahydrate,removed,no_matching_reaction_medium_in_source_steps,[],7287
+M0QIYPUK,QIYPUK,10.1021/cg7010925,hasSolution,P2be5d1fbd0f,tricarballylic acid,removed,no_matching_reaction_medium_in_source_steps,[],7287
+M0QIYSAT,QIYSAT,10.1021/cg7010666,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0QIYSAT/processes/1/hasSolution/1""]",6923
+M0QIYSAT,QIYSAT,10.1021/cg7010666,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6923
+M0QOBXUD,QOBXUD,10.1021/acs.inorgchem.9b00113,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0QOBXUD/processes/1/solvent/2""]",3142
+M0QOFMUU,QOFMUU,10.1021/cg7010666,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0QOFMUU/processes/1/hasSolution/1""]",6924
+M0QOFMUU,QOFMUU,10.1021/cg7010666,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6924
+M0QOWBEK,QOWBEK,10.1021/cg800710q,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0QOWBEK/processes/1/solution/1""]",1206
+M0QOWBIO,QOWBIO,10.1021/cg800710q,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0QOWBIO/processes/1/solution/1""]",1207
+M0QOWFUE,QOWFUE,10.1021/cg801256h,hasSolvent,P26420f32505,hexane,removed,no_matching_reaction_medium_in_source_steps,[],1124
+M0QOWFUE,QOWFUE,10.1021/cg801256h,hasSolvent,P2b563a5b9dc,hexanes,added,verified_reaction_step_component,"[""M0QOWFUE/processes/2/hasSolvent/1""]",1124
+M0QOWGEP,QOWGEP,10.1021/cg801256h,hasSolvent,P26420f32505,hexane,removed,no_matching_reaction_medium_in_source_steps,[],1126
+M0QOWGEP,QOWGEP,10.1021/cg801256h,hasSolvent,P2b563a5b9dc,hexanes,added,verified_reaction_step_component,"[""M0QOWGEP/processes/2/hasSolvent/1""]",1126
+M0QUDLOR,QUDLOR,10.1021/cg9006839,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0QUDLOR/processes/1/solution/1""]",893
+M0QUJJIQ,QUJJIQ,10.1021/acs.inorgchem.5b00451,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4784
+M0QUJJIQ,QUJJIQ,10.1021/acs.inorgchem.5b00451,hasSolvent,P2f2bef3ae2f,"N,N-dimethylformamide",removed,source_roles=crystallization_after_reaction,"[""M0QUJJIQ/processes/2/solvent/1""]",4784
+M0QUJJUC,QUJJUC,10.1021/acs.inorgchem.5b00451,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4786
+M0QUJJUC,QUJJUC,10.1021/acs.inorgchem.5b00451,hasSolvent,P2f2bef3ae2f,"N,N-dimethylformamide",removed,source_roles=crystallization_after_reaction,"[""M0QUJJUC/processes/2/solvent/1""]",4786
+M0QUJKOX,QUJKOX,10.1021/acs.inorgchem.5b00451,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4785
+M0QUJKOX,QUJKOX,10.1021/acs.inorgchem.5b00451,hasSolvent,P2f2bef3ae2f,"N,N-dimethylformamide",removed,source_roles=crystallization_after_reaction,"[""M0QUJKOX/processes/2/solvent/1""]",4785
+M0QUSRIG,QUSRIG,10.1021/cg9008575,hasSolution,P263298e97e1,acetic acid,removed,dual_role_or_context_not_established,"[""M0QUSRIG/processes/1/solution/2""]",3824
+M0QUSROM,QUSROM,10.1021/cg9008575,hasSolution,P263298e97e1,acetic acid,removed,dual_role_or_context_not_established,"[""M0QUSROM/processes/1/solution/2"",""M0QUSROM/processes/2/solvent/2""]",3825
+M0QUSROM,QUSROM,10.1021/cg9008575,hasSolvent,P263298e97e1,acetic acid,removed,dual_role_or_context_not_established,"[""M0QUSROM/processes/1/solution/2"",""M0QUSROM/processes/2/solvent/2""]",3825
+M0QUTYAG,QUTYAG,10.1021/cg9010136,hasSolvent,P1962,water,added,verified_reaction_step_component,"[""M0QUTYAG/processes/1/hasSolvent/1""]",1382
+M0QUTYAG,QUTYAG,10.1021/cg9010136,hasSolvent,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1382
+M0RACWEZ,RACWEZ,10.1021/ic9024603,hasSolution,P2c49aa1b4dd,acetonitrile,added,verified_reaction_step_component,"[""M0RACWEZ/processes/1/hasSolution/1""]",3520
+M0RACWEZ,RACWEZ,10.1021/ic9024603,hasSolution,P2e2f0d7b4fa,dry acetonitrile,removed,solvent_name_standardized,"[""M0RACWEZ/processes/1/solution/1""]",3520
+M0RAQMAY,RAQMAY,10.1021/ic050125a,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6180
+M0REZXAX,REZXAX,10.1021/cg2010002,hasSolvent,P260f616b376,dichloromethane,removed,source_roles=crystallization_after_reaction,"[""M0REZXAX/processes/3/solvent/1""]",293
+M0REZXEB,REZXEB,10.1021/cg2010002,hasSolution,P2ff4842915a,hydrochloric acid,removed,reagent_excluded_from_medium,"[""M0REZXEB/processes/1/solution/2""]",294
+M0RIXBAC,RIXBAC,10.1021/cg700797v,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0RIXBAC/processes/1/hasSolution/1""]",8053
+M0RIXBAC,RIXBAC,10.1021/cg700797v,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],8053
+M0RIZXUT,RIZXUT,10.1021/ja9639473,hasSolution,P2450657b4f9,triethylamine,removed,dual_role_or_context_not_established,"[""M0RIZXUT/processes/1/solution/2""]",4042
+M0ROBQAB,ROBQAB,10.1021/ic702473y,hasSolvent,P1962,water,added,verified_reaction_step_component,"[""M0ROBQAB/processes/1/hasSolvent/1""]",5313
+M0ROBQAB,ROBQAB,10.1021/ic702473y,hasSolvent,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],5313
+M0ROBQEF,ROBQEF,10.1021/ic702473y,hasSolvent,P1962,water,added,verified_reaction_step_component,"[""M0ROBQEF/processes/1/hasSolvent/1""]",5314
+M0ROBQEF,ROBQEF,10.1021/ic702473y,hasSolvent,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],5314
+M0ROBQIJ,ROBQIJ,10.1021/ic702473y,hasSolvent,P1962,water,added,verified_reaction_step_component,"[""M0ROBQIJ/processes/1/hasSolvent/1""]",5315
+M0ROBQIJ,ROBQIJ,10.1021/ic702473y,hasSolvent,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],5315
+M0ROBQOP,ROBQOP,10.1021/ic702473y,hasSolvent,P1962,water,added,verified_reaction_step_component,"[""M0ROBQOP/processes/1/hasSolvent/1""]",5316
+M0ROBQOP,ROBQOP,10.1021/ic702473y,hasSolvent,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],5316
+M0ROLHUW,ROLHUW,10.1021/cg060762r,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0ROLHUW/processes/1/hasSolution/1"",""M0ROLHUW/processes/2/hasSolution/2""]",6090
+M0ROLHUW,ROLHUW,10.1021/cg060762r,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6090
+M0ROLJAE,ROLJAE,10.1021/cg060762r,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0ROLJAE/processes/1/hasSolution/2""]",6091
+M0ROLJAE,ROLJAE,10.1021/cg060762r,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6091
+M0ROLJEI,ROLJEI,10.1021/cg060762r,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0ROLJEI/processes/1/hasSolution/1"",""M0ROLJEI/processes/2/hasSolution/2""]",6092
+M0ROLJEI,ROLJEI,10.1021/cg060762r,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6092
+M0RUDPOW,RUDPOW,10.1021/ic900346p,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0RUDPOW/processes/1/hasSolution/1""]",6405
+M0RUDPOW,RUDPOW,10.1021/ic900346p,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6405
+M0RUDQAJ,RUDQAJ,10.1021/ic900346p,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0RUDQAJ/processes/1/hasSolution/1""]",6407
+M0RUDQAJ,RUDQAJ,10.1021/ic900346p,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6407
+M0RUDQOX,RUDQOX,10.1021/ic900346p,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0RUDQOX/processes/1/hasSolution/1""]",6408
+M0RUDQOX,RUDQOX,10.1021/ic900346p,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6408
+M0RUXTAG,RUXTAG,10.1021/ic100021f,hasSolvent,P1962,water,added,verified_reaction_step_component,"[""M0RUXTAG/processes/1/hasSolvent/1""]",8260
+M0RUXTAG,RUXTAG,10.1021/ic100021f,hasSolvent,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],8260
+M0SACNUI,SACNUI,10.1021/acs.cgd.5b01257,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0SACNUI/processes/1/solution/2""]",5839
+M0SACQAR,SACQAR,10.1021/acs.cgd.5b01257,hasSolution,P2ff4842915a,hydrochloric acid,removed,reagent_excluded_from_medium,"[""M0SACQAR/processes/1/solution/2""]",5837
+M0SACQEV,SACQEV,10.1021/acs.cgd.5b01257,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0SACQEV/processes/1/solution/2""]",5838
+M0SACQIZ,SACQIZ,10.1021/acs.cgd.5b01257,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0SACQIZ/processes/1/solution/2""]",5840
+M0SAMZIS,SAMZIS,10.1021/acs.cgd.6b01755,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0SAMZIS/processes/1/hasSolution/1""]",5499
+M0SAMZIS,SAMZIS,10.1021/acs.cgd.6b01755,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],5499
+M0SAXLIO,SAXLIO,10.1021/cg201535x,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0SAXLIO/processes/1/solution/1""]",5309
+M0SAXYOH,SAXYOH,10.1021/ic2020995,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0SAXYOH/processes/1/solution/3""]",353
+M0SEFPOJ,SEFPOJ,10.1021/cg050393j,hasSolvent,P218aa5de8eb,potassium hydroxide,removed,reagent_excluded_from_medium,"[""M0SEFPOJ/processes/1/solvent/1""]",281
+M0SEHYEK,SEHYEK,10.1021/ic051647t,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0SEHYEK/processes/1/hasSolution/1""]",2800
+M0SICZUC,SICZUC,10.1021/acs.cgd.8b00103,hasSolvent,P2207aa6fca9,n-heptane,removed,solvent_name_standardized,"[""M0SICZUC/processes/3/solvent/1""]",72
+M0SICZUC,SICZUC,10.1021/acs.cgd.8b00103,hasSolvent,P271519b3cc2,wet tetrahydrofuran,removed,solvent_name_standardized,"[""M0SICZUC/processes/3/solvent/1""]",72
+M0SIDBIT,SIDBIT,10.1021/acs.cgd.8b00103,hasSolvent,P2207aa6fca9,n-heptane,removed,solvent_name_standardized,"[""M0SIDBIT/processes/3/solvent/1""]",70
+M0SIDBIT,SIDBIT,10.1021/acs.cgd.8b00103,hasSolvent,P271519b3cc2,wet tetrahydrofuran,removed,solvent_name_standardized,"[""M0SIDBIT/processes/3/solvent/1""]",70
+M0SIDBOZ,SIDBOZ,10.1021/acs.cgd.8b00103,hasSolvent,P2207aa6fca9,n-heptane,removed,solvent_name_standardized,"[""M0SIDBOZ/processes/3/solvent/1""]",71
+M0SIDBOZ,SIDBOZ,10.1021/acs.cgd.8b00103,hasSolvent,P271519b3cc2,wet tetrahydrofuran,removed,solvent_name_standardized,"[""M0SIDBOZ/processes/3/solvent/1""]",71
+M0SIKVIT,SIKVIT,10.1021/om4000538,hasSolvent,P21342c61a4a,tetrahydrofuran,removed,relation_corrected_to_source_field,"[""M0SIKVIT/processes/1/solution/1"",""M0SIKVIT/processes/3/solvent/1""]",4649
+M0SIKVIT,SIKVIT,10.1021/om4000538,hasSolvent,P2dfcfa802b4,diethyl ether,removed,relation_corrected_to_source_field,"[""M0SIKVIT/processes/1/solution/2"",""M0SIKVIT/processes/3/solvent/1""]",4649
+M0SIKWAM,SIKWAM,10.1021/om4000538,hasSolvent,P260f616b376,dichloromethane,removed,relation_corrected_to_source_field,"[""M0SIKWAM/processes/1/solution/2"",""M0SIKWAM/processes/3/solvent/1""]",4648
+M0SIKWAM,SIKWAM,10.1021/om4000538,hasSolvent,P26420f32505,hexane,removed,no_matching_reaction_medium_in_source_steps,[],4648
+M0SOCCET,SOCCET,10.1021/cg700778b,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0SOCCET/processes/1/hasSolution/1""]",6938
+M0SOCCET,SOCCET,10.1021/cg700778b,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6938
+M0SOCCIX,SOCCIX,10.1021/cg700778b,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0SOCCIX/processes/1/hasSolution/1""]",6939
+M0SOCCIX,SOCCIX,10.1021/cg700778b,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6939
+M0SOCCOD,SOCCOD,10.1021/cg700778b,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0SOCCOD/processes/1/hasSolution/1""]",6940
+M0SOCCOD,SOCCOD,10.1021/cg700778b,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6940
+M0SOCCUJ,SOCCUJ,10.1021/cg700778b,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6941
+M0SOCDAQ,SOCDAQ,10.1021/cg700778b,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0SOCDAQ/processes/1/hasSolution/1""]",6942
+M0SOCDAQ,SOCDAQ,10.1021/cg700778b,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6942
+M0SOCDEU,SOCDEU,10.1021/cg700778b,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0SOCDEU/processes/1/hasSolution/1""]",6943
+M0SOCDEU,SOCDEU,10.1021/cg700778b,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6943
+M0SOCDIY,SOCDIY,10.1021/cg700778b,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0SOCDIY/processes/1/hasSolution/1""]",6944
+M0SOCDIY,SOCDIY,10.1021/cg700778b,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6944
+M0SOLZEA,SOLZEA,10.1021/ic501100p,hasSolution,P2c0cc2364fa,fluorobenzene,added,verified_reaction_step_component,"[""M0SOLZEA/processes/1/hasSolution/1""]",4114
+M0SOLZIE,SOLZIE,10.1021/ic501100p,hasSolution,P20972dec750,chlorobenzene,added,verified_reaction_step_component,"[""M0SOLZIE/processes/1/hasSolution/1""]",4115
+M0SOLZOK,SOLZOK,10.1021/ic501100p,hasSolution,P24aad7d35a6,bromobenzene,added,verified_reaction_step_component,"[""M0SOLZOK/processes/1/hasSolution/1""]",4116
+M0SOLZUQ,SOLZUQ,10.1021/ic501100p,hasSolution,P2f1844d706f,iodobenzene,added,verified_reaction_step_component,"[""M0SOLZUQ/processes/1/hasSolution/1""]",4117
+M0SOTWOP,SOTWOP,10.1021/cg500114k,hasSolution,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0SOTWOP/processes/1/solution/3""]",2419
+M0SOTWUV,SOTWUV,10.1021/cg500114k,hasSolution,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0SOTWUV/processes/1/solution/3""]",2420
+M0SOTXAC,SOTXAC,10.1021/cg500114k,hasSolution,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0SOTXAC/processes/1/solution/3""]",2421
+M0SOTXEG,SOTXEG,10.1021/cg500114k,hasSolution,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0SOTXEG/processes/1/solution/4""]",2422
+M0SOTXIK,SOTXIK,10.1021/cg500114k,hasSolution,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0SOTXIK/processes/1/solution/4""]",2423
+M0TAFQOH,TAFQOH,10.1021/ic034039r,hasSolution,P28d1e59aabd,dry tetrahydrofuran,removed,solvent_name_standardized,"[""M0TAFQOH/processes/1/solution/1"",""M0TAFQOH/processes/1/solution/2"",""M0TAFQOH/processes/3/washing solution/1""]",1858
+M0TAFQUN,TAFQUN,10.1021/ic034039r,hasSolution,P28d1e59aabd,dry tetrahydrofuran,removed,solvent_name_standardized,"[""M0TAFQUN/processes/1/solution/1"",""M0TAFQUN/processes/1/solution/2"",""M0TAFQUN/processes/3/washing solution/1""]",1859
+M0TAGTED,TAGTED,10.1021/acs.cgd.5b01297,hasSolvent,P20f9ed3c362,DEA,removed,no_matching_reaction_medium_in_source_steps,[],116
+M0TAPFIC,TAPFIC,10.1021/acs.cgd.7b00020,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0TAPFIC/processes/1/hasSolution/1""]",2351
+M0TAPFIC,TAPFIC,10.1021/acs.cgd.7b00020,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2351
+M0TAPFOI,TAPFOI,10.1021/acs.cgd.7b00020,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0TAPFOI/processes/1/hasSolution/1""]",2352
+M0TAPFOI,TAPFOI,10.1021/acs.cgd.7b00020,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2352
+M0TAPFUO,TAPFUO,10.1021/acs.cgd.7b00020,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0TAPFUO/processes/1/hasSolution/1""]",2353
+M0TAPFUO,TAPFUO,10.1021/acs.cgd.7b00020,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2353
+M0TAPXIT01,TAPXIT01,10.1021/ic9021992,hasSolvent,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0TAPXIT01/processes/1/solvent/1""]",792
+M0TAVTOB,TAVTOB,10.1021/jo201252q,hasSolution,P2d0f2ef21e1,"dry N,N-dimethylformamide",removed,solvent_name_standardized,"[""M0TAVTOB/processes/1/solution/2""]",2170
+M0TAVTOB,TAVTOB,10.1021/jo201252q,hasSolution,P2f2bef3ae2f,"N,N-dimethylformamide",added,verified_reaction_step_component,"[""M0TAVTOB/processes/1/hasSolution/1""]",2170
+M0TIKMAC,TIKMAC,10.1021/cg060905+,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0TIKMAC/processes/1/hasSolution/1""]",4582
+M0TIKMAC,TIKMAC,10.1021/cg060905+,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4582
+M0TIMBIB,TIMBIB,10.1021/ic700700e,hasSolution,P1962,water,removed,source_roles=post_treatment_field,"[""M0TIMBIB/processes/3/washing solution/1""]",6035
+M0TIVXIG,TIVXIG,10.1021/cg070143y,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0TIVXIG/processes/1/hasSolution/1""]",2119
+M0TIVXIG,TIVXIG,10.1021/cg070143y,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2119
+M0TIVXOM,TIVXOM,10.1021/cg070143y,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0TIVXOM/processes/1/hasSolution/1""]",2120
+M0TIVXOM,TIVXOM,10.1021/cg070143y,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2120
+M0TOBNUT,TOBNUT,10.1021/ic951542y,hasSolution,P2508ec662f1,propionic anhydride,removed,reagent_excluded_from_medium,"[""M0TOBNUT/processes/1/solution/1""]",4221
+M0TOJTOE,TOJTOE,10.1021/acs.cgd.9b00351,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1214
+M0TOJTUK,TOJTUK,10.1021/acs.cgd.9b00351,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1215
+M0TOJVAS,TOJVAS,10.1021/acs.cgd.9b00351,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1216
+M0TUTLEZ,TUTLEZ,10.1021/ic020238j,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0TUTLEZ/processes/1/hasSolution/1""]",2317
+M0TUTLEZ,TUTLEZ,10.1021/ic020238j,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2317
+M0UBENOG,UBENOG,10.1021/ic200902g,hasSolution,P2ff4842915a,hydrochloric acid,removed,reagent_excluded_from_medium,"[""M0UBENOG/processes/1/solution/1""]",436
+M0UBENUM,UBENUM,10.1021/ic200902g,hasSolution,P2ff4842915a,hydrochloric acid,removed,reagent_excluded_from_medium,"[""M0UBENUM/processes/1/solution/1""]",437
+M0UBEPAU,UBEPAU,10.1021/ic200902g,hasSolution,P2ff4842915a,hydrochloric acid,removed,reagent_excluded_from_medium,"[""M0UBEPAU/processes/1/solution/1""]",438
+M0UBEPEY,UBEPEY,10.1021/ic200902g,hasSolution,P2ff4842915a,hydrochloric acid,removed,reagent_excluded_from_medium,"[""M0UBEPEY/processes/1/solution/1""]",439
+M0UBEPIC,UBEPIC,10.1021/ic200902g,hasSolution,P2ff4842915a,hydrochloric acid,removed,reagent_excluded_from_medium,"[""M0UBEPIC/processes/1/solution/1""]",440
+M0UBIWEK,UBIWEK,10.1021/acs.inorgchem.6b01770,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0UBIWEK/processes/1/solvent/2""]",2558
+M0UBIXEL,UBIXEL,10.1021/acs.inorgchem.6b01770,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0UBIXEL/processes/1/solvent/2""]",2555
+M0UBIXIP,UBIXIP,10.1021/acs.inorgchem.6b01770,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0UBIXIP/processes/1/solvent/2""]",2556
+M0UBIXOV,UBIXOV,10.1021/acs.inorgchem.6b01770,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0UBIXOV/processes/1/solvent/2""]",2557
+M0UDINUR,UDINUR,10.1021/ic0618504,hasSolution,P218aa5de8eb,potassium hydroxide,removed,reagent_excluded_from_medium,"[""M0UDINUR/processes/1/solution/2""]",4168
+M0UFISOS,UFISOS,10.1021/ic702403h,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0UFISOS/processes/1/hasSolution/1""]",8749
+M0UFISOS,UFISOS,10.1021/ic702403h,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],8749
+M0UFISUY,UFISUY,10.1021/ic702403h,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0UFISUY/processes/1/hasSolution/1""]",8750
+M0UFISUY,UFISUY,10.1021/ic702403h,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],8750
+M0UFITAF,UFITAF,10.1021/ic702403h,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0UFITAF/processes/1/hasSolution/1""]",8751
+M0UFITAF,UFITAF,10.1021/ic702403h,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],8751
+M0UFITEJ,UFITEJ,10.1021/ic702403h,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0UFITEJ/processes/1/hasSolution/1""]",8752
+M0UFITEJ,UFITEJ,10.1021/ic702403h,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],8752
+M0UGIHOH,UGIHOH,10.1021/ic020204b,hasSolvent,P21342c61a4a,tetrahydrofuran,removed,source_roles=crystallization_after_reaction,"[""M0UGIHOH/processes/3/solvent/1""]",1919
+M0UGIHOH,UGIHOH,10.1021/ic020204b,hasSolvent,P27f77653ee9,ethylene glycol,removed,source_roles=crystallization_after_reaction,"[""M0UGIHOH/processes/3/solvent/2""]",1919
+M0UGOCAW,UGOCAW,10.1021/acs.chemmater.5b00084,hasSolution,P2810e74d5e4,tetrafluoroboric acid,removed,reagent_excluded_from_medium,"[""M0UGOCAW/processes/1/solution/2""]",575
+M0UGOCEA,UGOCEA,10.1021/acs.chemmater.5b00084,hasSolution,P2810e74d5e4,tetrafluoroboric acid,removed,reagent_excluded_from_medium,"[""M0UGOCEA/processes/1/solution/2""]",576
+M0UHAXUW,UHAXUW,10.1021/cg025551a,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],6812
+M0UHIZOC,UHIZOC,10.1021/acs.cgd.5b00210,hasSolvent,P22dbfa36850,"1,3-dimethyl-3,4,5,6-tetrahydro-2(1H)-pyrimidinone",added,verified_reaction_step_component,"[""M0UHIZOC/processes/1/hasSolvent/1""]",3273
+M0UHOMEL,UHOMEL,10.1021/acs.inorgchem.5b00130,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0UHOMEL/processes/1/solution/2""]",94
+M0UHOMIP,UHOMIP,10.1021/acs.inorgchem.5b00130,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0UHOMIP/processes/1/solution/2""]",95
+M0UHOMOV,UHOMOV,10.1021/acs.inorgchem.5b00130,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0UHOMOV/processes/1/solution/2""]",96
+M0UJUJAL,UJUJAL,10.1021/ic100546r,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0UJUJAL/processes/1/hasSolution/1""]",5264
+M0UJUJAL,UJUJAL,10.1021/ic100546r,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],5264
+M0UJUJEP,UJUJEP,10.1021/ic100546r,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0UJUJEP/processes/1/hasSolution/1""]",5265
+M0UJUJEP,UJUJEP,10.1021/ic100546r,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],5265
+M0UJUJIT,UJUJIT,10.1021/ic100546r,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0UJUJIT/processes/1/hasSolution/1""]",5266
+M0UJUJIT,UJUJIT,10.1021/ic100546r,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],5266
+M0UJUJOZ,UJUJOZ,10.1021/ic100546r,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0UJUJOZ/processes/1/hasSolution/1""]",5267
+M0UJUJOZ,UJUJOZ,10.1021/ic100546r,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],5267
+M0UKETUA,UKETUA,10.1021/ic101183n,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0UKETUA/processes/1/hasSolution/1""]",2443
+M0UKETUA,UKETUA,10.1021/ic101183n,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],2443
+M0UKIQUB,UKIQUB,10.1021/ic100378p,hasSolution,P228d36fa7e2,"1,4-dioxane",added,verified_reaction_step_component,"[""M0UKIQUB/processes/1/hasSolution/1""]",4265
+M0UKIQUB,UKIQUB,10.1021/ic100378p,hasSolution,P2b525a21c56,dioxane,removed,solvent_name_standardized,"[""M0UKIQUB/processes/1/solution/1""]",4265
+M0UNABER,UNABER,10.1021/cg1009779,hasSolution,P2c2f2485ec0,methanol,added,verified_reaction_step_component,"[""M0UNABER/processes/1/hasSolution/1""]",6208
+M0UNABIV,UNABIV,10.1021/cg1009779,hasSolution,P2c2f2485ec0,methanol,added,verified_reaction_step_component,"[""M0UNABIV/processes/1/hasSolution/1""]",6209
+M0UNABOB,UNABOB,10.1021/cg1009779,hasSolution,P2c2f2485ec0,methanol,added,verified_reaction_step_component,"[""M0UNABOB/processes/1/hasSolution/1""]",6210
+M0UPERUD,UPERUD,10.1021/cg100919a,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0UPERUD/processes/1/hasSolution/1""]",343
+M0UPERUD,UPERUD,10.1021/cg100919a,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],343
+M0UPEWAO,UPEWAO,10.1021/cg100993k,hasSolution,P2ff4842915a,hydrochloric acid,removed,reagent_excluded_from_medium,"[""M0UPEWAO/processes/1/solution/1""]",3614
+M0USITAT,USITAT,10.1021/acs.inorgchem.6b00943,hasSolution,P2ff4842915a,hydrochloric acid,removed,reagent_excluded_from_medium,"[""M0USITAT/processes/1/solution/1""]",354
+M0UTOSAY,UTOSAY,10.1021/cg1015324,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0UTOSAY/processes/1/hasSolution/1""]",7784
+M0UTOSAY,UTOSAY,10.1021/cg1015324,hasSolution,P2c2f2485ec0,methanol,added,verified_reaction_step_component,"[""M0UTOSAY/processes/1/hasSolution/1""]",7784
+M0UTOSAY,UTOSAY,10.1021/cg1015324,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],7784
+M0UTOSEC,UTOSEC,10.1021/cg1015324,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0UTOSEC/processes/1/hasSolution/1""]",7785
+M0UTOSEC,UTOSEC,10.1021/cg1015324,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],7785
+M0UVINIX,UVINIX,10.1021/cg1012439,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0UVINIX/processes/1/solution/2""]",5704
+M0UZAJIP01,UZAJIP01,10.1021/acs.cgd.8b00664,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0UZAJIP01/processes/1/hasSolution/1""]",3941
+M0UZAJIP01,UZAJIP01,10.1021/acs.cgd.8b00664,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],3941
+M0VIRVIC,VIRVIC,10.1021/cg070578l,hasSolution,P218aa5de8eb,potassium hydroxide,removed,reagent_excluded_from_medium,"[""M0VIRVIC/processes/1/solution/1""]",261
+M0VIRVOI,VIRVOI,10.1021/cg070578l,hasSolution,P218aa5de8eb,potassium hydroxide,removed,reagent_excluded_from_medium,"[""M0VIRVOI/processes/1/solution/2""]",263
+M0VIXPUP,VIXPUP,10.1021/cg401180r,hasSolution,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0VIXPUP/processes/1/solution/4""]",330
+M0VIXQAW,VIXQAW,10.1021/cg401187x,hasSolvent,P1962,water,removed,source_roles=crystallization_after_reaction,"[""M0VIXQAW/processes/2/solvent/1""]",8268
+M0VIXQAW,VIXQAW,10.1021/cg401187x,hasSolvent,P20776810d6f,chloroform,removed,source_roles=crystallization_after_reaction,"[""M0VIXQAW/processes/2/solvent/5""]",8268
+M0VIXQAW,VIXQAW,10.1021/cg401187x,hasSolvent,P2785608442d,acetone,removed,source_roles=crystallization_after_reaction,"[""M0VIXQAW/processes/2/solvent/4""]",8268
+M0VIXQAW,VIXQAW,10.1021/cg401187x,hasSolvent,P27e79d360a2,ethanol,removed,source_roles=crystallization_after_reaction,"[""M0VIXQAW/processes/2/solvent/2""]",8268
+M0VIXQAW,VIXQAW,10.1021/cg401187x,hasSolvent,P2c49aa1b4dd,acetonitrile,removed,source_roles=crystallization_after_reaction,"[""M0VIXQAW/processes/2/solvent/3""]",8268
+M0VIXTUT,VIXTUT,10.1021/cg4009703,hasSolution,P2c49aa1b4dd,acetonitrile,added,verified_reaction_step_component,"[""M0VIXTUT/processes/1/hasSolution/1""]",2864
+M0VIXVIJ,VIXVIJ,10.1021/cg4009703,hasSolution,P2c49aa1b4dd,acetonitrile,added,verified_reaction_step_component,"[""M0VIXVIJ/processes/1/hasSolution/1""]",2865
+M0VOJSUJ,VOJSUJ,10.1021/ic701879y,hasSolvent,P1962,water,added,verified_reaction_step_component,"[""M0VOJSUJ/processes/1/hasSolvent/1""]",4573
+M0VOJSUJ,VOJSUJ,10.1021/ic701879y,hasSolvent,P279d57c33ef,degassed water,removed,solvent_name_standardized,"[""M0VOJSUJ/processes/1/solvent/1""]",4573
+M0VOKSOF01,VOKSOF01,10.1021/ic5011902,hasSolvent,P2450657b4f9,triethylamine,removed,dual_role_or_context_not_established,"[""M0VOKSOF01/processes/1/solvent/2""]",1806
+M0VONSUO,VONSUO,10.1021/cg500716d,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0VONSUO/processes/1/solution/2""]",2254
+M0VONTAV,VONTAV,10.1021/cg500716d,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0VONTAV/processes/1/solution/2""]",2255
+M0VOPHIT,VOPHIT,10.1021/cg500716d,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0VOPHIT/processes/1/solution/2""]",2252
+M0VOPHOZ,VOPHOZ,10.1021/cg500716d,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0VOPHOZ/processes/1/solution/2""]",2253
+M0WAQWEQ,WAQWEQ,10.1021/ic9903634,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0WAQWEQ/processes/1/solution/1"",""M0WAQWEQ/processes/1/solution/2""]",6243
+M0WEBKOD,WEBKOD,10.1021/ic991360u,hasSolution,P218aa5de8eb,potassium hydroxide,removed,reagent_excluded_from_medium,"[""M0WEBKOD/processes/1/solution/3""]",1921
+M0WEMJII,WEMJII,10.1021/ic060297n,hasSolvent,P1962,water,removed,relation_corrected_to_source_field,"[""M0WEMJII/processes/1/solution/1"",""M0WEMJII/processes/2/washing solution/1"",""M0WEMJII/processes/3/solvent/1""]",1963
+M0WEWDEI,WEWDEI,10.1021/cg0606038,hasSolvent,P2c49aa1b4dd,acetonitrile,removed,source_roles=crystallization_after_reaction,"[""M0WEWDEI/processes/3/solvent/1""]",6748
+M0WEWSOI,WEWSOI,10.1021/cg301612g,hasSolvent,P2c52c5f3cb5,hydrofluoric acid,removed,reagent_excluded_from_medium,"[""M0WEWSOI/processes/1/solvent/1""]",5960
+M0WEWZEF,WEWZEF,10.1021/cg301612g,hasSolvent,P2c52c5f3cb5,hydrofluoric acid,removed,reagent_excluded_from_medium,"[""M0WEWZEF/processes/1/solvent/1""]",5957
+M0WIJZOG,WIJZOG,10.1021/ic4007229,hasSolvent,P2dfcfa802b4,diethyl ether,removed,source_roles=crystallization_after_reaction,"[""M0WIJZOG/processes/2/solvent/1""]",1269
+M0WIJZUM,WIJZUM,10.1021/ic4007229,hasSolvent,P20dee11a518,2-propanol,removed,source_roles=crystallization_after_reaction,"[""M0WIJZUM/processes/2/solvent/1""]",1268
+M0WIQHOV,WIQHOV,10.1021/ic400158q,hasSolvent,P1962,water,removed,source_roles=crystallization_after_reaction,"[""M0WIQHOV/processes/3/solvent/3""]",7099
+M0WIQHOV,WIQHOV,10.1021/ic400158q,hasSolvent,P21342c61a4a,tetrahydrofuran,removed,source_roles=crystallization_after_reaction,"[""M0WIQHOV/processes/3/solvent/1""]",7099
+M0WIQHOV,WIQHOV,10.1021/ic400158q,hasSolvent,P26420f32505,hexane,removed,source_roles=crystallization_after_reaction,"[""M0WIQHOV/processes/3/solvent/4""]",7099
+M0WIQHOV,WIQHOV,10.1021/ic400158q,hasSolvent,P2f2bef3ae2f,"N,N-dimethylformamide",removed,relation_corrected_to_source_field,"[""M0WIQHOV/processes/1/solution/1"",""M0WIQHOV/processes/3/solvent/2""]",7099
+M0WOCJII,WOCJII,10.1021/cg700971n,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0WOCJII/processes/1/hasSolution/1""]",5244
+M0WOCJOO,WOCJOO,10.1021/cg700971n,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0WOCJOO/processes/1/hasSolution/1""]",5245
+M0WOCJUU,WOCJUU,10.1021/cg700971n,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0WOCJUU/processes/1/hasSolution/1""]",5246
+M0WUHYIJ,WUHYIJ,10.1021/acs.cgd.5b00502,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0WUHYIJ/processes/1/solution/1""]",6796
+M0WURMUR,WURMUR,10.1021/cg0200309,hasSolvent,P212575ddb2a,butanol (isomer unspecified),added,verified_reaction_step_component,"[""M0WURMUR/processes/1/hasSolvent/1""]",5916
+M0WURMUR,WURMUR,10.1021/cg0200309,hasSolvent,P227ebd85861,BuOH,removed,solvent_name_standardized,"[""M0WURMUR/processes/1/solvent/1""]",5916
+M0WURNAY,WURNAY,10.1021/cg0200309,hasSolvent,P212575ddb2a,butanol (isomer unspecified),added,verified_reaction_step_component,"[""M0WURNAY/processes/1/hasSolvent/1""]",5917
+M0WURNAY,WURNAY,10.1021/cg0200309,hasSolvent,P227ebd85861,BuOH,removed,solvent_name_standardized,"[""M0WURNAY/processes/1/solvent/1""]",5917
+M0WUXFOL,WUXFOL,10.1021/cg901431r,hasSolvent,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0WUXFOL/processes/1/solvent/2""]",811
+M0WUXGEC,WUXGEC,10.1021/cg901431r,hasSolvent,P2450657b4f9,triethylamine,removed,dual_role_or_context_not_established,"[""M0WUXGEC/processes/1/solvent/3""]",812
+M0WUXRIQ,WUXRIQ,10.1021/ic026019f,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0WUXRIQ/processes/1/hasSolution/1""]",8364
+M0WUXRIQ,WUXRIQ,10.1021/ic026019f,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],8364
+M0XIVPOK,XIVPOK,10.1021/acs.cgd.8b01476,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0XIVPOK/processes/1/solvent/3""]",4387
+M0XIVPUQ,XIVPUQ,10.1021/acs.cgd.8b01476,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0XIVPUQ/processes/1/solvent/2""]",4388
+M0XIVQAX,XIVQAX,10.1021/acs.cgd.8b01476,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0XIVQAX/processes/1/solvent/2""]",4389
+M0XOJVUO,XOJVUO,10.1021/cg800560x,hasSolvent,P2c49aa1b4dd,acetonitrile,removed,source_roles=crystallization_after_reaction,"[""M0XOJVUO/processes/3/solvent/1""]",3984
+M0XOJWAV,XOJWAV,10.1021/cg800560x,hasSolvent,P2c49aa1b4dd,acetonitrile,removed,source_roles=crystallization_after_reaction,"[""M0XOJWAV/processes/3/solvent/1"",""M0XOJWAV/processes/6/solvent/1""]",3985
+M0XOLVOM,XOLVOM,10.1021/acs.inorgchem.9b00448,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0XOLVOM/processes/1/solution/1""]",2441
+M0XUPKIE,XUPKIE,10.1021/ic401705j,hasSolution,P24f0a6eae0e,uranyl nitrate hexahydrate,removed,no_matching_reaction_medium_in_source_steps,[],6233
+M0XUZFUU,XUZFUU,10.1021/ic900625a,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0XUZFUU/processes/1/solution/1""]",3667
+M0YAKXAL,YAKXAL,10.1021/ic200579j,hasSolvent,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0YAKXAL/processes/1/solvent/2""]",8439
+M0YAKXEP,YAKXEP,10.1021/ic200579j,hasSolvent,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0YAKXEP/processes/1/solvent/2""]",8440
+M0YAKXIT,YAKXIT,10.1021/ic200579j,hasSolvent,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0YAKXIT/processes/1/solvent/2""]",8441
+M0YAVSAQ,YAVSAQ,10.1021/cg050065j,hasSolution,P263298e97e1,acetic acid,removed,dual_role_or_context_not_established,"[""M0YAVSAQ/processes/1/solution/1""]",2830
+M0YAVSEU,YAVSEU,10.1021/cg050065j,hasSolution,P263298e97e1,acetic acid,removed,dual_role_or_context_not_established,"[""M0YAVSEU/processes/1/solution/1""]",2831
+M0YAVSIY,YAVSIY,10.1021/cg050065j,hasSolution,P263298e97e1,acetic acid,removed,dual_role_or_context_not_established,"[""M0YAVSIY/processes/1/solution/1""]",2832
+M0YAVTAR,YAVTAR,10.1021/cg050039l,hasSolvent,P2785608442d,acetone,added,verified_reaction_step_component,"[""M0YAVTAR/processes/5/hasSolvent/1""]",6422
+M0YAVTAR,YAVTAR,10.1021/cg050039l,hasSolvent,P2f2bef3ae2f,"N,N-dimethylformamide",added,verified_reaction_step_component,"[""M0YAVTAR/processes/5/hasSolvent/1""]",6422
+M0YEBDIT,YEBDIT,10.1021/ic051488d,hasSolution,P27e79d360a2,ethanol,added,verified_reaction_step_component,"[""M0YEBDIT/processes/1/hasSolution/1""]",1224
+M0YEBDIT,YEBDIT,10.1021/ic051488d,hasSolution,P2a3e6135562,anhydrous ethanol,removed,solvent_name_standardized,"[""M0YEBDIT/processes/1/solution/1""]",1224
+M0YEBDOZ,YEBDOZ,10.1021/ic051488d,hasSolution,P27e79d360a2,ethanol,added,verified_reaction_step_component,"[""M0YEBDOZ/processes/1/hasSolution/1""]",1225
+M0YEBDOZ,YEBDOZ,10.1021/ic051488d,hasSolution,P2a3e6135562,anhydrous ethanol,removed,solvent_name_standardized,"[""M0YEBDOZ/processes/1/solution/1""]",1225
+M0YEGKOM,YEGKOM,10.1021/ic301463z,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0YEGKOM/processes/1/solution/1""]",915
+M0YEJLUX,YEJLUX,10.1021/acs.inorgchem.7b01775,hasSolution,P218aa5de8eb,potassium hydroxide,removed,reagent_excluded_from_medium,"[""M0YEJLUX/processes/1/solution/1""]",1807
+M0YEJLUX,YEJLUX,10.1021/acs.inorgchem.7b01775,hasSolvent,P21342c61a4a,tetrahydrofuran,removed,source_roles=crystallization_after_reaction|post_treatment,"[""M0YEJLUX/processes/3/solvent/1"",""M0YEJLUX/processes/4/solvent/1""]",1807
+M0YEJLUX,YEJLUX,10.1021/acs.inorgchem.7b01775,hasSolvent,P2207aa6fca9,n-heptane,removed,solvent_name_standardized,"[""M0YEJLUX/processes/4/solvent/1""]",1807
+M0YEJLUX,YEJLUX,10.1021/acs.inorgchem.7b01775,hasSolvent,P271519b3cc2,wet tetrahydrofuran,removed,solvent_name_standardized,"[""M0YEJLUX/processes/3/solvent/1"",""M0YEJLUX/processes/4/solvent/1""]",1807
+M0YEJMAE,YEJMAE,10.1021/acs.inorgchem.7b01775,hasSolution,P218aa5de8eb,potassium hydroxide,removed,reagent_excluded_from_medium,"[""M0YEJMAE/processes/1/solution/1""]",1808
+M0YEJMAE,YEJMAE,10.1021/acs.inorgchem.7b01775,hasSolvent,P21342c61a4a,tetrahydrofuran,removed,source_roles=crystallization_after_reaction|post_treatment,"[""M0YEJMAE/processes/3/solvent/1"",""M0YEJMAE/processes/4/solvent/1""]",1808
+M0YEJMAE,YEJMAE,10.1021/acs.inorgchem.7b01775,hasSolvent,P2207aa6fca9,n-heptane,removed,solvent_name_standardized,"[""M0YEJMAE/processes/4/solvent/1""]",1808
+M0YEJMAE,YEJMAE,10.1021/acs.inorgchem.7b01775,hasSolvent,P271519b3cc2,wet tetrahydrofuran,removed,solvent_name_standardized,"[""M0YEJMAE/processes/3/solvent/1"",""M0YEJMAE/processes/4/solvent/1""]",1808
+M0YEJMEI,YEJMEI,10.1021/acs.inorgchem.7b01775,hasSolution,P218aa5de8eb,potassium hydroxide,removed,reagent_excluded_from_medium,"[""M0YEJMEI/processes/1/solution/1""]",1809
+M0YEJMEI,YEJMEI,10.1021/acs.inorgchem.7b01775,hasSolvent,P21342c61a4a,tetrahydrofuran,removed,source_roles=crystallization_after_reaction|post_treatment,"[""M0YEJMEI/processes/3/solvent/1"",""M0YEJMEI/processes/4/solvent/1""]",1809
+M0YEJMEI,YEJMEI,10.1021/acs.inorgchem.7b01775,hasSolvent,P2207aa6fca9,n-heptane,removed,solvent_name_standardized,"[""M0YEJMEI/processes/4/solvent/1""]",1809
+M0YEJMEI,YEJMEI,10.1021/acs.inorgchem.7b01775,hasSolvent,P271519b3cc2,wet tetrahydrofuran,removed,solvent_name_standardized,"[""M0YEJMEI/processes/3/solvent/1"",""M0YEJMEI/processes/4/solvent/1""]",1809
+M0YEWVEE,YEWVEE,10.1021/acs.inorgchem.8b00582,hasSolution,P2d104f32a8e,sodium hydroxide,removed,reagent_excluded_from_medium,"[""M0YEWVEE/processes/1/solution/2""]",93
+M0YEWWUU,YEWWUU,10.1021/om300988r,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0YEWWUU/processes/1/hasSolution/1""]",4843
+M0YEWWUU,YEWWUU,10.1021/om300988r,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4843
+M0YEWXAB,YEWXAB,10.1021/om300988r,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0YEWXAB/processes/1/hasSolution/1""]",4844
+M0YEWXAB,YEWXAB,10.1021/om300988r,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4844
+M0YEWXIJ,YEWXIJ,10.1021/om300988r,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0YEWXIJ/processes/1/hasSolution/1""]",4845
+M0YEWXIJ,YEWXIJ,10.1021/om300988r,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],4845
+M0YIRQOH,YIRQOH,10.1021/cg4011289,hasSolvent,P263298e97e1,acetic acid,removed,dual_role_or_context_not_established,"[""M0YIRQOH/processes/1/solvent/1""]",7224
+M0YIRQUN,YIRQUN,10.1021/cg4011289,hasSolvent,P263298e97e1,acetic acid,removed,dual_role_or_context_not_established,"[""M0YIRQUN/processes/1/solvent/1""]",7225
+M0YOLFEL,YOLFEL,10.1021/cg8003905,hasSolution,P228d36fa7e2,"1,4-dioxane",added,verified_reaction_step_component,"[""M0YOLFEL/processes/1/hasSolution/1""]",4560
+M0YOLFEL,YOLFEL,10.1021/cg8003905,hasSolution,P2b525a21c56,dioxane,removed,solvent_name_standardized,"[""M0YOLFEL/processes/1/solution/1""]",4560
+M0YOTVOU,YOTVOU,10.1021/cg500898c,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0YOTVOU/processes/1/solution/3""]",4930
+M0YOTVUA,YOTVUA,10.1021/cg500898c,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0YOTVUA/processes/1/solution/3""]",4931
+M0YOTWAH,YOTWAH,10.1021/cg500898c,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0YOTWAH/processes/1/solution/3""]",4932
+M0YOTWEL,YOTWEL,10.1021/cg500898c,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0YOTWEL/processes/1/solution/3""]",4933
+M0YOTWIP,YOTWIP,10.1021/cg500898c,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0YOTWIP/processes/1/solution/3""]",4934
+M0YUCFAE,YUCFAE,10.1021/cg9001175,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0YUCFAE/processes/1/hasSolution/1""]",1322
+M0YUCFAE,YUCFAE,10.1021/cg9001175,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1322
+M0YUCFEI,YUCFEI,10.1021/cg9001175,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0YUCFEI/processes/1/hasSolution/1""]",1323
+M0YUCFEI,YUCFEI,10.1021/cg9001175,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1323
+M0YUCFIM,YUCFIM,10.1021/cg9001175,hasSolution,P1962,water,added,verified_reaction_step_component,"[""M0YUCFIM/processes/1/hasSolution/1""]",1324
+M0YUCFIM,YUCFIM,10.1021/cg9001175,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1324
+M0ZASNAK,ZASNAK,10.1021/ic101847b,hasSolution,P255b52d2bed,DME,removed,no_matching_reaction_medium_in_source_steps,[],2333
+M0ZEBREF,ZEBREF,10.1021/cg300670a,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1327
+M0ZEBRIJ,ZEBRIJ,10.1021/cg300670a,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1328
+M0ZEBROP,ZEBROP,10.1021/cg300670a,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1329
+M0ZEBRUV,ZEBRUV,10.1021/cg300670a,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1330
+M0ZEBSAC,ZEBSAC,10.1021/cg300670a,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1331
+M0ZEBSEG,ZEBSEG,10.1021/cg300670a,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1332
+M0ZEBZAJ,ZEBZAJ,10.1021/cg300776y,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0ZEBZAJ/processes/1/solvent/1""]",7595
+M0ZEBZEN,ZEBZEN,10.1021/cg300776y,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0ZEBZEN/processes/1/solvent/1""]",7596
+M0ZEBZIR,ZEBZIR,10.1021/cg300776y,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0ZEBZIR/processes/1/solvent/1""]",7597
+M0ZEBZOX,ZEBZOX,10.1021/cg300776y,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0ZEBZOX/processes/1/solvent/1""]",7598
+M0ZEBZUD,ZEBZUD,10.1021/cg300776y,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0ZEBZUD/processes/1/solvent/1""]",7599
+M0ZECBAM,ZECBAM,10.1021/cg300776y,hasSolvent,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0ZECBAM/processes/1/solvent/1""]",7600
+M0ZEHMOQ,ZEHMOQ,10.1021/ic3011635,hasSolution,P2889210c8bc,ammonia,removed,reagent_excluded_from_medium,"[""M0ZEHMOQ/processes/1/solution/2""]",8465
+M0ZEJBOH,ZEJBOH,10.1021/ic300629v,hasSolution,P2c49aa1b4dd,acetonitrile,added,verified_reaction_step_component,"[""M0ZEJBOH/processes/1/hasSolution/1""]",3833
+M0ZEJBUN,ZEJBUN,10.1021/ic300629v,hasSolution,P2c49aa1b4dd,acetonitrile,added,verified_reaction_step_component,"[""M0ZEJBUN/processes/1/hasSolution/1""]",3834
+M0ZEKNAH,ZEKNAH,10.1021/acs.cgd.7b01270,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1607
+M0ZEKNEL,ZEKNEL,10.1021/acs.cgd.7b01270,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1608
+M0ZEKNIP,ZEKNIP,10.1021/acs.cgd.7b01270,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1609
+M0ZEKNOV,ZEKNOV,10.1021/acs.cgd.7b01270,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1610
+M0ZEKNUB,ZEKNUB,10.1021/acs.cgd.7b01270,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1611
+M0ZEKPAJ,ZEKPAJ,10.1021/acs.cgd.7b01270,hasSolution,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],1612
+M0ZESFAH,ZESFAH,10.1021/acs.cgd.8b00065,hasSolvent,P1962,water,added,verified_reaction_step_component,"[""M0ZESFAH/processes/1/hasSolvent/1""]",8411
+M0ZESFAH,ZESFAH,10.1021/acs.cgd.8b00065,hasSolvent,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],8411
+M0ZESFEL,ZESFEL,10.1021/acs.cgd.8b00065,hasSolvent,P1962,water,added,verified_reaction_step_component,"[""M0ZESFEL/processes/1/hasSolvent/1""]",8412
+M0ZESFEL,ZESFEL,10.1021/acs.cgd.8b00065,hasSolvent,P2c5ddefc23c,aqueous solution,removed,no_matching_reaction_medium_in_source_steps,[],8412
+M0ZITMIB,ZITMIB,10.1021/acs.cgd.8b01271,hasSolvent,P2de7c27c635,nitric acid,removed,reagent_excluded_from_medium,"[""M0ZITMIB/processes/1/solvent/4""]",389
